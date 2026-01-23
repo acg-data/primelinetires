@@ -5,6 +5,7 @@ import { Phone } from "lucide-react";
 import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import dynamoMTR02 from "@assets/image_1769199546959.png";
 
 const specifications = [
   { position: "Steer / Trailer (AP)", size: "11 R22.5", ply: "16PR", price: "$263" },
@@ -48,12 +49,12 @@ export default function MTR02Page() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <Card className="overflow-hidden">
-                <CardContent className="p-0">
+              <Card className="overflow-hidden bg-white">
+                <CardContent className="p-8 flex items-center justify-center">
                   <img
-                    src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=800&auto=format&fit=crop"
+                    src={dynamoMTR02}
                     alt="Dynamo MTR02 Regional Trailer Tire"
-                    className="w-full h-auto object-cover"
+                    className="w-full max-w-md h-auto object-contain"
                     data-testid="img-product"
                   />
                 </CardContent>
