@@ -20,6 +20,7 @@ import AD737Page from "@/pages/ad737";
 import AD759Page from "@/pages/ad759";
 import AD755Page from "@/pages/ad755";
 import ArisunPage from "@/pages/arisun";
+import RBPPage from "@/pages/rbp";
 
 function Router() {
   return (
@@ -40,6 +41,7 @@ function Router() {
       <Route path="/ad759" component={AD759Page} />
       <Route path="/ad755" component={AD755Page} />
       <Route path="/arisun" component={ArisunPage} />
+      <Route path="/rbp" component={RBPPage} />
       <Route component={NotFound} />
     </Switch>
   );
