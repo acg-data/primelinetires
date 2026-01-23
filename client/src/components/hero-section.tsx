@@ -111,6 +111,15 @@ export function HeroSection() {
             <QuoteForm variant="hero" />
           </motion.div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.6 }}
+          className="lg:hidden mt-10"
+        >
+          <QuoteForm variant="hero" />
+        </motion.div>
       </div>
     </section>
   );
