@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
+import { useLocation } from "wouter";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -17,26 +18,44 @@ const tireBrands = [
   {
     name: "Dynamo",
     id: "dynamo",
-    models: ["MTR02"],
+    models: [
+      { name: "MTR02", slug: "mtr02" },
+    ],
   },
   {
     name: "APLUS",
     id: "aplus",
-    models: ["SL101", "DL301", "TL001"],
+    models: [
+      { name: "SL101", slug: "sl101" },
+      { name: "DL301", slug: "dl301" },
+      { name: "TL001", slug: "tl001" },
+    ],
   },
   {
     name: "RBP",
     id: "rbp",
-    models: ["Deliveror D", "Expressor T"],
+    models: [
+      { name: "Deliveror D", slug: "deliveror-d" },
+      { name: "Expressor T", slug: "expressor-t" },
+    ],
   },
   {
     name: "ARISUN",
     id: "arisun",
-    models: ["AT570", "AT552", "AT563", "AS673", "AS600+", "AD737", "AD759", "AD755"],
+    models: [
+      { name: "AT570", slug: "at570" },
+      { name: "AT552", slug: "at552" },
+      { name: "AT563", slug: "at563" },
+      { name: "AS673", slug: "as673" },
+      { name: "AS600+", slug: "as600" },
+      { name: "AD737", slug: "ad737" },
+      { name: "AD759", slug: "ad759" },
+      { name: "AD755", slug: "ad755" },
+    ],
   },
 ];
 
-function MobileTiresMenu({ scrollToSection }: { scrollToSection: (id: string) => void }) {
+function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void }) {
   const [expandedBrand, setExpandedBrand] = useState<string | null>(null);
 
   return (
@@ -57,12 +76,12 @@ function MobileTiresMenu({ scrollToSection }: { scrollToSection: (id: string) =>
               <div className="flex flex-col gap-1 pl-4 mt-1">
                 {brand.models.map((model) => (
                   <button
-                    key={model}
-                    onClick={() => scrollToSection("brands")}
+                    key={model.slug}
+                    onClick={() => onNavigate(`/${model.slug}`)}
                     className="text-left py-2 px-3 rounded-md hover-elevate text-sm text-muted-foreground"
-                    data-testid={`mobile-nav-model-${brand.id}-${model.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
+                    data-testid={`mobile-nav-model-${brand.id}-${model.slug}`}
                   >
-                    {model}
+                    {model.name}
                   </button>
                 ))}
               </div>
@@ -76,12 +95,18 @@ function MobileTiresMenu({ scrollToSection }: { scrollToSection: (id: string) =>
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [, navigate] = useLocation();
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
+    setMobileMenuOpen(false);
+  };
+
+  const navigateToPage = (path: string) => {
+    navigate(path);
     setMobileMenuOpen(false);
   };
 
@@ -193,12 +218,12 @@ export function Header() {
                         <DropdownMenuSubContent className="w-40">
                           {brand.models.map((model) => (
                             <DropdownMenuItem
-                              key={model}
-                              onClick={() => scrollToSection("brands")}
+                              key={model.slug}
+                              onClick={() => navigateToPage(`/${model.slug}`)}
                               className="cursor-pointer"
-                              data-testid={`nav-model-${brand.id}-${model.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
+                              data-testid={`nav-model-${brand.id}-${model.slug}`}
                             >
-                              {model}
+                              {model.name}
                             </DropdownMenuItem>
                           ))}
                         </DropdownMenuSubContent>
@@ -270,7 +295,7 @@ export function Header() {
               >
                 About
               </button>
-              <MobileTiresMenu scrollToSection={scrollToSection} />
+              <MobileTiresMenu onNavigate={navigateToPage} />
               <button
                 onClick={() => scrollToSection("blog")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
