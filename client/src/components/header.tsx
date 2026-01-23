@@ -275,7 +275,7 @@ export function Header() {
                 Careers
               </button>
               <button
-                onClick={() => scrollToSection("contact")}
+                onClick={() => navigateToPage("/contact")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
                 data-testid="nav-contact"
               >
@@ -339,7 +339,7 @@ export function Header() {
                 Careers
               </button>
               <button
-                onClick={() => scrollToSection("contact")}
+                onClick={() => navigateToPage("/contact")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
                 data-testid="mobile-nav-contact"
               >

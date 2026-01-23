@@ -108,13 +108,13 @@ export function Footer() {
                 </button>
               </li>
               <li>
-                <button
-                  onClick={() => scrollToSection("contact")}
+                <Link
+                  href="/contact"
                   className="text-background/70 hover-elevate px-2 py-1 rounded-md"
                   data-testid="footer-contact"
                 >
                   Contact
-                </button>
+                </Link>
               </li>
             </ul>
             <h4 className="font-semibold text-lg mt-6 mb-4">Tire Brands</h4>

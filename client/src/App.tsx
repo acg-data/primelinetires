@@ -23,11 +23,13 @@ import ArisunPage from "@/pages/arisun";
 import RBPPage from "@/pages/rbp";
 import DynamoPage from "@/pages/dynamo";
 import AplusPage from "@/pages/aplus";
+import ContactPage from "@/pages/contact";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/contact" component={ContactPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
