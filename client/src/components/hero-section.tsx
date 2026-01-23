@@ -97,7 +97,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.5 }}
-            className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6"
+            className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4"
           >
             {[
               { value: "30%", label: "Savings", id: "savings" },
@@ -105,9 +105,13 @@ export function HeroSection() {
               { value: "20mi", label: "Free Delivery", id: "delivery" },
               { value: "FET", label: "Included", id: "fet" },
             ].map((stat) => (
-              <div key={stat.label} className="text-center sm:text-left" data-testid={`stat-${stat.id}`}>
-                <div className="text-3xl sm:text-4xl font-bold text-white">{stat.value}</div>
-                <div className="text-sm text-white/60">{stat.label}</div>
+              <div 
+                key={stat.label} 
+                className="text-center p-4 rounded-lg bg-white/10 backdrop-blur border border-white/20"
+                data-testid={`stat-${stat.id}`}
+              >
+                <div className="text-2xl sm:text-3xl font-bold text-white">{stat.value}</div>
+                <div className="text-xs sm:text-sm text-white/70">{stat.label}</div>
               </div>
             ))}
           </motion.div>
