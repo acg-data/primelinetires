@@ -10,6 +10,7 @@ import SL101Page from "@/pages/sl101";
 import DL301Page from "@/pages/dl301";
 import TL001Page from "@/pages/tl001";
 import DeliverorDPage from "@/pages/deliveror-d";
+import ExpressorTPage from "@/pages/expressor-t";
 
 function Router() {
   return (
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/dl301" component={DL301Page} />
       <Route path="/tl001" component={TL001Page} />
       <Route path="/deliveror-d" component={DeliverorDPage} />
+      <Route path="/expressor-t" component={ExpressorTPage} />
       <Route component={NotFound} />
     </Switch>
   );
