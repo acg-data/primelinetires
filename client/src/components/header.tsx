@@ -95,13 +95,29 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [, navigate] = useLocation();
+  const [location, navigate] = useLocation();
 
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+    if (location !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    } else {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
     }
+    setMobileMenuOpen(false);
+  };
+
+  const navigateToHome = () => {
+    navigate("/");
+    window.scrollTo({ top: 0, behavior: "smooth" });
     setMobileMenuOpen(false);
   };
 
@@ -182,7 +198,7 @@ export function Header() {
 
             <nav className="hidden lg:flex items-center gap-6 flex-wrap">
               <button
-                onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                onClick={navigateToHome}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
                 data-testid="nav-home"
               >
@@ -282,7 +298,7 @@ export function Header() {
           <div className="lg:hidden border-t border-border bg-background">
             <nav className="container mx-auto px-4 py-4 flex flex-col gap-2">
               <button
-                onClick={() => { window.scrollTo({ top: 0, behavior: "smooth" }); setMobileMenuOpen(false); }}
+                onClick={navigateToHome}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
                 data-testid="mobile-nav-home"
               >
