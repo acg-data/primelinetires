@@ -41,11 +41,11 @@ export default function TL001Page() {
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               <Card className="overflow-hidden bg-white">
-                <CardContent className="p-6 flex items-center justify-center">
+                <CardContent className="p-4 flex items-center justify-center">
                   <img
                     src={aplusTL001}
                     alt="APLUS TL001 Trailer Tire"
-                    className="w-auto max-w-xs h-auto object-contain"
+                    className="w-auto max-w-[200px] h-auto object-contain"
                     data-testid="img-product"
                   />
                 </CardContent>
