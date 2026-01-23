@@ -1,22 +1,78 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Phone, Menu, X, MapPin, Clock, ChevronDown } from "lucide-react";
+import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
+  DropdownMenuSub,
+  DropdownMenuSubTrigger,
+  DropdownMenuSubContent,
+  DropdownMenuPortal,
 } from "@/components/ui/dropdown-menu";
 
-const tireCategories = [
-  { name: "Steer Tires", id: "steer" },
-  { name: "Drive Tires", id: "drive" },
-  { name: "Trailer Tires", id: "trailer" },
-  { name: "All Position Tires", id: "all-position" },
-  { name: "Off-Road Tires", id: "off-road" },
-  { name: "View All Brands", id: "brands" },
+const tireBrands = [
+  {
+    name: "Dynamo",
+    id: "dynamo",
+    models: ["MTR02"],
+  },
+  {
+    name: "APLUS",
+    id: "aplus",
+    models: ["SL101", "DL301", "TL001"],
+  },
+  {
+    name: "RBP",
+    id: "rbp",
+    models: ["Deliveror D", "Expressor T"],
+  },
+  {
+    name: "ARISUN",
+    id: "arisun",
+    models: ["AT570", "AT552", "AT563", "AS673", "AS600+", "AD737", "AD759", "AD755"],
+  },
 ];
+
+function MobileTiresMenu({ scrollToSection }: { scrollToSection: (id: string) => void }) {
+  const [expandedBrand, setExpandedBrand] = useState<string | null>(null);
+
+  return (
+    <div className="py-2 px-4">
+      <p className="text-sm font-medium text-muted-foreground mb-2">Commercial Semi Tires</p>
+      <div className="flex flex-col gap-1 pl-2">
+        {tireBrands.map((brand) => (
+          <div key={brand.id}>
+            <button
+              onClick={() => setExpandedBrand(expandedBrand === brand.id ? null : brand.id)}
+              className="w-full text-left py-2 px-3 rounded-md hover-elevate text-sm font-medium flex items-center justify-between"
+              data-testid={`mobile-nav-brand-${brand.id}`}
+            >
+              {brand.name}
+              <ChevronRight className={`h-4 w-4 transition-transform ${expandedBrand === brand.id ? 'rotate-90' : ''}`} />
+            </button>
+            {expandedBrand === brand.id && (
+              <div className="flex flex-col gap-1 pl-4 mt-1">
+                {brand.models.map((model) => (
+                  <button
+                    key={model}
+                    onClick={() => scrollToSection("brands")}
+                    className="text-left py-2 px-3 rounded-md hover-elevate text-sm text-muted-foreground"
+                    data-testid={`mobile-nav-model-${brand.id}-${model.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
+                  >
+                    {model}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -125,15 +181,29 @@ export function Header() {
                   </button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="start" className="w-48">
-                  {tireCategories.map((category) => (
-                    <DropdownMenuItem
-                      key={category.id}
-                      onClick={() => scrollToSection("brands")}
-                      className="cursor-pointer"
-                      data-testid={`nav-tire-${category.id}`}
-                    >
-                      {category.name}
-                    </DropdownMenuItem>
+                  {tireBrands.map((brand) => (
+                    <DropdownMenuSub key={brand.id}>
+                      <DropdownMenuSubTrigger
+                        className="cursor-pointer"
+                        data-testid={`nav-brand-${brand.id}`}
+                      >
+                        {brand.name}
+                      </DropdownMenuSubTrigger>
+                      <DropdownMenuPortal>
+                        <DropdownMenuSubContent className="w-40">
+                          {brand.models.map((model) => (
+                            <DropdownMenuItem
+                              key={model}
+                              onClick={() => scrollToSection("brands")}
+                              className="cursor-pointer"
+                              data-testid={`nav-model-${brand.id}-${model.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
+                            >
+                              {model}
+                            </DropdownMenuItem>
+                          ))}
+                        </DropdownMenuSubContent>
+                      </DropdownMenuPortal>
+                    </DropdownMenuSub>
                   ))}
                 </DropdownMenuContent>
               </DropdownMenu>
@@ -200,21 +270,7 @@ export function Header() {
               >
                 About
               </button>
-              <div className="py-2 px-4">
-                <p className="text-sm font-medium text-muted-foreground mb-2">Commercial Semi Tires</p>
-                <div className="flex flex-col gap-1 pl-2">
-                  {tireCategories.map((category) => (
-                    <button
-                      key={category.id}
-                      onClick={() => scrollToSection("brands")}
-                      className="text-left py-2 px-3 rounded-md hover-elevate text-sm"
-                      data-testid={`mobile-nav-tire-${category.id}`}
-                    >
-                      {category.name}
-                    </button>
-                  ))}
-                </div>
-              </div>
+              <MobileTiresMenu scrollToSection={scrollToSection} />
               <button
                 onClick={() => scrollToSection("blog")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
