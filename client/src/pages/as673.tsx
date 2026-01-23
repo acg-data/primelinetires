@@ -5,6 +5,7 @@ import { Phone } from "lucide-react";
 import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { QuoteForm } from "@/components/quote-form";
 import arisunAS673 from "@assets/image_1769200380674.png";
 
 const specifications = [
@@ -112,6 +113,15 @@ export default function AS673Page() {
                 </TableBody>
               </Table>
             </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.5 }}
+            className="mt-16 max-w-md mx-auto"
+          >
+            <QuoteForm />
           </motion.div>
         </div>
       </main>

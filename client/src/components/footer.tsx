@@ -1,13 +1,26 @@
 import { MapPin, Phone, Clock } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
+import { Link, useLocation } from "wouter";
+import logoImage from "@assets/image_1769200928561.png";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
+  const [location, navigate] = useLocation();
 
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+    if (location !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    } else {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
     }
   };
 
@@ -16,14 +29,14 @@ export function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">P</span>
-              </div>
-              <div>
-                <span className="font-bold text-lg">Prime Line Tires</span>
-              </div>
-            </div>
+            <Link href="/" className="block mb-6">
+              <img 
+                src={logoImage} 
+                alt="Prime Line Tires, Inc." 
+                className="h-12 w-auto brightness-0 invert"
+                data-testid="footer-logo"
+              />
+            </Link>
             <p className="text-background/70 mb-6">
               Southern California's trusted wholesale commercial truck tire supplier 
               since 1994. Quality tires at wholesale prices.
@@ -72,6 +85,11 @@ export function Footer() {
             <h4 className="font-semibold text-lg mb-6">Quick Links</h4>
             <ul className="space-y-3">
               <li>
+                <Link href="/" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-home">
+                  Home
+                </Link>
+              </li>
+              <li>
                 <button
                   onClick={() => scrollToSection("about")}
                   className="text-background/70 hover-elevate px-2 py-1 rounded-md"
@@ -82,38 +100,11 @@ export function Footer() {
               </li>
               <li>
                 <button
-                  onClick={() => scrollToSection("brands")}
+                  onClick={() => scrollToSection("careers")}
                   className="text-background/70 hover-elevate px-2 py-1 rounded-md"
-                  data-testid="footer-brands"
+                  data-testid="footer-careers"
                 >
-                  Tire Brands
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("services")}
-                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
-                  data-testid="footer-services"
-                >
-                  Services
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("testimonials")}
-                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
-                  data-testid="footer-reviews"
-                >
-                  Reviews
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection("faq")}
-                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
-                  data-testid="footer-faq"
-                >
-                  FAQ
+                  Careers
                 </button>
               </li>
               <li>
@@ -124,6 +115,29 @@ export function Footer() {
                 >
                   Contact
                 </button>
+              </li>
+            </ul>
+            <h4 className="font-semibold text-lg mt-6 mb-4">Tire Brands</h4>
+            <ul className="space-y-3">
+              <li>
+                <Link href="/dynamo" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-dynamo">
+                  Dynamo
+                </Link>
+              </li>
+              <li>
+                <Link href="/aplus" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-aplus">
+                  APLUS
+                </Link>
+              </li>
+              <li>
+                <Link href="/rbp" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-rbp">
+                  RBP
+                </Link>
+              </li>
+              <li>
+                <Link href="/arisun" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-arisun">
+                  ARISUN
+                </Link>
               </li>
             </ul>
           </div>
