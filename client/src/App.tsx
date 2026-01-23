@@ -22,6 +22,7 @@ import AD755Page from "@/pages/ad755";
 import ArisunPage from "@/pages/arisun";
 import RBPPage from "@/pages/rbp";
 import DynamoPage from "@/pages/dynamo";
+import AplusPage from "@/pages/aplus";
 
 function Router() {
   return (
@@ -44,6 +45,7 @@ function Router() {
       <Route path="/arisun" component={ArisunPage} />
       <Route path="/rbp" component={RBPPage} />
       <Route path="/dynamo" component={DynamoPage} />
+      <Route path="/aplus" component={AplusPage} />
       <Route component={NotFound} />
     </Switch>
   );
