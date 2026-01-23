@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
 import { useLocation } from "wouter";
+import logoImage from "@assets/image_1769200928561.png";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -184,17 +185,14 @@ export function Header() {
       <header className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 border-b border-border">
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between gap-4 h-16 md:h-20">
-            <div className="flex items-center gap-3">
-              <div className="flex items-center">
-                <div className="w-10 h-10 md:w-12 md:h-12 bg-primary rounded-full flex items-center justify-center">
-                  <span className="text-primary-foreground font-bold text-lg md:text-xl">P</span>
-                </div>
-              </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-lg md:text-xl tracking-tight">Prime Line Tires</span>
-                <span className="text-xs text-muted-foreground hidden sm:block">Wholesale Commercial Tires</span>
-              </div>
-            </div>
+            <button onClick={navigateToHome} className="flex items-center">
+              <img 
+                src={logoImage} 
+                alt="Prime Line Tires, Inc." 
+                className="h-10 md:h-12 w-auto"
+                data-testid="img-logo"
+              />
+            </button>
 
             <nav className="hidden lg:flex items-center gap-6 flex-wrap">
               <button
