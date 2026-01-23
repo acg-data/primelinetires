@@ -1,0 +1,83 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { motion } from "framer-motion";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { Link } from "wouter";
+
+import dynamoMTR02 from "@assets/image_1768786671498.png";
+
+const tireModels = [
+  {
+    name: "MTR02",
+    slug: "mtr02",
+    image: dynamoMTR02,
+    description: "The Dynamo MTR02 Regional Trailer tire is best suited for on highway trailer positions.",
+  },
+];
+
+export default function DynamoPage() {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      
+      <main className="flex-1 bg-background">
+        <div className="container mx-auto px-4 py-12 md:py-20">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-center mb-12"
+          >
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 italic" data-testid="text-brand-title">
+              Dynamo Tires by Sailun
+            </h1>
+            <p className="text-lg text-muted-foreground max-w-4xl mx-auto mb-4">
+              Produced in Vietnam under the supervision of the well-established Sailun-Factory, Dynamo offers an interesting variety of quality truck tyres in key sizes and patterns at very competitive prices.
+            </p>
+            <p className="text-muted-foreground max-w-4xl mx-auto">
+              Available in 17.5, 19.5 and 22.5 inch tyres with varying widths from 215-445 for Long Haul, Regional, On & Off Road and Urban applications.
+            </p>
+          </motion.div>
+
+          <div className="max-w-xl mx-auto">
+            {tireModels.map((tire, index) => (
+              <motion.div
+                key={tire.slug}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="h-full">
+                  <CardContent className="p-6">
+                    <div className="flex flex-col sm:flex-row gap-6">
+                      <div className="flex-shrink-0 flex items-center justify-center">
+                        <img
+                          src={tire.image}
+                          alt={`Dynamo ${tire.name}`}
+                          className="w-40 h-auto object-contain"
+                          data-testid={`img-tire-${tire.slug}`}
+                        />
+                      </div>
+                      <div className="flex-1 space-y-4">
+                        <h2 className="text-2xl font-bold">{tire.name}</h2>
+                        <p className="text-muted-foreground">{tire.description}</p>
+                        <Link href={`/${tire.slug}`}>
+                          <Button variant="outline" className="border-primary text-primary" data-testid={`button-view-${tire.slug}`}>
+                            View Details
+                          </Button>
+                        </Link>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
