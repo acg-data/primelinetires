@@ -16,6 +16,7 @@ import AT552Page from "@/pages/at552";
 import AT563Page from "@/pages/at563";
 import AS673Page from "@/pages/as673";
 import AS600Page from "@/pages/as600";
+import AD737Page from "@/pages/ad737";
 
 function Router() {
   return (
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/at563" component={AT563Page} />
       <Route path="/as673" component={AS673Page} />
       <Route path="/as600" component={AS600Page} />
+      <Route path="/ad737" component={AD737Page} />
       <Route component={NotFound} />
     </Switch>
   );
