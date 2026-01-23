@@ -118,30 +118,28 @@ export default function MTR02Page() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="mt-16"
           >
-            <Card>
-              <CardContent className="p-0">
-                <Table>
-                  <TableHeader>
-                    <TableRow className="bg-muted/50">
-                      <TableHead className="font-bold">Position</TableHead>
-                      <TableHead className="font-bold">Size</TableHead>
-                      <TableHead className="font-bold">Ply</TableHead>
-                      <TableHead className="font-bold">Price (FET Included)</TableHead>
+            <div className="overflow-hidden rounded-md border">
+              <Table>
+                <TableHeader>
+                  <TableRow className="bg-primary hover:bg-primary">
+                    <TableHead className="font-bold text-primary-foreground">Position</TableHead>
+                    <TableHead className="font-bold text-primary-foreground">Size</TableHead>
+                    <TableHead className="font-bold text-primary-foreground">Ply</TableHead>
+                    <TableHead className="font-bold text-primary-foreground">Price (FET Included)</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  {specifications.map((spec, index) => (
+                    <TableRow key={index} data-testid={`row-spec-${index}`}>
+                      <TableCell>{spec.position}</TableCell>
+                      <TableCell>{spec.size}</TableCell>
+                      <TableCell>{spec.ply}</TableCell>
+                      <TableCell className="font-semibold">{spec.price}</TableCell>
                     </TableRow>
-                  </TableHeader>
-                  <TableBody>
-                    {specifications.map((spec, index) => (
-                      <TableRow key={index} data-testid={`row-spec-${index}`}>
-                        <TableCell>{spec.position}</TableCell>
-                        <TableCell>{spec.size}</TableCell>
-                        <TableCell>{spec.ply}</TableCell>
-                        <TableCell className="font-semibold text-primary">{spec.price}</TableCell>
-                      </TableRow>
-                    ))}
-                  </TableBody>
-                </Table>
-              </CardContent>
-            </Card>
+                  ))}
+                </TableBody>
+              </Table>
+            </div>
           </motion.div>
         </div>
       </main>
