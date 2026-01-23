@@ -1,0 +1,209 @@
+import { MapPin, Phone, Clock } from "lucide-react";
+import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
+
+export function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  return (
+    <footer className="bg-foreground text-background">
+      <div className="container mx-auto px-4 py-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div className="lg:col-span-1">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                <span className="text-primary-foreground font-bold text-lg">P</span>
+              </div>
+              <div>
+                <span className="font-bold text-lg">Prime Line Tires</span>
+              </div>
+            </div>
+            <p className="text-background/70 mb-6">
+              Southern California's trusted wholesale commercial truck tire supplier 
+              since 1994. Quality tires at wholesale prices.
+            </p>
+            <div className="flex items-center gap-4">
+              <a
+                href="https://facebook.com/profile.php?id=61573764134148"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
+                data-testid="footer-facebook"
+              >
+                <SiFacebook className="h-5 w-5" />
+              </a>
+              <a
+                href="https://instagram.com/primelinetiresinc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
+                data-testid="footer-instagram"
+              >
+                <SiInstagram className="h-5 w-5" />
+              </a>
+              <a
+                href="https://yelp.com/biz/prime-line-tires-vernon-4"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
+                data-testid="footer-yelp"
+              >
+                <SiYelp className="h-5 w-5" />
+              </a>
+              <a
+                href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
+                data-testid="footer-google"
+              >
+                <SiGoogle className="h-5 w-5" />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-lg mb-6">Quick Links</h4>
+            <ul className="space-y-3">
+              <li>
+                <button
+                  onClick={() => scrollToSection("about")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-about"
+                >
+                  About Us
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => scrollToSection("brands")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-brands"
+                >
+                  Tire Brands
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => scrollToSection("services")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-services"
+                >
+                  Services
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => scrollToSection("testimonials")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-reviews"
+                >
+                  Reviews
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => scrollToSection("faq")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-faq"
+                >
+                  FAQ
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => scrollToSection("contact")}
+                  className="text-background/70 hover-elevate px-2 py-1 rounded-md"
+                  data-testid="footer-contact"
+                >
+                  Contact
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-lg mb-6">Contact Info</h4>
+            <ul className="space-y-4">
+              <li className="flex items-start gap-3">
+                <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                <a
+                  href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-background/70 hover-elevate px-1 py-0.5 rounded-md"
+                  data-testid="footer-address"
+                >
+                  2104 E 57th Street
+                  <br />
+                  Vernon, CA 90058
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="h-5 w-5 text-primary flex-shrink-0" />
+                <a
+                  href="tel:3233425080"
+                  className="text-background/70 hover-elevate px-1 py-0.5 rounded-md"
+                  data-testid="footer-phone"
+                >
+                  (323) 342-5080
+                </a>
+              </li>
+              <li className="flex items-start gap-3">
+                <Clock className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                <div className="text-background/70">
+                  <p>Mon-Fri: 7:00 AM - 5:00 PM</p>
+                  <p>Sat: By Appointment</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-lg mb-6">Payment Methods</h4>
+            <div className="grid grid-cols-3 gap-3">
+              {["Visa", "MC", "Amex", "Discover", "Apple", "Google"].map((method) => (
+                <div
+                  key={method}
+                  className="bg-background/10 rounded-md py-2 px-3 text-center text-xs"
+                >
+                  {method}
+                </div>
+              ))}
+            </div>
+            <div className="mt-6">
+              <p className="text-sm text-background/60 mb-2">
+                We've been helping the trucking industry for more than 30 years.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-background/10 mt-12 pt-8">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 flex-wrap">
+            <p className="text-sm text-background/60">
+              © {currentYear} Prime Line Tires, Inc. All Rights Reserved.
+            </p>
+            <div className="flex items-center gap-6 text-sm flex-wrap">
+              <a href="#" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-privacy">
+                Privacy Policy
+              </a>
+              <a href="#" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-terms">
+                Terms of Use
+              </a>
+              <a href="#" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-return">
+                Return Policy
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

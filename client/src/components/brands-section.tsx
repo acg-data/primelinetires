@@ -1,0 +1,97 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { motion } from "framer-motion";
+import { ExternalLink } from "lucide-react";
+
+const brands = [
+  {
+    name: "Arisun",
+    description: "Premium truck tires for long-haul performance",
+    color: "bg-gradient-to-br from-red-50 to-red-100 dark:from-red-950/30 dark:to-red-900/20",
+  },
+  {
+    name: "Dynamo",
+    description: "Durable tires built for demanding conditions",
+    color: "bg-gradient-to-br from-blue-50 to-blue-100 dark:from-blue-950/30 dark:to-blue-900/20",
+  },
+  {
+    name: "RBP",
+    description: "Rolling Big Power performance tires",
+    color: "bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800/30 dark:to-gray-700/20",
+  },
+  {
+    name: "APLUS",
+    description: "Value-focused quality commercial tires",
+    color: "bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-950/30 dark:to-yellow-900/20",
+  },
+];
+
+export function BrandsSection() {
+  return (
+    <section id="brands" className="py-20 md:py-28 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="text-center mb-12"
+        >
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+            Our <span className="text-primary">Top Brands</span>
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            We carry only quality tire brands that we trust for our own fleet. 
+            Every tire we sell meets our high standards for durability and performance.
+          </p>
+        </motion.div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {brands.map((brand, index) => (
+            <motion.div
+              key={brand.name}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: index * 0.1 }}
+            >
+              <Card className="h-full hover-elevate overflow-visible cursor-pointer group" data-testid={`card-brand-${brand.name.toLowerCase()}`}>
+                <CardContent className="p-6">
+                  <div
+                    className={`w-full h-24 rounded-md ${brand.color} flex items-center justify-center mb-4 group-hover:scale-[1.02] transition-transform duration-300`}
+                  >
+                    <span className="text-2xl font-bold text-foreground">{brand.name}</span>
+                  </div>
+                  <h3 className="font-semibold text-lg mb-2 flex items-center gap-2">
+                    {brand.name}
+                    <ExternalLink className="h-4 w-4 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity" />
+                  </h3>
+                  <p className="text-sm text-muted-foreground">{brand.description}</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+          ))}
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="mt-12 text-center"
+        >
+          <p className="text-muted-foreground">
+            Looking for a specific brand or size?{" "}
+            <a
+              href="tel:3233425080"
+              className="text-primary font-medium hover-elevate px-1 rounded-md"
+              data-testid="link-call-brands"
+            >
+              Call us today
+            </a>{" "}
+            for availability and pricing.
+          </p>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
