@@ -75,6 +75,13 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
             </button>
             {expandedBrand === brand.id && (
               <div className="flex flex-col gap-1 pl-4 mt-1">
+                <button
+                  onClick={() => onNavigate(`/${brand.id}`)}
+                  className="text-left py-2 px-3 rounded-md hover-elevate text-sm font-medium text-primary"
+                  data-testid={`mobile-nav-brand-page-${brand.id}`}
+                >
+                  View All {brand.name}
+                </button>
                 {brand.models.map((model) => (
                   <button
                     key={model.slug}
@@ -230,6 +237,13 @@ export function Header() {
                       </DropdownMenuSubTrigger>
                       <DropdownMenuPortal>
                         <DropdownMenuSubContent className="w-40">
+                          <DropdownMenuItem
+                            onClick={() => navigateToPage(`/${brand.id}`)}
+                            className="cursor-pointer font-medium border-b border-border mb-1"
+                            data-testid={`nav-brand-page-${brand.id}`}
+                          >
+                            View All {brand.name}
+                          </DropdownMenuItem>
                           {brand.models.map((model) => (
                             <DropdownMenuItem
                               key={model.slug}
