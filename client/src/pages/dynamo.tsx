@@ -5,7 +5,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Link } from "wouter";
 
-import dynamoMTR02 from "@assets/image_1768786671498.png";
+import dynamoMTR02 from "@assets/image_1769199546959.png";
 
 const tireModels = [
   {
