@@ -14,6 +14,7 @@ import ExpressorTPage from "@/pages/expressor-t";
 import AT570Page from "@/pages/at570";
 import AT552Page from "@/pages/at552";
 import AT563Page from "@/pages/at563";
+import AS673Page from "@/pages/as673";
 
 function Router() {
   return (
@@ -28,6 +29,7 @@ function Router() {
       <Route path="/at570" component={AT570Page} />
       <Route path="/at552" component={AT552Page} />
       <Route path="/at563" component={AT563Page} />
+      <Route path="/as673" component={AS673Page} />
       <Route component={NotFound} />
     </Switch>
   );
