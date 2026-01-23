@@ -41,11 +41,11 @@ export default function SL101Page() {
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               <Card className="overflow-hidden bg-white">
-                <CardContent className="p-8 flex items-center justify-center">
+                <CardContent className="p-6 flex items-center justify-center">
                   <img
                     src={aplusSL101}
                     alt="APLUS SL101 Steer Tire"
-                    className="w-full max-w-md h-auto object-contain"
+                    className="w-auto max-w-xs h-auto object-contain"
                     data-testid="img-product"
                   />
                 </CardContent>
