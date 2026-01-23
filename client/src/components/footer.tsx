@@ -43,7 +43,7 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-4">
               <a
-                href="https://facebook.com/profile.php?id=61573764134148"
+                href="https://www.facebook.com/PrimeLineTiresInc/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
@@ -52,7 +52,7 @@ export function Footer() {
                 <SiFacebook className="h-5 w-5" />
               </a>
               <a
-                href="https://instagram.com/primelinetiresinc/"
+                href="https://www.instagram.com/primelinetiresinc/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
@@ -61,7 +61,7 @@ export function Footer() {
                 <SiInstagram className="h-5 w-5" />
               </a>
               <a
-                href="https://yelp.com/biz/prime-line-tires-vernon-4"
+                href="https://www.yelp.com/biz/prime-line-tires-vernon-4"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
@@ -70,7 +70,7 @@ export function Footer() {
                 <SiYelp className="h-5 w-5" />
               </a>
               <a
-                href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc."
+                href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc./@33.9909741,-118.2342333,17z/data=!4m6!3m5!1s0x80c2c900311f2f65:0x73621a062e2804fa!8m2!3d33.9909741!4d-118.2342333!16s%2Fg%2F11x2ltssdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
@@ -148,7 +148,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <a
-                  href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc."
+                  href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc./@33.9909741,-118.2342333,17z/data=!4m6!3m5!1s0x80c2c900311f2f65:0x73621a062e2804fa!8m2!3d33.9909741!4d-118.2342333!16s%2Fg%2F11x2ltssdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-background/70 hover-elevate px-1 py-0.5 rounded-md"

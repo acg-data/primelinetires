@@ -150,7 +150,7 @@ export function Header() {
           </div>
           <div className="flex items-center gap-4">
             <a
-              href="https://facebook.com/profile.php?id=61573764134148"
+              href="https://www.facebook.com/PrimeLineTiresInc/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
@@ -159,7 +159,7 @@ export function Header() {
               <SiFacebook className="h-4 w-4" />
             </a>
             <a
-              href="https://instagram.com/primelinetiresinc/"
+              href="https://www.instagram.com/primelinetiresinc/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
@@ -168,7 +168,7 @@ export function Header() {
               <SiInstagram className="h-4 w-4" />
             </a>
             <a
-              href="https://yelp.com/biz/prime-line-tires-vernon-4"
+              href="https://www.yelp.com/biz/prime-line-tires-vernon-4"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
@@ -177,7 +177,7 @@ export function Header() {
               <SiYelp className="h-4 w-4" />
             </a>
             <a
-              href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc."
+              href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc./@33.9909741,-118.2342333,17z/data=!4m6!3m5!1s0x80c2c900311f2f65:0x73621a062e2804fa!8m2!3d33.9909741!4d-118.2342333!16s%2Fg%2F11x2ltssdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
