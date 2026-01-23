@@ -1,7 +1,22 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Phone, Menu, X, MapPin, Clock } from "lucide-react";
+import { Phone, Menu, X, MapPin, Clock, ChevronDown } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+
+const tireCategories = [
+  { name: "Steer Tires", id: "steer" },
+  { name: "Drive Tires", id: "drive" },
+  { name: "Trailer Tires", id: "trailer" },
+  { name: "All Position Tires", id: "all-position" },
+  { name: "Off-Road Tires", id: "off-road" },
+  { name: "View All Brands", id: "brands" },
+];
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -84,7 +99,14 @@ export function Header() {
               </div>
             </div>
 
-            <nav className="hidden lg:flex items-center gap-8 flex-wrap">
+            <nav className="hidden lg:flex items-center gap-6 flex-wrap">
+              <button
+                onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
+                data-testid="nav-home"
+              >
+                Home
+              </button>
               <button
                 onClick={() => scrollToSection("about")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
@@ -92,33 +114,42 @@ export function Header() {
               >
                 About
               </button>
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <button
+                    className="text-sm font-medium hover-elevate px-2 py-1 rounded-md flex items-center gap-1"
+                    data-testid="nav-tires-dropdown"
+                  >
+                    Commercial Semi Tires
+                    <ChevronDown className="h-4 w-4" />
+                  </button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  {tireCategories.map((category) => (
+                    <DropdownMenuItem
+                      key={category.id}
+                      onClick={() => scrollToSection("brands")}
+                      className="cursor-pointer"
+                      data-testid={`nav-tire-${category.id}`}
+                    >
+                      {category.name}
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
               <button
-                onClick={() => scrollToSection("brands")}
+                onClick={() => scrollToSection("blog")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
-                data-testid="nav-brands"
+                data-testid="nav-blog"
               >
-                Brands
+                Blog
               </button>
               <button
-                onClick={() => scrollToSection("services")}
+                onClick={() => scrollToSection("careers")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
-                data-testid="nav-services"
+                data-testid="nav-careers"
               >
-                Services
-              </button>
-              <button
-                onClick={() => scrollToSection("testimonials")}
-                className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
-                data-testid="nav-testimonials"
-              >
-                Reviews
-              </button>
-              <button
-                onClick={() => scrollToSection("faq")}
-                className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
-                data-testid="nav-faq"
-              >
-                FAQ
+                Careers
               </button>
               <button
                 onClick={() => scrollToSection("contact")}
@@ -156,39 +187,47 @@ export function Header() {
           <div className="lg:hidden border-t border-border bg-background">
             <nav className="container mx-auto px-4 py-4 flex flex-col gap-2">
               <button
+                onClick={() => { window.scrollTo({ top: 0, behavior: "smooth" }); setMobileMenuOpen(false); }}
+                className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
+                data-testid="mobile-nav-home"
+              >
+                Home
+              </button>
+              <button
                 onClick={() => scrollToSection("about")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
                 data-testid="mobile-nav-about"
               >
                 About
               </button>
+              <div className="py-2 px-4">
+                <p className="text-sm font-medium text-muted-foreground mb-2">Commercial Semi Tires</p>
+                <div className="flex flex-col gap-1 pl-2">
+                  {tireCategories.map((category) => (
+                    <button
+                      key={category.id}
+                      onClick={() => scrollToSection("brands")}
+                      className="text-left py-2 px-3 rounded-md hover-elevate text-sm"
+                      data-testid={`mobile-nav-tire-${category.id}`}
+                    >
+                      {category.name}
+                    </button>
+                  ))}
+                </div>
+              </div>
               <button
-                onClick={() => scrollToSection("brands")}
+                onClick={() => scrollToSection("blog")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
-                data-testid="mobile-nav-brands"
+                data-testid="mobile-nav-blog"
               >
-                Brands
+                Blog
               </button>
               <button
-                onClick={() => scrollToSection("services")}
+                onClick={() => scrollToSection("careers")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
-                data-testid="mobile-nav-services"
+                data-testid="mobile-nav-careers"
               >
-                Services
-              </button>
-              <button
-                onClick={() => scrollToSection("testimonials")}
-                className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
-                data-testid="mobile-nav-testimonials"
-              >
-                Reviews
-              </button>
-              <button
-                onClick={() => scrollToSection("faq")}
-                className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
-                data-testid="mobile-nav-faq"
-              >
-                FAQ
+                Careers
               </button>
               <button
                 onClick={() => scrollToSection("contact")}
