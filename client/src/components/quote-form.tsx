@@ -72,7 +72,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
   const bgClass = isHero ? "bg-primary/90 backdrop-blur" : "bg-primary";
 
   return (
-    <div className={`${bgClass} rounded-lg p-8 shadow-2xl`}>
+    <div className={`${bgClass} rounded-lg p-8 shadow-2xl max-w-sm mx-auto`}>
       <div className="text-center mb-6">
         <p className="text-white/90 text-lg">Get a <span className="font-bold underline">FREE</span></p>
         <h2 className="text-2xl md:text-3xl font-bold text-white">
