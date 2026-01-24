@@ -2,17 +2,14 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
-import { useLocation } from "wouter";
+import { useLocation, Link } from "wouter";
 import logoImage from "@assets/image_1769200928561.png";
+import { locations } from "@shared/locations";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-  DropdownMenuSub,
-  DropdownMenuSubTrigger,
-  DropdownMenuSubContent,
-  DropdownMenuPortal,
 } from "@/components/ui/dropdown-menu";
 
 const tireBrands = [
@@ -55,6 +52,10 @@ const tireBrands = [
     ],
   },
 ];
+
+const featuredLocations = locations
+  .filter(loc => loc.tier <= 2)
+  .sort((a, b) => a.city.localeCompare(b.city));
 
 function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void }) {
   const [expandedBrand, setExpandedBrand] = useState<string | null>(null);

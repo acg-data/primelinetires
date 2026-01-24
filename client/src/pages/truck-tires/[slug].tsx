@@ -11,21 +11,35 @@ import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { Helmet } from "react-helmet-async";
+import { locations } from "@shared/locations";
+import { useRoute } from "wouter";
+import NotFound from "@/pages/not-found";
 
-export default function LosAngelesPage() {
+export default function DynamicLocationPage() {
+  const [match, params] = useRoute("/truck-tires/:slug");
+  const slug = params?.slug;
+  const location = locations.find(l => l.slug === slug);
+  
+  if (!location) {
+    return <NotFound />;
+  }
+
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Los Angeles's #1 Commercial Truck Tire Company | Prime Line Tires</title>
-        <meta name="description" content="Looking for truck tires in Los Angeles? Prime Line Tires is the #1 commercial truck tire company in LA, offering wholesale prices, free delivery, and expert service." />
-        <link rel="canonical" href="https://primelinetires.com/truck-tires/los-angeles" />
+        <title>{location.metaTitle}</title>
+        <meta name="description" content={location.metaDescription} />
+        <link rel="canonical" href={`https://primelinetires.com/truck-tires/${location.slug}`} />
+        <meta property="og:title" content={location.metaTitle} />
+        <meta property="og:description" content={location.metaDescription} />
+        <meta property="og:url" content={`https://primelinetires.com/truck-tires/${location.slug}`} />
       </Helmet>
       <Header />
       <main>
         <HeroSection 
           title={
             <>
-              Los Angeles's #1{" "}
+              {location.city}'s #1{" "}
               <span className="text-primary">Commercial Truck Tire Company</span>
             </>
           }

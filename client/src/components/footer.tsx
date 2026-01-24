@@ -3,24 +3,6 @@ import { SiFacebook, SiInstagram, SiYelp, SiGoogle, SiVisa, SiMastercard, SiAmer
 import { Link, useLocation } from "wouter";
 import logoImage from "@assets/image_1769200928561.png";
 
-const topLocations = [
-  { slug: "los-angeles", city: "Los Angeles", state: "CA" },
-  { slug: "san-diego", city: "San Diego", state: "CA" },
-  { slug: "long-beach", city: "Long Beach", state: "CA" },
-  { slug: "anaheim", city: "Anaheim", state: "CA" },
-  { slug: "riverside", city: "Riverside", state: "CA" },
-  { slug: "irvine", city: "Irvine", state: "CA" },
-  { slug: "santa-ana", city: "Santa Ana", state: "CA" },
-  { slug: "fontana", city: "Fontana", state: "CA" },
-  { slug: "huntington-beach", city: "Huntington Beach", state: "CA" },
-  { slug: "glendale", city: "Glendale", state: "CA" },
-  { slug: "santa-clarita", city: "Santa Clarita", state: "CA" },
-  { slug: "san-bernardino", city: "San Bernardino", state: "CA" },
-  { slug: "moreno-valley", city: "Moreno Valley", state: "CA" },
-  { slug: "ontario", city: "Ontario", state: "CA" },
-  { slug: "rancho-cucamonga", city: "Rancho Cucamonga", state: "CA" },
-];
-
 export function Footer() {
   const currentYear = new Date().getFullYear();
   const [location, navigate] = useLocation();
@@ -45,7 +27,7 @@ export function Footer() {
   return (
     <footer className="bg-foreground text-background">
       <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-1">
             <Link href="/" className="block mb-6">
               <img 
@@ -161,23 +143,6 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-lg mb-4">Service Areas</h4>
-            <ul className="space-y-2 max-h-48 overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-background/20 scrollbar-track-transparent">
-              {topLocations.map((loc) => (
-                <li key={loc.slug}>
-                  <Link 
-                    href={`/truck-tires/${loc.slug}`}
-                    className="text-background/70 hover-elevate px-2 py-1 rounded-md text-sm flex items-center gap-2"
-                  >
-                    <MapPin className="h-3 w-3 flex-shrink-0" />
-                    {loc.city}, {loc.state}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
             <h4 className="font-semibold text-lg mb-6">Contact Info</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
@@ -212,11 +177,9 @@ export function Footer() {
                 </div>
               </li>
             </ul>
-          </div>
-
-          <div>
-            <h4 className="font-semibold text-lg mb-6">Payment Methods</h4>
-            <div className="grid grid-cols-3 gap-3">
+            
+            <h4 className="font-semibold text-lg mt-8 mb-6">Payment Methods</h4>
+            <div className="grid grid-cols-3 gap-3 max-w-[200px]">
               <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
                 <SiVisa className="h-6 w-10" />
               </div>
@@ -235,11 +198,6 @@ export function Footer() {
               <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
                 <SiGooglepay className="h-6 w-10" />
               </div>
-            </div>
-            <div className="mt-6">
-              <p className="text-sm text-background/60 mb-2">
-                We've been helping the trucking industry for more than 30 years.
-              </p>
             </div>
           </div>
         </div>

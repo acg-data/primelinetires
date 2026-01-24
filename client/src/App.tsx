@@ -25,7 +25,8 @@ import DynamoPage from "@/pages/dynamo";
 import AplusPage from "@/pages/aplus";
 import ContactPage from "@/pages/contact";
 import CareersPage from "@/pages/careers";
-import LosAngelesPage from "@/pages/truck-tires/los-angeles";
+import LocationsPage from "@/pages/locations";
+import DynamicLocationPage from "@/pages/truck-tires/[slug]";
 
 function Router() {
   return (
@@ -33,6 +34,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/careers" component={CareersPage} />
+      <Route path="/locations" component={LocationsPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
@@ -51,7 +53,7 @@ function Router() {
       <Route path="/rbp" component={RBPPage} />
       <Route path="/dynamo" component={DynamoPage} />
       <Route path="/aplus" component={AplusPage} />
-      <Route path="/truck-tires/los-angeles" component={LosAngelesPage} />
+      <Route path="/truck-tires/:slug" component={DynamicLocationPage} />
       <Route component={NotFound} />
     </Switch>
   );
