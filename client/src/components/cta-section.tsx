@@ -2,13 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Phone, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
-interface CTASectionProps {
-  city?: string;
-}
-
-export function CTASection({ city }: CTASectionProps = {}) {
-  const locationText = city ? `in ${city}` : "";
-  
+export function CTASection() {
   const scrollToContact = () => {
     const element = document.getElementById("contact");
     if (element) {
@@ -36,11 +30,11 @@ export function CTASection({ city }: CTASectionProps = {}) {
           className="max-w-3xl mx-auto text-center"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
-            Ready to Save on <span className="text-primary">Premium Tires</span> {locationText}?
+            Ready to Save on <span className="text-primary">Premium Tires?</span>
           </h2>
           <p className="text-lg md:text-xl text-background/80 mb-8">
             Join hundreds of satisfied trucking companies and owner-operators who trust 
-            Prime Line Tires {locationText} for their wholesale tire needs. Get your free quote today 
+            Prime Line Tires for their wholesale tire needs. Get your free quote today 
             and start saving up to 30% off retail.
           </p>
 

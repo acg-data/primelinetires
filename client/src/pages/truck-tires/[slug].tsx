@@ -1,6 +1,4 @@
-import { locationData, getLocationBySlug } from "@shared/locations";
 import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
 import { HeroSection } from "@/components/hero-section";
 import { TrustBadges } from "@/components/trust-badges";
 import { BrandsSection } from "@/components/brands-section";
@@ -11,15 +9,17 @@ import { TestimonialsSection } from "@/components/testimonials-section";
 import { FAQSection } from "@/components/faq-section";
 import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
+import { Footer } from "@/components/footer";
 import { Helmet } from "react-helmet-async";
-import { useParams } from "wouter";
+import { locations } from "@shared/locations";
+import { motion } from "framer-motion";
 
 interface LocationPageProps {
   params: { slug: string };
 }
 
 export default function LocationPage({ params }: LocationPageProps) {
-  const location = getLocationBySlug(params.slug);
+  const location = locations.find(l => l.slug === params.slug);
   
   if (!location) {
     return (
@@ -42,26 +42,6 @@ export default function LocationPage({ params }: LocationPageProps) {
         <meta property="og:title" content={location.metaTitle} />
         <meta property="og:description" content={location.metaDescription} />
         <meta property="og:url" content={`https://primelinetires.com/truck-tires/${location.slug}`} />
-        <script type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "AutoPartsStore",
-            "name": "Prime Line Tires",
-            "description": `Commercial truck tires and tire services in ${location.city}, ${location.state}`,
-            "areaServed": {
-              "@type": "Place",
-              "name": `${location.city}, ${location.state} Metropolitan Area`
-            },
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": location.city,
-              "addressRegion": location.state,
-              "addressCountry": "US"
-            },
-            "url": `https://primelinetires.com/truck-tires/${location.slug}`,
-            "telephone": "+1-818-000-0000"
-          })}
-        </script>
       </Helmet>
 
       <div className="min-h-screen bg-background">
@@ -69,14 +49,14 @@ export default function LocationPage({ params }: LocationPageProps) {
         <main>
           <LocationHero location={location} />
           <TrustBadges />
-          <LocationAbout location={location} />
+          <AboutSection />
           <BrandsSection />
           <ServicesSection />
           <HowItWorks />
           <TestimonialsSection />
-          <LocationFAQ location={location} />
-          <ContactSection city={location.city} state={location.state} />
-          <CTASection city={location.city} />
+          <FAQSection />
+          <ContactSection />
+          <CTASection />
         </main>
         <Footer />
       </div>
@@ -84,7 +64,7 @@ export default function LocationPage({ params }: LocationPageProps) {
   );
 }
 
-function LocationHero({ location }: { location: locationData }) {
+function LocationHero({ location }: { location: any }) {
   return (
     <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
       <div 
@@ -98,20 +78,41 @@ function LocationHero({ location }: { location: locationData }) {
       
       <div className="relative z-10 container mx-auto px-4 py-20">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6 border border-white/20">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6 border border-white/20"
+          >
             <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-            <span className="text-sm font-medium text-white">Serving {location.city} & Surrounding Areas</span>
-          </div>
+            <span className="text-sm font-medium text-white">Southern California</span>
+          </motion.div>
           
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-            {location.heroTitle}
-          </h1>
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight"
+          >
+            {location.city}'s #1 Commercial Truck Tire Company
+          </motion.h1>
           
-          <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto leading-relaxed">
-            {location.heroSubtitle}
-          </p>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto leading-relaxed"
+          >
+            Premium wholesale truck tires at unbeatable prices. Free local delivery available. 
+            Serving commercial fleets throughout {location.city} and all of Southern California.
+          </motion.p>
           
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4"
+          >
             <a 
               href="tel:+18180000000"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white text-slate-900 px-8 py-4 rounded-lg font-bold hover:bg-gray-100 transition-all duration-300 shadow-lg hover:shadow-xl"
@@ -127,16 +128,21 @@ function LocationHero({ location }: { location: locationData }) {
             >
               Get A Quote
             </a>
-          </div>
+          </motion.div>
           
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6">
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-              <div className="text-3xl font-bold text-white">{location.population.toLocaleString()}+</div>
-              <div className="text-sm text-gray-300">Population Served</div>
-            </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.4 }}
+            className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6"
+          >
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/10">
               <div className="text-3xl font-bold text-white">50+</div>
               <div className="text-sm text-gray-300">Truck Tire Brands</div>
+            </div>
+            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/10">
+              <div className="text-3xl font-bold text-white">30+</div>
+              <div className="text-sm text-gray-300">Years Experience</div>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/10">
               <div className="text-3xl font-bold text-white">24/7</div>
@@ -146,130 +152,7 @@ function LocationHero({ location }: { location: locationData }) {
               <div className="text-3xl font-bold text-white">Free</div>
               <div className="text-sm text-gray-300">Local Delivery</div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function LocationAbout({ location }: { location: locationData }) {
-  return (
-    <section className="py-20 bg-white">
-      <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
-              Serving {location.city}, {location.state} & Surrounding Areas
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Your Trusted {location.city} Commercial Truck Tire Dealer
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Prime Line Tires is proud to serve commercial fleets throughout {location.city} and {location.county}. 
-              With years of experience in the truck tire industry, we understand the unique needs of local businesses 
-              and transportation companies.
-            </p>
-          </div>
-          
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Serving {location.city} Since Day One
-              </h3>
-              <p className="text-gray-600 mb-6 leading-relaxed">
-                As a leading commercial truck tire dealer in {location.city}, {location.state}, we specialize in providing 
-                high-quality tires and exceptional service to fleet operators, trucking companies, and commercial vehicle owners.
-              </p>
-              <p className="text-gray-600 mb-6 leading-relaxed">
-                Our team understands the challenges that {location.city} businesses face, from port operations to 
-                warehouse distribution. We offer competitive wholesale pricing, fast delivery, and professional 
-                installation services tailored to your fleet's needs.
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {location.serviceAreas.slice(0, 6).map((area, index) => (
-                  <span 
-                    key={index}
-                    className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm"
-                  >
-                    {area}
-                  </span>
-                ))}
-                {location.serviceAreas.length > 6 && (
-                  <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
-                    +{location.serviceAreas.length - 6} more
-                  </span>
-                )}
-              </div>
-            </div>
-            
-            <div className="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-8 text-white">
-              <h4 className="text-xl font-bold mb-6">Service Areas in {location.city}</h4>
-              <ul className="space-y-3">
-                {location.serviceAreas.map((area, index) => (
-                  <li key={index} className="flex items-center gap-3">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-green-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                      <polyline points="22 4 12 14.01 9 11.01" />
-                    </svg>
-                    <span>{area}, {location.state}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function LocationFAQ({ location }: { location: locationData }) {
-  const faqItems = location.faqQuestions.map((question, index) => ({
-    question,
-    answer: location.faqAnswers[index]
-  }));
-
-  return (
-    <section className="py-20 bg-gray-50" id="faq">
-      <div className="container mx-auto px-4">
-        <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
-              Frequently Asked Questions
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Common Questions About {location.city} Truck Tires
-            </h2>
-          </div>
-          
-          <div className="space-y-4">
-            {faqItems.map((item, index) => (
-              <details 
-                key={index}
-                className="group bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden"
-              >
-                <summary className="flex items-center justify-between cursor-pointer p-6 font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
-                  <span>{item.question}</span>
-                  <svg 
-                    xmlns="http://www.w3.org/2000/svg" 
-                    className="h-5 w-5 text-gray-500 group-open:rotate-180 transition-transform"
-                    viewBox="0 0 24 24" 
-                    fill="none" 
-                    stroke="currentColor" 
-                    strokeWidth="2" 
-                    strokeLinecap="round" 
-                    strokeLinejoin="round"
-                  >
-                    <polyline points="6 9 12 15 18 9" />
-                  </svg>
-                </summary>
-                <div className="px-6 pb-6 text-gray-600 leading-relaxed border-t border-gray-100 pt-4">
-                  {item.answer}
-                </div>
-              </details>
-            ))}
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
