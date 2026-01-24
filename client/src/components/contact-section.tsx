@@ -38,7 +38,13 @@ const contactFormSchema = z.object({
 
 type ContactFormData = z.infer<typeof contactFormSchema>;
 
-export function ContactSection() {
+interface ContactSectionProps {
+  city?: string;
+  state?: string;
+}
+
+export function ContactSection({ city, state }: ContactSectionProps = {}) {
+  const locationText = city && state ? `${city}, ${state}` : "Southern California";
   const { toast } = useToast();
   
   const form = useForm<ContactFormData>({
@@ -88,10 +94,10 @@ export function ContactSection() {
           className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Get Your <span className="text-primary">Free Quote</span>
+            Get Your <span className="text-primary">Free Quote</span> in {locationText}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Ready to save on premium commercial truck tires? Fill out the form below 
+            Ready to save on premium commercial truck tires in {locationText}? Fill out the form below 
             or give us a call. We'll get back to you within 24 hours.
           </p>
         </motion.div>

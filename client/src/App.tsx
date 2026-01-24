@@ -25,6 +25,7 @@ import DynamoPage from "@/pages/dynamo";
 import AplusPage from "@/pages/aplus";
 import ContactPage from "@/pages/contact";
 import CareersPage from "@/pages/careers";
+import LocationPage from "@/pages/truck-tires/[slug]";
 
 function Router() {
   return (
@@ -50,6 +51,7 @@ function Router() {
       <Route path="/rbp" component={RBPPage} />
       <Route path="/dynamo" component={DynamoPage} />
       <Route path="/aplus" component={AplusPage} />
+      <Route path="/truck-tires/:slug" component={LocationPage} />
       <Route component={NotFound} />
     </Switch>
   );

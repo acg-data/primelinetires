@@ -3,6 +3,24 @@ import { SiFacebook, SiInstagram, SiYelp, SiGoogle, SiVisa, SiMastercard, SiAmer
 import { Link, useLocation } from "wouter";
 import logoImage from "@assets/image_1769200928561.png";
 
+const topLocations = [
+  { slug: "los-angeles", city: "Los Angeles", state: "CA" },
+  { slug: "san-diego", city: "San Diego", state: "CA" },
+  { slug: "long-beach", city: "Long Beach", state: "CA" },
+  { slug: "anaheim", city: "Anaheim", state: "CA" },
+  { slug: "riverside", city: "Riverside", state: "CA" },
+  { slug: "irvine", city: "Irvine", state: "CA" },
+  { slug: "santa-ana", city: "Santa Ana", state: "CA" },
+  { slug: "fontana", city: "Fontana", state: "CA" },
+  { slug: "huntington-beach", city: "Huntington Beach", state: "CA" },
+  { slug: "glendale", city: "Glendale", state: "CA" },
+  { slug: "santa-clarita", city: "Santa Clarita", state: "CA" },
+  { slug: "san-bernardino", city: "San Bernardino", state: "CA" },
+  { slug: "moreno-valley", city: "Moreno Valley", state: "CA" },
+  { slug: "ontario", city: "Ontario", state: "CA" },
+  { slug: "rancho-cucamonga", city: "Rancho Cucamonga", state: "CA" },
+];
+
 export function Footer() {
   const currentYear = new Date().getFullYear();
   const [location, navigate] = useLocation();
@@ -139,6 +157,23 @@ export function Footer() {
                   ARISUN
                 </Link>
               </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-lg mb-4">Service Areas</h4>
+            <ul className="space-y-2 max-h-48 overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-background/20 scrollbar-track-transparent">
+              {topLocations.map((loc) => (
+                <li key={loc.slug}>
+                  <Link 
+                    href={`/truck-tires/${loc.slug}`}
+                    className="text-background/70 hover-elevate px-2 py-1 rounded-md text-sm flex items-center gap-2"
+                  >
+                    <MapPin className="h-3 w-3 flex-shrink-0" />
+                    {loc.city}, {loc.state}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
