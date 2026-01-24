@@ -61,6 +61,14 @@ const featuredLocations = locations
   .filter(loc => loc.tier <= 2)
   .sort((a, b) => a.city.localeCompare(b.city));
 
+const headerLocations = [
+  { slug: "los-angeles", city: "Los Angeles" },
+  { slug: "san-diego", city: "San Diego" },
+  { slug: "long-beach", city: "Long Beach" },
+  { slug: "riverside", city: "Riverside" },
+  { slug: "anaheim", city: "Anaheim" },
+];
+
 function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void }) {
   const [expandedBrand, setExpandedBrand] = useState<string | null>(null);
 
@@ -265,6 +273,43 @@ export function Header() {
                   ))}
                 </DropdownMenuContent>
               </DropdownMenu>
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <button
+                    className="text-sm font-medium hover-elevate px-2 py-1 rounded-md flex items-center gap-1"
+                    data-testid="nav-locations-dropdown"
+                    onClick={(e) => {
+                      if (e.detail === 0) {
+                        navigateToPage("/locations");
+                      }
+                    }}
+                  >
+                    <Link href="/locations" className="flex items-center gap-1">
+                      Locations
+                      <ChevronDown className="h-4 w-4" />
+                    </Link>
+                  </button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  <DropdownMenuItem
+                    onClick={() => navigateToPage("/locations")}
+                    className="cursor-pointer font-medium border-b border-border mb-1"
+                    data-testid="nav-locations-all"
+                  >
+                    View All Locations
+                  </DropdownMenuItem>
+                  {headerLocations.map((loc) => (
+                    <DropdownMenuItem
+                      key={loc.slug}
+                      onClick={() => navigateToPage(`/truck-tires/${loc.slug}`)}
+                      className="cursor-pointer"
+                      data-testid={`nav-location-${loc.slug}`}
+                    >
+                      {loc.city}
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
               <button
                 onClick={() => scrollToSection("blog")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
@@ -329,6 +374,27 @@ export function Header() {
                 About
               </button>
               <MobileTiresMenu onNavigate={navigateToPage} />
+              <div className="py-2 px-4">
+                <button
+                  onClick={() => navigateToPage("/locations")}
+                  className="w-full text-left py-2 px-3 rounded-md hover-elevate text-sm font-medium"
+                  data-testid="mobile-nav-locations"
+                >
+                  Locations
+                </button>
+                <div className="flex flex-col gap-1 pl-4 mt-1">
+                  {headerLocations.map((loc) => (
+                    <button
+                      key={loc.slug}
+                      onClick={() => navigateToPage(`/truck-tires/${loc.slug}`)}
+                      className="text-left py-2 px-3 rounded-md hover-elevate text-sm text-muted-foreground"
+                      data-testid={`mobile-nav-location-${loc.slug}`}
+                    >
+                      {loc.city}
+                    </button>
+                  ))}
+                </div>
+              </div>
               <button
                 onClick={() => scrollToSection("blog")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
