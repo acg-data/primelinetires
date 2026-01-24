@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import {
@@ -23,6 +24,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
     name: "",
     email: "",
     phone: "",
+    additionalInfo: "",
     termsAccepted: false,
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -63,6 +65,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
       name: "",
       email: "",
       phone: "",
+      additionalInfo: "",
       termsAccepted: false,
     });
     setIsSubmitting(false);
@@ -72,7 +75,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
   const bgClass = isHero ? "bg-primary/90 backdrop-blur" : "bg-primary";
 
   return (
-    <div className={`${bgClass} rounded-lg p-8 shadow-2xl max-w-sm mx-auto`}>
+    <div className={`${bgClass} rounded-lg p-8 shadow-2xl max-w-md mx-auto`}>
       <div className="text-center mb-6">
         <p className="text-white/90 text-lg">Get a <span className="font-bold underline">FREE</span></p>
         <h2 className="text-2xl md:text-3xl font-bold text-white">
@@ -96,6 +99,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
             <SelectItem value="rbp">RBP</SelectItem>
             <SelectItem value="aplus">APLUS</SelectItem>
             <SelectItem value="arisun">ARISUN</SelectItem>
+            <SelectItem value="unsure">Unsure</SelectItem>
           </SelectContent>
         </Select>
 
@@ -133,6 +137,14 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
           value={formData.phone}
           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
           data-testid="input-phone"
+        />
+
+        <Textarea
+          placeholder="Additional Info (optional)"
+          className="bg-white text-foreground border-0 min-h-[80px] resize-none"
+          value={formData.additionalInfo}
+          onChange={(e) => setFormData({ ...formData, additionalInfo: e.target.value })}
+          data-testid="input-additional-info"
         />
 
         <div className="flex items-start gap-3 py-2">

@@ -1,5 +1,5 @@
 import { MapPin, Phone, Clock } from "lucide-react";
-import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
+import { SiFacebook, SiInstagram, SiYelp, SiGoogle, SiVisa, SiMastercard, SiAmericanexpress, SiDiscover, SiApplepay, SiGooglepay } from "react-icons/si";
 import { Link, useLocation } from "wouter";
 import logoImage from "@assets/image_1769200928561.png";
 
@@ -182,14 +182,24 @@ export function Footer() {
           <div>
             <h4 className="font-semibold text-lg mb-6">Payment Methods</h4>
             <div className="grid grid-cols-3 gap-3">
-              {["Visa", "MC", "Amex", "Discover", "Apple", "Google"].map((method) => (
-                <div
-                  key={method}
-                  className="bg-background/10 rounded-md py-2 px-3 text-center text-xs"
-                >
-                  {method}
-                </div>
-              ))}
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiVisa className="h-6 w-10" />
+              </div>
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiMastercard className="h-6 w-10" />
+              </div>
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiAmericanexpress className="h-6 w-10" />
+              </div>
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiDiscover className="h-6 w-10" />
+              </div>
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiApplepay className="h-6 w-10" />
+              </div>
+              <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
+                <SiGooglepay className="h-6 w-10" />
+              </div>
             </div>
             <div className="mt-6">
               <p className="text-sm text-background/60 mb-2">
