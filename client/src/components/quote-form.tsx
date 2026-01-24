@@ -52,23 +52,47 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
 
     setIsSubmitting(true);
     
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    
-    toast({
-      title: "Quote Request Received!",
-      description: "We'll contact you within 24 hours with your free quote.",
-    });
-    
-    setFormData({
-      tireType: "",
-      company: "",
-      name: "",
-      email: "",
-      phone: "",
-      additionalInfo: "",
-      termsAccepted: false,
-    });
-    setIsSubmitting(false);
+    try {
+      const response = await fetch('/api/quote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          tireType: formData.tireType,
+          company: formData.company,
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          additionalInfo: formData.additionalInfo,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to submit');
+      }
+
+      toast({
+        title: "Quote Request Received!",
+        description: "We'll contact you within 24 hours with your free quote.",
+      });
+      
+      setFormData({
+        tireType: "",
+        company: "",
+        name: "",
+        email: "",
+        phone: "",
+        additionalInfo: "",
+        termsAccepted: false,
+      });
+    } catch (error) {
+      toast({
+        title: "Submission Error",
+        description: "There was a problem submitting your request. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const isHero = variant === "hero";

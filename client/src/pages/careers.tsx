@@ -44,26 +44,43 @@ export default function CareersPage() {
 
     setIsSubmitting(true);
     
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    
-    toast({
-      title: "Application Submitted!",
-      description: "Thank you for your interest. We will get back to you soon.",
-    });
-    
-    setFormData({
-      name: "",
-      phone: "",
-      email: "",
-      address: "",
-      city: "",
-      state: "",
-      zipCode: "",
-      howHeard: "",
-      dateOfApplication: "",
-      startDate: "",
-    });
-    setIsSubmitting(false);
+    try {
+      const response = await fetch('/api/career', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to submit');
+      }
+
+      toast({
+        title: "Application Submitted!",
+        description: "Thank you for your interest. We will get back to you soon.",
+      });
+      
+      setFormData({
+        name: "",
+        phone: "",
+        email: "",
+        address: "",
+        city: "",
+        state: "",
+        zipCode: "",
+        howHeard: "",
+        dateOfApplication: "",
+        startDate: "",
+      });
+    } catch (error) {
+      toast({
+        title: "Submission Error",
+        description: "There was a problem submitting your application. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
