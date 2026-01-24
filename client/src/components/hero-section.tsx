@@ -4,7 +4,20 @@ import { Phone, Truck, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import { QuoteForm } from "@/components/quote-form";
 
-export function HeroSection() {
+interface HeroSectionProps {
+  title?: React.ReactNode;
+  subtitle?: string;
+}
+
+export function HeroSection({ 
+  title = (
+    <>
+      Premium Wholesale{" "}
+      <span className="text-primary">Commercial Truck Tires</span>
+    </>
+  ),
+  subtitle = "Save up to 30% off retail — Pricing includes FET"
+}: HeroSectionProps = {}) {
   return (
     <section className="relative min-h-[85vh] flex items-center overflow-hidden">
       <div 
@@ -41,8 +54,7 @@ export function HeroSection() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
             >
-              Premium Wholesale{" "}
-              <span className="text-primary">Commercial Truck Tires</span>
+              {title}
             </motion.h1>
 
             <motion.p
@@ -51,7 +63,7 @@ export function HeroSection() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-xl sm:text-2xl text-white/90 mb-4 font-medium"
             >
-              Save up to 30% off retail — Pricing includes FET
+              {subtitle}
             </motion.p>
 
             <motion.p
