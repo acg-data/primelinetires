@@ -73,7 +73,7 @@ export function HeroSection({
               className="text-lg text-white/70 mb-8 max-w-2xl"
             >
               Stop paying retail prices, buy wholesale! Southern California's trusted 
-              semi-truck tire wholesaler with free delivery within 100 miles.
+              semi-truck tire wholesaler with free delivery within a 20 mile radius.
             </motion.p>
 
             <motion.div
@@ -99,7 +99,7 @@ export function HeroSection({
               {[
                 { value: "30%", label: "Savings", id: "savings" },
                 { value: "30+", label: "Years Experience", id: "experience" },
-                { value: "100mi", label: "Free Delivery", id: "delivery" },
+                { value: "20mi", label: "Free Delivery", id: "delivery" },
                 { value: "FET", label: "Included", id: "fet" },
               ].map((stat) => (
                 <div 
