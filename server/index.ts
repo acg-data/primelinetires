@@ -22,6 +22,14 @@ app.use(
 
 app.use(express.urlencoded({ extended: false }));
 
+// Redirect www to non-www (301 permanent redirect)
+app.use((req, res, next) => {
+  if (req.headers.host?.startsWith("www.")) {
+    return res.redirect(301, "https://primelinetiresinc.com" + req.url);
+  }
+  next();
+});
+
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {
     hour: "numeric",
