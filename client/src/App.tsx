@@ -27,6 +27,8 @@ import ContactPage from "@/pages/contact";
 import CareersPage from "@/pages/careers";
 import LocationsPage from "@/pages/locations";
 import DynamicLocationPage from "@/pages/truck-tires/[slug]";
+import BlogPage from "@/pages/blog";
+import BlogPostPage from "@/pages/blog-post";
 
 function Router() {
   return (
@@ -35,6 +37,8 @@ function Router() {
       <Route path="/contact" component={ContactPage} />
       <Route path="/careers" component={CareersPage} />
       <Route path="/locations" component={LocationsPage} />
+      <Route path="/blog" component={BlogPage} />
+      <Route path="/blog/:slug" component={BlogPostPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />

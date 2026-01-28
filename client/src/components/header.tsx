@@ -311,7 +311,7 @@ export function Header() {
                 </DropdownMenuContent>
               </DropdownMenu>
               <button
-                onClick={() => scrollToSection("blog")}
+                onClick={() => navigateToPage("/blog")}
                 className="text-sm font-medium hover-elevate px-2 py-1 rounded-md"
                 data-testid="nav-blog"
               >
@@ -396,7 +396,7 @@ export function Header() {
                 </div>
               </div>
               <button
-                onClick={() => scrollToSection("blog")}
+                onClick={() => navigateToPage("/blog")}
                 className="text-left py-3 px-4 rounded-md hover-elevate font-medium"
                 data-testid="mobile-nav-blog"
               >
