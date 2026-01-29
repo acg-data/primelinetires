@@ -29,6 +29,8 @@ import LocationsPage from "@/pages/locations";
 import DynamicLocationPage from "@/pages/truck-tires/[slug]";
 import BlogPage from "@/pages/blog";
 import BlogPostPage from "@/pages/blog-post";
+import PrivacyPolicyPage from "@/pages/privacy-policy";
+import ReturnPolicyPage from "@/pages/return-policy";
 
 function Router() {
   return (
@@ -39,6 +41,8 @@ function Router() {
       <Route path="/locations" component={LocationsPage} />
       <Route path="/blog" component={BlogPage} />
       <Route path="/blog/:slug" component={BlogPostPage} />
+      <Route path="/privacy-policy" component={PrivacyPolicyPage} />
+      <Route path="/return-policy" component={ReturnPolicyPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
