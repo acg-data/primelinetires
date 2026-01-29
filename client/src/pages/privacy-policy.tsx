@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { Header } from "@/components/header";
@@ -7,6 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Shield, Eye, Lock, Users, FileText, Mail } from "lucide-react";
 
 export default function PrivacyPolicyPage() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
