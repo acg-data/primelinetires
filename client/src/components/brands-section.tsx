@@ -9,24 +9,28 @@ const brands = [
     slug: "arisun",
     description: "Premium truck tires for long-haul performance",
     color: "bg-gradient-to-br from-red-50 to-red-100 dark:from-red-950/30 dark:to-red-900/20",
+    logo: "/assets/logos/arisun-logo.png",
   },
   {
     name: "Dynamo",
     slug: "dynamo",
     description: "Durable tires built for demanding conditions",
     color: "bg-gradient-to-br from-blue-50 to-blue-100 dark:from-blue-950/30 dark:to-blue-900/20",
+    logo: "/assets/logos/dynamo-logo.png",
   },
   {
     name: "RBP",
     slug: "rbp",
     description: "Rolling Big Power performance tires",
     color: "bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800/30 dark:to-gray-700/20",
+    logo: "/assets/logos/rbp-logo.png",
   },
   {
     name: "APLUS",
     slug: "aplus",
     description: "Value-focused quality commercial tires",
     color: "bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-950/30 dark:to-yellow-900/20",
+    logo: "/assets/logos/aplus-logo.png",
   },
 ];
 
@@ -63,9 +67,13 @@ export function BrandsSection() {
                 <Card className="h-full hover-elevate overflow-visible cursor-pointer group" data-testid={`card-brand-${brand.name.toLowerCase()}`}>
                   <CardContent className="p-6">
                     <div
-                      className={`w-full h-24 rounded-md ${brand.color} flex items-center justify-center mb-4 group-hover:scale-[1.02] transition-transform duration-300`}
+                      className={`w-full h-24 rounded-md ${brand.color} flex items-center justify-center mb-4 group-hover:scale-[1.02] transition-transform duration-300 p-4`}
                     >
-                      <span className="text-2xl font-bold text-foreground">{brand.name}</span>
+                      <img 
+                        src={brand.logo} 
+                        alt={`${brand.name} logo`}
+                        className="max-h-full max-w-full object-contain"
+                      />
                     </div>
                     <h3 className="font-semibold text-lg mb-2 flex items-center gap-2">
                       {brand.name}
