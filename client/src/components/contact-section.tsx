@@ -18,6 +18,7 @@ import { z } from "zod";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
+import { useLocation } from "wouter";
 import {
   Form,
   FormControl,
@@ -40,6 +41,7 @@ type ContactFormData = z.infer<typeof contactFormSchema>;
 
 export function ContactSection() {
   const { toast } = useToast();
+  const [, setLocation] = useLocation();
   
   const form = useForm<ContactFormData>({
     resolver: zodResolver(contactFormSchema),
@@ -58,11 +60,8 @@ export function ContactSection() {
       return apiRequest("POST", "/api/contact", data);
     },
     onSuccess: () => {
-      toast({
-        title: "Message Sent!",
-        description: "We'll get back to you within 24 hours.",
-      });
       form.reset();
+      setLocation("/thank-you");
     },
     onError: () => {
       toast({

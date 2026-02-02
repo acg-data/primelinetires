@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
+import { useLocation } from "wouter";
 import {
   Select,
   SelectContent,
@@ -18,6 +19,7 @@ interface QuoteFormProps {
 
 export function QuoteForm({ variant = "page" }: QuoteFormProps) {
   const { toast } = useToast();
+  const [, setLocation] = useLocation();
   const [formData, setFormData] = useState({
     tireType: "",
     company: "",
@@ -70,11 +72,6 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
         throw new Error('Failed to submit');
       }
 
-      toast({
-        title: "Quote Request Received!",
-        description: "We'll contact you within 24 hours with your free quote.",
-      });
-      
       setFormData({
         tireType: "",
         company: "",
@@ -84,6 +81,8 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
         additionalInfo: "",
         termsAccepted: false,
       });
+      
+      setLocation("/thank-you");
     } catch (error) {
       toast({
         title: "Submission Error",

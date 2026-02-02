@@ -31,6 +31,7 @@ import BlogPage from "@/pages/blog";
 import BlogPostPage from "@/pages/blog-post";
 import PrivacyPolicyPage from "@/pages/privacy-policy";
 import ReturnPolicyPage from "@/pages/return-policy";
+import ThankYouPage from "@/pages/thank-you";
 
 function Router() {
   return (
@@ -43,6 +44,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogPostPage} />
       <Route path="/privacy-policy" component={PrivacyPolicyPage} />
       <Route path="/return-policy" component={ReturnPolicyPage} />
+      <Route path="/thank-you" component={ThankYouPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
