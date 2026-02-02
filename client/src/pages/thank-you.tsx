@@ -7,9 +7,24 @@ import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, Phone, ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 export default function ThankYouPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
+    
+    // Fire Google Ads conversion event
+    if (window.gtag) {
+      window.gtag('event', 'conversion', {
+        'send_to': 'AW-17907119918/1k0KCPK8tvEbEK7u49pC',
+        'value': 1.0,
+        'currency': 'USD'
+      });
+    }
   }, []);
 
   return (
