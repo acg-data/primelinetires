@@ -38,6 +38,18 @@ The server follows a simple structure:
 - `server/storage.ts` - Data access layer abstraction
 - `server/vite.ts` - Vite integration for development
 - `server/static.ts` - Static file serving for production
+- `server/bot-detection.ts` - Bot user agent detection for SEO
+- `server/prerender-service.ts` - Playwright-based page prerendering with caching
+- `server/dynamic-rendering.ts` - Middleware for serving pre-rendered HTML to bots
+
+### Dynamic Rendering (SEO)
+The site implements dynamic rendering to optimize for search engines:
+- **Bot Detection**: Identifies crawlers (Googlebot, Bingbot, etc.) by user agent
+- **Prerendering**: Uses Playwright to render full HTML for bot requests
+- **Caching**: Pre-rendered pages are cached for 1 hour to reduce load
+- **Fallback**: Regular users get the normal React SPA experience
+
+This allows search engine crawlers to receive fully-rendered HTML while users get the fast SPA experience.
 
 ### Data Storage
 - **ORM**: Drizzle ORM with PostgreSQL dialect
