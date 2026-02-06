@@ -134,7 +134,7 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
                 >
                   View All {brand.name}
                 </button>
-                {brand.models.map((model) => (
+                {brand.models.slice(0, 7).map((model) => (
                   <button
                     key={model.slug}
                     onClick={() => onNavigate(`/${model.slug}`)}
@@ -144,6 +144,15 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
                     {model.name}
                   </button>
                 ))}
+                {brand.models.length > 7 && (
+                  <button
+                    onClick={() => onNavigate(`/${brand.id}`)}
+                    className="text-left py-2 px-3 rounded-md hover-elevate text-sm font-medium text-primary"
+                    data-testid={`mobile-nav-view-more-${brand.id}`}
+                  >
+                    View {brand.models.length - 7} more
+                  </button>
+                )}
               </div>
             )}
           </div>
@@ -288,7 +297,7 @@ export function Header() {
                         {brand.name}
                       </DropdownMenuSubTrigger>
                       <DropdownMenuPortal>
-                        <DropdownMenuSubContent className="w-40">
+                        <DropdownMenuSubContent className="w-48">
                           <DropdownMenuItem
                             onClick={() => navigateToPage(`/${brand.id}`)}
                             className="cursor-pointer font-medium border-b border-border mb-1"
@@ -296,7 +305,7 @@ export function Header() {
                           >
                             View All {brand.name}
                           </DropdownMenuItem>
-                          {brand.models.map((model) => (
+                          {brand.models.slice(0, 7).map((model) => (
                             <DropdownMenuItem
                               key={model.slug}
                               onClick={() => navigateToPage(`/${model.slug}`)}
@@ -306,6 +315,15 @@ export function Header() {
                               {model.name}
                             </DropdownMenuItem>
                           ))}
+                          {brand.models.length > 7 && (
+                            <DropdownMenuItem
+                              onClick={() => navigateToPage(`/${brand.id}`)}
+                              className="cursor-pointer text-primary font-medium border-t border-border mt-1 pt-1"
+                              data-testid={`nav-view-more-${brand.id}`}
+                            >
+                              View {brand.models.length - 7} more
+                            </DropdownMenuItem>
+                          )}
                         </DropdownMenuSubContent>
                       </DropdownMenuPortal>
                     </DropdownMenuSub>

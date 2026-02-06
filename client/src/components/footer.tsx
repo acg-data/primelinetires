@@ -139,6 +139,11 @@ export function Footer() {
                   ARISUN
                 </Link>
               </li>
+              <li>
+                <Link href="/pirelli" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-pirelli">
+                  Pirelli
+                </Link>
+              </li>
             </ul>
           </div>
 
