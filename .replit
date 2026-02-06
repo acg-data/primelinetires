@@ -4,7 +4,7 @@ hidden = [".config", ".git", "generated-icon.png", "node_modules", "dist"]
 
 [nix]
 channel = "stable-24_05"
-packages = ["glib", "nss", "nspr", "atk", "cups", "dbus", "expat", "mesa", "alsa-lib", "pango", "cairo", "gtk3", "libxkbcommon", "xorg.libX11", "xorg.libXcomposite", "xorg.libXdamage", "xorg.libXext", "xorg.libXfixes", "xorg.libXrandr", "xorg.libxcb", "at-spi2-atk", "at-spi2-core", "libdrm", "unzip"]
+packages = ["glib", "nss", "nspr", "atk", "cups", "dbus", "expat", "mesa", "alsa-lib", "pango", "cairo", "gtk3", "libxkbcommon", "xorg.libX11", "xorg.libXcomposite", "xorg.libXdamage", "xorg.libXext", "xorg.libXfixes", "xorg.libXrandr", "xorg.libxcb", "at-spi2-atk", "at-spi2-core", "libdrm", "unzip", "imagemagick"]
 
 [[ports]]
 localPort = 5000
