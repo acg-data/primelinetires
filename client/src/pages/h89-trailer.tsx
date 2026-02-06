@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliH89Trailer from "@assets/H89_TRAILER_1770306925175.png";
 
 const specifications = [
-  { position: "Trailer", size: "295/75 R 22.5", ply: "14 PR", price: "" },
+  { position: "Trailer", size: "295/75 R 22.5", ply: "14 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

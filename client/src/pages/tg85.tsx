@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliTG85 from "@assets/TG85_1770308525568.png";
 
 const specifications = [
-  { position: "Drive", size: "12.00 R 24 TT", ply: "20 PR", price: "" },
+  { position: "Drive", size: "12.00 R 24 TT", ply: "20 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

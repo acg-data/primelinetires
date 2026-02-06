@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.png";
 
 const specifications = [
-  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "" },
+  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

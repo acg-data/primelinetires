@@ -9,8 +9,8 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.png";
 
 const specifications = [
-  { position: "Trailer", size: "385/55 R 22.5", ply: "20 PR", price: "" },
-  { position: "Trailer", size: "385/65 R 22.5", ply: "20 PR", price: "" },
+  { position: "Trailer", size: "385/55 R 22.5", ply: "20 PR", price: "Please Call for a Quote" },
+  { position: "Trailer", size: "385/65 R 22.5", ply: "20 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

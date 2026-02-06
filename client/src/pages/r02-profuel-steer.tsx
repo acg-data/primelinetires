@@ -9,13 +9,13 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.png";
 
 const specifications = [
-  { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "" },
-  { position: "Steer - All Position", size: "215/75 R 17.5", ply: "14 PR", price: "" },
-  { position: "Steer - All Position", size: "235/75 R 17.5", ply: "14 PR", price: "" },
-  { position: "Steer - All Position", size: "225/70 R 19.5", ply: "14 PR", price: "" },
-  { position: "Steer - All Position", size: "245/70 R 19.5", ply: "16 PR", price: "" },
-  { position: "Steer - All Position", size: "265/70 R 19.5", ply: "14 PR", price: "" },
-  { position: "Steer - All Position", size: "285/70 R 19.5", ply: "16 PR", price: "" },
+  { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "215/75 R 17.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "235/75 R 17.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "225/70 R 19.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "245/70 R 19.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "265/70 R 19.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "285/70 R 19.5", ply: "16 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

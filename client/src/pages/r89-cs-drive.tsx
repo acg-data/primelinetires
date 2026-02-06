@@ -9,10 +9,10 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.png";
 
 const specifications = [
-  { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "" },
-  { position: "Drive", size: "295/75 R 22.5", ply: "16 PR", price: "" },
-  { position: "Drive", size: "11 R 24.5", ply: "16 PR", price: "" },
-  { position: "Drive", size: "285/75 R 24.5", ply: "16 PR", price: "" },
+  { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "295/75 R 22.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "11 R 24.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "285/75 R 24.5", ply: "16 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

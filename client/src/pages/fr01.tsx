@@ -9,8 +9,8 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliFR01 from "@assets/FR_01_1770307359023.png";
 
 const specifications = [
-  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "" },
-  { position: "Steer - All Position", size: "12 R 22.5", ply: "18 PR", price: "" },
+  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "12 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

@@ -9,11 +9,11 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.png";
 
 const specifications = [
-  { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "" },
-  { position: "Trailer", size: "215/75 R 17.5", ply: "18 PR", price: "" },
-  { position: "Trailer", size: "235/70 R 17.5", ply: "18 PR", price: "" },
-  { position: "Trailer", size: "245/70 R 17.5", ply: "18 PR", price: "" },
-  { position: "Trailer", size: "285/70 R 19.5", ply: "18 PR", price: "" },
+  { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Trailer", size: "215/75 R 17.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Trailer", size: "235/70 R 17.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Trailer", size: "245/70 R 17.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Trailer", size: "285/70 R 19.5", ply: "18 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [

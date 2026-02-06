@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliMC01 from "@assets/MC_01_1770308007548.png";
 
 const specifications = [
-  { position: "Steer / All Position", size: "295/80 R 22.5", ply: "18 PR", price: "" },
+  { position: "Steer / All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
 ];
 
 const features = [
