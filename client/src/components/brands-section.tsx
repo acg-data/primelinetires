@@ -32,6 +32,13 @@ const brands = [
     color: "bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-950/30 dark:to-yellow-900/20",
     logo: "/assets/logos/aplus-logo.png",
   },
+  {
+    name: "Pirelli",
+    slug: "pirelli",
+    description: "World-class commercial truck & bus tires",
+    color: "bg-gradient-to-br from-blue-900/90 to-blue-800/80 dark:from-blue-950/50 dark:to-blue-900/40",
+    logo: "/assets/logos/pirelli-logo.jpg",
+  },
 ];
 
 export function BrandsSection() {
@@ -54,7 +61,7 @@ export function BrandsSection() {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
           {brands.map((brand, index) => (
             <motion.div
               key={brand.name}

@@ -32,6 +32,40 @@ import BlogPostPage from "@/pages/blog-post";
 import PrivacyPolicyPage from "@/pages/privacy-policy";
 import ReturnPolicyPage from "@/pages/return-policy";
 import ThankYouPage from "@/pages/thank-you";
+import PirelliPage from "@/pages/pirelli";
+import H89EVOPage from "@/pages/h89evo";
+import R89Page from "@/pages/r89";
+import H94Page from "@/pages/h94";
+import FH01Page from "@/pages/fh01";
+import MG89Page from "@/pages/mg89";
+import G02ProPage from "@/pages/g02pro";
+import FG01Page from "@/pages/fg01";
+import R89DrivePage from "@/pages/r89-drive";
+import H89EvoDrivePage from "@/pages/h89-evo-drive";
+import H94DrivePage from "@/pages/h94-drive";
+import H89TrailerPage from "@/pages/h89-trailer";
+import FH01EnergyPage from "@/pages/fh01-energy";
+import R02ProwaySteerPage from "@/pages/r02-proway-steer";
+import FR01Page from "@/pages/fr01";
+import R02ProfuelSteerPage from "@/pages/r02-profuel-steer";
+import R89CsDrivePage from "@/pages/r89-cs-drive";
+import R02ProwayDrivePage from "@/pages/r02-proway-drive";
+import TR01Page from "@/pages/tr01";
+import R02ProfuelDrivePage from "@/pages/r02-profuel-drive";
+import R02ProTrailer225Page from "@/pages/r02-pro-trailer-225";
+import H89RegionalTrailerPage from "@/pages/h89-regional-trailer";
+import FH15Page from "@/pages/fh15";
+import R02ProTrailer175195Page from "@/pages/r02-pro-trailer-175-195";
+import U02UrbanEProPage from "@/pages/u02-urban-e-pro-multiaxle";
+import MC01Page from "@/pages/mc01";
+import G02OnOffMultiaxlePage from "@/pages/g02-on-off-multiaxle";
+import FG85Page from "@/pages/fg85";
+import G02OnOffDrivePage from "@/pages/g02-on-off-drive";
+import TG01Page from "@/pages/tg01";
+import TG85Page from "@/pages/tg85";
+import S02PistaPage from "@/pages/s02-pista";
+import PS22PistaPage from "@/pages/ps22-pista";
+import TQ01Page from "@/pages/tq01";
 
 function Router() {
   return (
@@ -63,6 +97,40 @@ function Router() {
       <Route path="/rbp" component={RBPPage} />
       <Route path="/dynamo" component={DynamoPage} />
       <Route path="/aplus" component={AplusPage} />
+      <Route path="/pirelli" component={PirelliPage} />
+      <Route path="/h89evo" component={H89EVOPage} />
+      <Route path="/r89" component={R89Page} />
+      <Route path="/h94" component={H94Page} />
+      <Route path="/fh01" component={FH01Page} />
+      <Route path="/mg89" component={MG89Page} />
+      <Route path="/g02pro" component={G02ProPage} />
+      <Route path="/fg01" component={FG01Page} />
+      <Route path="/r89-drive" component={R89DrivePage} />
+      <Route path="/h89-evo-drive" component={H89EvoDrivePage} />
+      <Route path="/h94-drive" component={H94DrivePage} />
+      <Route path="/h89-trailer" component={H89TrailerPage} />
+      <Route path="/fh01-energy" component={FH01EnergyPage} />
+      <Route path="/r02-proway-steer" component={R02ProwaySteerPage} />
+      <Route path="/fr01" component={FR01Page} />
+      <Route path="/r02-profuel-steer" component={R02ProfuelSteerPage} />
+      <Route path="/r89-cs-drive" component={R89CsDrivePage} />
+      <Route path="/r02-proway-drive" component={R02ProwayDrivePage} />
+      <Route path="/tr01" component={TR01Page} />
+      <Route path="/r02-profuel-drive" component={R02ProfuelDrivePage} />
+      <Route path="/r02-pro-trailer-225" component={R02ProTrailer225Page} />
+      <Route path="/h89-regional-trailer" component={H89RegionalTrailerPage} />
+      <Route path="/fh15" component={FH15Page} />
+      <Route path="/r02-pro-trailer-175-195" component={R02ProTrailer175195Page} />
+      <Route path="/u02-urban-e-pro-multiaxle" component={U02UrbanEProPage} />
+      <Route path="/mc01" component={MC01Page} />
+      <Route path="/g02-on-off-multiaxle" component={G02OnOffMultiaxlePage} />
+      <Route path="/fg85" component={FG85Page} />
+      <Route path="/g02-on-off-drive" component={G02OnOffDrivePage} />
+      <Route path="/tg01" component={TG01Page} />
+      <Route path="/tg85" component={TG85Page} />
+      <Route path="/s02-pista" component={S02PistaPage} />
+      <Route path="/ps22-pista" component={PS22PistaPage} />
+      <Route path="/tq01" component={TQ01Page} />
       <Route path="/truck-tires/:slug" component={DynamicLocationPage} />
       <Route component={NotFound} />
     </Switch>
