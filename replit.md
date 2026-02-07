@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a commercial website for Prime Line Tires, Inc., a wholesale commercial truck tire supplier based in Southern California. The application is a full-stack web application featuring a marketing landing page with contact form functionality. The site showcases the company's services (tire sales, delivery, installation), brand partnerships (Dynamo, APLUS, RBP, ARISUN, Pirelli), customer testimonials, and provides lead generation through a contact form. The site has 116 total URLs including 5 brand pages, 47 tire product pages (14 original + 33 Pirelli), 50 location pages, 7 blog posts, and 8 main pages.
+This is a commercial website for Prime Line Tires, Inc., a wholesale commercial truck tire supplier based in Southern California. The application is a full-stack web application featuring a marketing landing page with contact form functionality. The site showcases the company's services (tire sales, delivery, installation), brand partnerships (Dynamo, APLUS, RBP, ARISUN, Pirelli), customer testimonials, and provides lead generation through a contact form. The site has 166 total URLs including 5 brand pages, 47 tire product pages (14 original + 33 Pirelli), 99 location pages, 7 blog posts, and 8 main pages.
 
 ## User Preferences
 

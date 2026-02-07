@@ -385,14 +385,6 @@ export const locations: Location[] = [
     tier: 6
   },
   {
-    slug: "fontana",
-    city: "Fontana",
-    state: "CA",
-    metaTitle: "Fontana Commercial Truck Tires | Prime Line Tires",
-    metaDescription: "Semi-truck tire specialists in Fontana, CA. Wholesale prices, fast delivery, and on-site fleet service.",
-    tier: 6
-  },
-  {
     slug: "chula-vista",
     city: "Chula Vista",
     state: "CA",
@@ -407,6 +399,406 @@ export const locations: Location[] = [
     metaTitle: "Oceanside Commercial Truck Tires | Prime Line Tires",
     metaDescription: "North County semi-truck tire experts serving Oceanside. Wholesale pricing, free delivery, and expert service.",
     tier: 6
+  },
+  {
+    slug: "carson",
+    city: "Carson",
+    state: "CA",
+    metaTitle: "Carson Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Carson's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 3
+  },
+  {
+    slug: "hawthorne",
+    city: "Hawthorne",
+    state: "CA",
+    metaTitle: "Hawthorne Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Hawthorne's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "whittier",
+    city: "Whittier",
+    state: "CA",
+    metaTitle: "Whittier Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Whittier's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "el-segundo",
+    city: "El Segundo",
+    state: "CA",
+    metaTitle: "El Segundo Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "El Segundo's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "gardena",
+    city: "Gardena",
+    state: "CA",
+    metaTitle: "Gardena Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Gardena's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "lakewood",
+    city: "Lakewood",
+    state: "CA",
+    metaTitle: "Lakewood Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Lakewood's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "azusa",
+    city: "Azusa",
+    state: "CA",
+    metaTitle: "Azusa Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Azusa's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "covina",
+    city: "Covina",
+    state: "CA",
+    metaTitle: "Covina Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Covina's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "montebello",
+    city: "Montebello",
+    state: "CA",
+    metaTitle: "Montebello Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Montebello's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "lynwood",
+    city: "Lynwood",
+    state: "CA",
+    metaTitle: "Lynwood Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Lynwood's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "bell-gardens",
+    city: "Bell Gardens",
+    state: "CA",
+    metaTitle: "Bell Gardens Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Bell Gardens' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "paramount",
+    city: "Paramount",
+    state: "CA",
+    metaTitle: "Paramount Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Paramount's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "commerce",
+    city: "Commerce",
+    state: "CA",
+    metaTitle: "Commerce Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Commerce's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "vernon",
+    city: "Vernon",
+    state: "CA",
+    metaTitle: "Vernon Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Vernon's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 3
+  },
+  {
+    slug: "arcadia",
+    city: "Arcadia",
+    state: "CA",
+    metaTitle: "Arcadia Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Arcadia's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "costa-mesa",
+    city: "Costa Mesa",
+    state: "CA",
+    metaTitle: "Costa Mesa Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Costa Mesa's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "mission-viejo",
+    city: "Mission Viejo",
+    state: "CA",
+    metaTitle: "Mission Viejo Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Mission Viejo's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "lake-forest",
+    city: "Lake Forest",
+    state: "CA",
+    metaTitle: "Lake Forest Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Lake Forest's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "tustin",
+    city: "Tustin",
+    state: "CA",
+    metaTitle: "Tustin Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Tustin's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "westminster",
+    city: "Westminster",
+    state: "CA",
+    metaTitle: "Westminster Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Westminster's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "buena-park",
+    city: "Buena Park",
+    state: "CA",
+    metaTitle: "Buena Park Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Buena Park's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "laguna-niguel",
+    city: "Laguna Niguel",
+    state: "CA",
+    metaTitle: "Laguna Niguel Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Laguna Niguel's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "san-clemente",
+    city: "San Clemente",
+    state: "CA",
+    metaTitle: "San Clemente Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "San Clemente's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "redlands",
+    city: "Redlands",
+    state: "CA",
+    metaTitle: "Redlands Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Redlands' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "colton",
+    city: "Colton",
+    state: "CA",
+    metaTitle: "Colton Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Colton's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "rialto",
+    city: "Rialto",
+    state: "CA",
+    metaTitle: "Rialto Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Rialto's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "upland",
+    city: "Upland",
+    state: "CA",
+    metaTitle: "Upland Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Upland's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "chino",
+    city: "Chino",
+    state: "CA",
+    metaTitle: "Chino Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Chino's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "chino-hills",
+    city: "Chino Hills",
+    state: "CA",
+    metaTitle: "Chino Hills Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Chino Hills' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "hesperia",
+    city: "Hesperia",
+    state: "CA",
+    metaTitle: "Hesperia Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Hesperia's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "perris",
+    city: "Perris",
+    state: "CA",
+    metaTitle: "Perris Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Perris' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "temecula",
+    city: "Temecula",
+    state: "CA",
+    metaTitle: "Temecula Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Temecula's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "murrieta",
+    city: "Murrieta",
+    state: "CA",
+    metaTitle: "Murrieta Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Murrieta's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "escondido",
+    city: "Escondido",
+    state: "CA",
+    metaTitle: "Escondido Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Escondido's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "carlsbad",
+    city: "Carlsbad",
+    state: "CA",
+    metaTitle: "Carlsbad Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Carlsbad's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "el-cajon",
+    city: "El Cajon",
+    state: "CA",
+    metaTitle: "El Cajon Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "El Cajon's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "national-city",
+    city: "National City",
+    state: "CA",
+    metaTitle: "National City Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "National City's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "san-marcos",
+    city: "San Marcos",
+    state: "CA",
+    metaTitle: "San Marcos Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "San Marcos' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "vista",
+    city: "Vista",
+    state: "CA",
+    metaTitle: "Vista Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Vista's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "encinitas",
+    city: "Encinitas",
+    state: "CA",
+    metaTitle: "Encinitas Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Encinitas' #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "camarillo",
+    city: "Camarillo",
+    state: "CA",
+    metaTitle: "Camarillo Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Camarillo's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "moorpark",
+    city: "Moorpark",
+    state: "CA",
+    metaTitle: "Moorpark Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Moorpark's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "santa-paula",
+    city: "Santa Paula",
+    state: "CA",
+    metaTitle: "Santa Paula Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Santa Paula's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "carpinteria",
+    city: "Carpinteria",
+    state: "CA",
+    metaTitle: "Carpinteria Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Carpinteria's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "goleta",
+    city: "Goleta",
+    state: "CA",
+    metaTitle: "Goleta Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Goleta's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "barstow",
+    city: "Barstow",
+    state: "CA",
+    metaTitle: "Barstow Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Barstow's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 4
+  },
+  {
+    slug: "apple-valley",
+    city: "Apple Valley",
+    state: "CA",
+    metaTitle: "Apple Valley Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Apple Valley's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "adelanto",
+    city: "Adelanto",
+    state: "CA",
+    metaTitle: "Adelanto Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Adelanto's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 6
+  },
+  {
+    slug: "beaumont",
+    city: "Beaumont",
+    state: "CA",
+    metaTitle: "Beaumont Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Beaumont's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
+  },
+  {
+    slug: "banning",
+    city: "Banning",
+    state: "CA",
+    metaTitle: "Banning Commercial Truck Tires | Prime Line Tires",
+    metaDescription: "Banning's #1 Commercial Truck Tire Company. Save up to 30% off retail — Pricing includes FET. Stop paying retail prices, buy wholesale!",
+    tier: 5
   }
 ];
 
