@@ -9,8 +9,8 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliH89EVODrive from "@assets/H89_EVO_DRIVE_1770306904848.png";
 
 const specifications = [
-  { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "295/75 R 22.5", ply: "14 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$485" },
+  { position: "Drive", size: "295/75 R 22.5", ply: "14 PR", price: "$463" },
 ];
 
 const features = [

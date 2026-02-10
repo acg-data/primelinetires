@@ -9,8 +9,8 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.png";
 
 const specifications = [
-  { position: "Steer - All Position", size: "275/70 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
-  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Steer - All Position", size: "275/70 R 22.5", ply: "18 PR", price: "$476" },
+  { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "$500" },
 ];
 
 const features = [

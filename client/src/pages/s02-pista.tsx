@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
 
 const specifications = [
-  { position: "All Position", size: "14.00 R 20", ply: "22 PR", price: "Please Call for a Quote" },
+  { position: "All Position", size: "14.00 R 20", ply: "22 PR", price: "$823" },
 ];
 
 const features = [

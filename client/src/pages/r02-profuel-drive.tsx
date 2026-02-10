@@ -9,10 +9,10 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.png";
 
 const specifications = [
-  { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "245/70 R 19.5", ply: "16 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "265/75 R 19.5", ply: "14 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "285/70 R 19.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "$489" },
+  { position: "Drive", size: "245/70 R 19.5", ply: "16 PR", price: "$306" },
+  { position: "Drive", size: "265/75 R 19.5", ply: "14 PR", price: "$369" },
+  { position: "Drive", size: "285/70 R 19.5", ply: "16 PR", price: "$400" },
 ];
 
 const features = [

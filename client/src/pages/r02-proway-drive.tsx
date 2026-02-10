@@ -9,7 +9,7 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProwayDrive from "@assets/R02_PROWAY_DRIVE_1770307642839.png";
 
 const specifications = [
-  { position: "Drive", size: "295/60 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "295/60 R 22.5", ply: "18 PR", price: "$433" },
   { position: "Drive", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
 ];
 

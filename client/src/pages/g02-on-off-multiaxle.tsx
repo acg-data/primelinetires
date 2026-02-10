@@ -9,9 +9,9 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffMultiaxle from "@assets/G02_ON-OFF_MULTIAXLE_1770308496867.png";
 
 const specifications = [
-  { position: "Steer / All Position", size: "11 R 22.5", ply: "16 PR", price: "Please Call for a Quote" },
-  { position: "Steer / All Position", size: "12 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
-  { position: "Steer / All Position", size: "11 R 24.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Steer / All Position", size: "11 R 22.5", ply: "16 PR", price: "$476" },
+  { position: "Steer / All Position", size: "12 R 22.5", ply: "18 PR", price: "$542" },
+  { position: "Steer / All Position", size: "11 R 24.5", ply: "16 PR", price: "$512" },
 ];
 
 const features = [

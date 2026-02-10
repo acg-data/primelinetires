@@ -9,10 +9,10 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
 
 const specifications = [
-  { position: "All Position", size: "335/80 R 20", ply: "16 PR", price: "Please Call for a Quote" },
-  { position: "All Position", size: "365/80 R 20", ply: "14 PR", price: "Please Call for a Quote" },
-  { position: "All Position", size: "365/85 R 20", ply: "18 PR", price: "Please Call for a Quote" },
-  { position: "All Position", size: "395/85 R 20", ply: "18 PR", price: "Please Call for a Quote" },
+  { position: "All Position", size: "335/80 R 20", ply: "16 PR", price: "$554" },
+  { position: "All Position", size: "365/80 R 20", ply: "14 PR", price: "$664" },
+  { position: "All Position", size: "365/85 R 20", ply: "18 PR", price: "$730" },
+  { position: "All Position", size: "395/85 R 20", ply: "18 PR", price: "$809" },
 ];
 
 const features = [

@@ -9,9 +9,9 @@ import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.png";
 
 const specifications = [
-  { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "12 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
-  { position: "Drive", size: "11 R 24.5", ply: "16 PR", price: "Please Call for a Quote" },
+  { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$485" },
+  { position: "Drive", size: "12 R 22.5", ply: "18 PR", price: "$548" },
+  { position: "Drive", size: "11 R 24.5", ply: "16 PR", price: "$520" },
 ];
 
 const features = [
