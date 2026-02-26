@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import continentalEcoplusHs3 from "@assets/SPECS-ECOPLUS-HS3+_1772087906617.png";
+import continentalEcoplusHs3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
 
 const specifications = [
   { position: "Steer (Long Haul)", size: "295/75R22.5", ply: "16 PR", price: "$630" },
@@ -40,14 +40,6 @@ const features = [
   },
 ];
 
-const tireSpecs = [
-  { label: "Load Rating", value: "149/146" },
-  { label: "Speed Rating", value: "L" },
-  { label: "Sidewall", value: "BSW" },
-  { label: "Load Capacity (lbs)", value: "7160/6610" },
-  { label: "Max Inflation (PSI)", value: "123" },
-  { label: "Tread Depth", value: "19/32\"" },
-];
 
 export default function ContinentalEcoplusHs3Page() {
   return (
@@ -80,20 +72,6 @@ export default function ContinentalEcoplusHs3Page() {
                     className="w-auto max-w-[200px] h-auto object-contain"
                     data-testid="img-product"
                   />
-                </CardContent>
-              </Card>
-
-              <Card className="mt-6">
-                <CardContent className="p-6">
-                  <h3 className="text-lg font-semibold mb-4" data-testid="text-specs-heading">Tire Specifications</h3>
-                  <div className="space-y-3">
-                    {tireSpecs.map((spec) => (
-                      <div key={spec.label} className="flex justify-between items-center border-b border-border pb-2 last:border-0 last:pb-0">
-                        <span className="text-muted-foreground">{spec.label}</span>
-                        <span className="font-semibold text-foreground" data-testid={`text-spec-${spec.label.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}>{spec.value}</span>
-                      </div>
-                    ))}
-                  </div>
                 </CardContent>
               </Card>
             </motion.div>

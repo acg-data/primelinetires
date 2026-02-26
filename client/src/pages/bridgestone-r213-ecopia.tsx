@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import bridgestoneR213Ecopia from "@assets/SPECS-R213ECO_1772087906619.png";
+import bridgestoneR213Ecopia from "@assets/R213-ECOPIA_1772088769762.webp";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$660" },
@@ -128,32 +128,6 @@ export default function BridgestoneR213EcopiaPage() {
               </Table>
             </div>
 
-            <div className="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
-              <Card>
-                <CardContent className="p-4 text-center">
-                  <p className="text-sm text-muted-foreground">Load Rating</p>
-                  <p className="text-lg font-bold" data-testid="text-load-rating">149/146</p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardContent className="p-4 text-center">
-                  <p className="text-sm text-muted-foreground">Speed Rating</p>
-                  <p className="text-lg font-bold" data-testid="text-speed-rating">L</p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardContent className="p-4 text-center">
-                  <p className="text-sm text-muted-foreground">Max Inflation</p>
-                  <p className="text-lg font-bold" data-testid="text-max-inflation">123 PSI</p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardContent className="p-4 text-center">
-                  <p className="text-sm text-muted-foreground">Tread Depth</p>
-                  <p className="text-lg font-bold" data-testid="text-tread-depth">18/32"</p>
-                </CardContent>
-              </Card>
-            </div>
           </motion.div>
 
           <motion.div

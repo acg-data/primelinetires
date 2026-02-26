@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import bridgestoneR213 from "@assets/SPECS-R213ECO_1772087906619.png";
+import bridgestoneR213 from "@assets/R213-ECOPIA_1772088769762.webp";
 
 const tireModels = [
   {

@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import firestoneFS591 from "@assets/SPECS-FS591_1772087906613.png";
+import firestoneFS591 from "@assets/FS591_1772088769764.webp";
 
 const tireModels = [
   {

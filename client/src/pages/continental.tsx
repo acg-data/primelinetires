@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import continentalHS3 from "@assets/SPECS-ECOPLUS-HS3+_1772087906617.png";
+import continentalHS3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
 
 const tireModels = [
   {

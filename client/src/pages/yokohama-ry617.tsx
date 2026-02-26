@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import yokohamaRY617 from "@assets/SPECS-RY617_1772087906620.png";
+import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$465" },
@@ -73,14 +73,6 @@ export default function YokohamaRY617Page() {
                   />
                 </CardContent>
               </Card>
-
-              <div className="mt-6 space-y-2 text-sm text-muted-foreground">
-                <p><span className="font-semibold text-foreground">Load Rating:</span> 146/143</p>
-                <p><span className="font-semibold text-foreground">Sidewall:</span> BSW</p>
-                <p><span className="font-semibold text-foreground">Load Capacity:</span> 6,610 / 6,005 lbs</p>
-                <p><span className="font-semibold text-foreground">Max Inflation:</span> 120 PSI</p>
-                <p><span className="font-semibold text-foreground">Tread Depth:</span> 18/32"</p>
-              </div>
             </motion.div>
 
             <motion.div

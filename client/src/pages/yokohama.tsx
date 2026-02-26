@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import yokohamaRY617 from "@assets/SPECS-RY617_1772087906620.png";
+import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
 
 const tireModels = [
   {

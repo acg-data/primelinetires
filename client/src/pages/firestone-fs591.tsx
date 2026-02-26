@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import firestoneFs591 from "@assets/SPECS-FS591_1772087906613.png";
+import firestoneFs591 from "@assets/FS591_1772088769764.webp";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$520" },
@@ -40,14 +40,6 @@ const features = [
   },
 ];
 
-const tireSpecs = [
-  { label: "Load Rating", value: "149/146" },
-  { label: "Speed Rating", value: "L" },
-  { label: "Sidewall", value: "BSW" },
-  { label: "Load Capacity (lbs)", value: "7,160 / 6,610" },
-  { label: "Max Inflation (PSI)", value: "120" },
-  { label: "Tread Depth", value: "18/32\"" },
-];
 
 export default function FirestoneFs591Page() {
   return (
@@ -82,18 +74,6 @@ export default function FirestoneFs591Page() {
                   />
                 </CardContent>
               </Card>
-
-              <div className="mt-6">
-                <h3 className="text-lg font-semibold mb-3 text-foreground">Tire Specifications</h3>
-                <div className="grid grid-cols-2 gap-3">
-                  {tireSpecs.map((spec) => (
-                    <div key={spec.label} className="flex flex-col">
-                      <span className="text-sm text-muted-foreground">{spec.label}</span>
-                      <span className="font-medium text-foreground">{spec.value}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </motion.div>
 
             <motion.div
