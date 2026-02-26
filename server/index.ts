@@ -85,7 +85,10 @@ app.use((req, res, next) => {
   });
 
   // Dynamic rendering middleware for SEO - serves pre-rendered HTML to bots
-  app.use(dynamicRenderingMiddleware());
+  // Only enable in production to avoid Playwright memory issues in development
+  if (process.env.NODE_ENV === "production") {
+    app.use(dynamicRenderingMiddleware());
+  }
 
   // importantly only setup vite in development and after
   // setting up all the other routes so the catch-all route
