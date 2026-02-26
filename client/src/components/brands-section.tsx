@@ -39,6 +39,34 @@ const brands = [
     color: "bg-gradient-to-br from-blue-900/90 to-blue-800/80 dark:from-blue-950/50 dark:to-blue-900/40",
     logo: "/assets/logos/pirelli-logo.jpg",
   },
+  {
+    name: "Firestone",
+    slug: "firestone",
+    description: "SmartWay verified commercial truck tires",
+    color: "bg-gradient-to-br from-red-600/90 to-red-500/80 dark:from-red-950/50 dark:to-red-900/40",
+    logo: "",
+  },
+  {
+    name: "Bridgestone",
+    slug: "bridgestone",
+    description: "Innovative tires for fuel efficiency",
+    color: "bg-gradient-to-br from-red-700/90 to-red-600/80 dark:from-red-950/50 dark:to-red-900/40",
+    logo: "",
+  },
+  {
+    name: "Yokohama",
+    slug: "yokohama",
+    description: "All-position steer tires for long haul",
+    color: "bg-gradient-to-br from-blue-600/90 to-blue-500/80 dark:from-blue-950/50 dark:to-blue-900/40",
+    logo: "",
+  },
+  {
+    name: "Continental",
+    slug: "continental",
+    description: "Advanced long haul steer tires",
+    color: "bg-gradient-to-br from-orange-500/90 to-orange-400/80 dark:from-orange-950/50 dark:to-orange-900/40",
+    logo: "",
+  },
 ];
 
 export function BrandsSection() {
@@ -61,7 +89,7 @@ export function BrandsSection() {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6">
           {brands.map((brand, index) => (
             <motion.div
               key={brand.name}
@@ -76,11 +104,15 @@ export function BrandsSection() {
                     <div
                       className={`w-full h-24 rounded-md ${brand.color} flex items-center justify-center mb-4 group-hover:scale-[1.02] transition-transform duration-300 p-4`}
                     >
-                      <img 
-                        src={brand.logo} 
-                        alt={`${brand.name} logo`}
-                        className="max-h-full max-w-full object-contain"
-                      />
+                      {brand.logo ? (
+                        <img 
+                          src={brand.logo} 
+                          alt={`${brand.name} logo`}
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      ) : (
+                        <span className="text-2xl font-bold text-white drop-shadow-md">{brand.name}</span>
+                      )}
                     </div>
                     <h3 className="font-semibold text-lg mb-2 flex items-center gap-2">
                       {brand.name}

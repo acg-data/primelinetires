@@ -94,6 +94,34 @@ const tireBrands = [
       { name: "TQ:01", slug: "tq01" },
     ],
   },
+  {
+    name: "Firestone",
+    id: "firestone",
+    models: [
+      { name: "FS591", slug: "firestone-fs591" },
+    ],
+  },
+  {
+    name: "Bridgestone",
+    id: "bridgestone",
+    models: [
+      { name: "R213 ECOPIA", slug: "bridgestone-r213-ecopia" },
+    ],
+  },
+  {
+    name: "Yokohama",
+    id: "yokohama",
+    models: [
+      { name: "RY617", slug: "yokohama-ry617" },
+    ],
+  },
+  {
+    name: "Continental",
+    id: "continental",
+    models: [
+      { name: "CONTI ECOPLUS HS3+", slug: "continental-ecoplus-hs3" },
+    ],
+  },
 ];
 
 const featuredLocations = locations

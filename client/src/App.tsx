@@ -66,6 +66,14 @@ import TG85Page from "@/pages/tg85";
 import S02PistaPage from "@/pages/s02-pista";
 import PS22PistaPage from "@/pages/ps22-pista";
 import TQ01Page from "@/pages/tq01";
+import FirestonePage from "@/pages/firestone";
+import FirestoneFS591Page from "@/pages/firestone-fs591";
+import BridgestonePage from "@/pages/bridgestone";
+import BridgestoneR213EcopiaPage from "@/pages/bridgestone-r213-ecopia";
+import YokohamaPage from "@/pages/yokohama";
+import YokohamaRY617Page from "@/pages/yokohama-ry617";
+import ContinentalPage from "@/pages/continental";
+import ContinentalEcoplusHS3Page from "@/pages/continental-ecoplus-hs3";
 
 function Router() {
   return (
@@ -131,6 +139,14 @@ function Router() {
       <Route path="/s02-pista" component={S02PistaPage} />
       <Route path="/ps22-pista" component={PS22PistaPage} />
       <Route path="/tq01" component={TQ01Page} />
+      <Route path="/firestone" component={FirestonePage} />
+      <Route path="/firestone-fs591" component={FirestoneFS591Page} />
+      <Route path="/bridgestone" component={BridgestonePage} />
+      <Route path="/bridgestone-r213-ecopia" component={BridgestoneR213EcopiaPage} />
+      <Route path="/yokohama" component={YokohamaPage} />
+      <Route path="/yokohama-ry617" component={YokohamaRY617Page} />
+      <Route path="/continental" component={ContinentalPage} />
+      <Route path="/continental-ecoplus-hs3" component={ContinentalEcoplusHS3Page} />
       <Route path="/truck-tires/:slug" component={DynamicLocationPage} />
       <Route component={NotFound} />
     </Switch>

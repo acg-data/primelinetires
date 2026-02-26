@@ -1,0 +1,93 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { motion } from "framer-motion";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { QuoteForm } from "@/components/quote-form";
+import { Link } from "wouter";
+
+import bridgestoneR213 from "@assets/SPECS-R213ECO_1772087906619.png";
+
+const tireModels = [
+  {
+    name: "R213 ECOPIA",
+    slug: "bridgestone-r213-ecopia",
+    image: bridgestoneR213,
+    description: "Commercial Truck/Bus. SmartWay Verified Medium-Duty Truck All-Position Radial tire Recommended for Steer Positions. Features IntelliShape sidewall and NanoPro-Tech polymers for reduced rolling resistance and better fuel economy. 15% longer removal mileage than predecessor R284 Ecopia.",
+  },
+];
+
+export default function BridgestonePage() {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Header />
+
+      <main className="flex-1 bg-background">
+        <div className="container mx-auto px-4 py-12 md:py-20">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-center mb-12"
+          >
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 italic" data-testid="text-brand-title">
+              Bridgestone Commercial Truck Tires
+            </h1>
+            <p className="text-lg text-muted-foreground max-w-4xl mx-auto mb-4">
+              Bridgestone is the world's largest tire manufacturer, delivering cutting-edge technology and premium quality commercial truck tires. Their ECOPIA line is engineered for maximum fuel efficiency without compromising performance.
+            </p>
+            <p className="text-muted-foreground max-w-4xl mx-auto">
+              With advanced NanoPro-Tech polymers and innovative tread compounds, Bridgestone commercial tires are designed for fleets that demand the best in durability, fuel savings, and total cost of ownership.
+            </p>
+          </motion.div>
+
+          <div className="max-w-xl mx-auto">
+            {tireModels.map((tire, index) => (
+              <motion.div
+                key={tire.slug}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="h-full">
+                  <CardContent className="p-6">
+                    <div className="flex flex-col sm:flex-row gap-6">
+                      <div className="flex-shrink-0 flex items-center justify-center">
+                        <img
+                          src={tire.image}
+                          alt={`Bridgestone ${tire.name}`}
+                          className="w-40 h-auto object-contain"
+                          data-testid={`img-tire-${tire.slug}`}
+                        />
+                      </div>
+                      <div className="flex-1 space-y-4">
+                        <h2 className="text-2xl font-bold">{tire.name}</h2>
+                        <p className="text-muted-foreground text-sm">{tire.description}</p>
+                        <Link href={`/${tire.slug}`}>
+                          <Button variant="outline" className="border-primary text-primary" data-testid={`button-view-${tire.slug}`}>
+                            View Details
+                          </Button>
+                        </Link>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="mt-16 max-w-md mx-auto"
+          >
+            <QuoteForm />
+          </motion.div>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
