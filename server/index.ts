@@ -34,6 +34,34 @@ app.use((req, res, next) => {
   next();
 });
 
+// Redirect index.html and index.php to root (301)
+app.use((req, res, next) => {
+  if (req.path === "/index.html" || req.path === "/index.php") {
+    return res.redirect(301, "/");
+  }
+  next();
+});
+
+// Strip unnecessary URL parameters and redirect to clean URL
+app.use((req, res, next) => {
+  const url = new URL(req.url, `http://${req.headers.host}`);
+  if (url.searchParams.toString() && !req.path.startsWith("/api")) {
+    const allowedParams = new Set(["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "msclkid"]);
+    const hasOnlyAllowed = [...url.searchParams.keys()].every(k => allowedParams.has(k));
+    if (!hasOnlyAllowed) {
+      const cleanParams = new URLSearchParams();
+      for (const [key, value] of url.searchParams) {
+        if (allowedParams.has(key)) cleanParams.set(key, value);
+      }
+      const cleanUrl = cleanParams.toString() ? `${req.path}?${cleanParams}` : req.path;
+      if (cleanUrl !== req.url) {
+        return res.redirect(301, cleanUrl);
+      }
+    }
+  }
+  next();
+});
+
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {
     hour: "numeric",
