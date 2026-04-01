@@ -16,7 +16,7 @@ export function CTASection() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2070&auto=format&fit=crop')`,
+            backgroundImage: `url('/assets/hero-truck.webp')`,
           }}
         />
       </div>
