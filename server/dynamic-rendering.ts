@@ -1,7 +1,7 @@
 import type { Request, Response, NextFunction } from 'express';
 import { isBot, getBotName } from './bot-detection';
 import { prerenderPage } from './prerender-service';
-import { isValidRoute } from '@shared/valid-routes';
+import { isValidRoute } from '../shared/valid-routes';
 
 const PRERENDER_HEADER = 'X-Prerender-Request';
 
