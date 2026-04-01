@@ -48,8 +48,10 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
                 data-testid="footer-facebook"
+                aria-label="Facebook"
               >
                 <SiFacebook className="h-5 w-5" />
+                <span className="sr-only">Facebook</span>
               </a>
               <a
                 href="https://www.instagram.com/primelinetiresinc/"
@@ -57,8 +59,10 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
                 data-testid="footer-instagram"
+                aria-label="Instagram"
               >
                 <SiInstagram className="h-5 w-5" />
+                <span className="sr-only">Instagram</span>
               </a>
               <a
                 href="https://www.yelp.com/biz/prime-line-tires-vernon-4"
@@ -66,8 +70,10 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
                 data-testid="footer-yelp"
+                aria-label="Yelp"
               >
                 <SiYelp className="h-5 w-5" />
+                <span className="sr-only">Yelp</span>
               </a>
               <a
                 href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc./@33.9909741,-118.2342333,17z/data=!4m6!3m5!1s0x80c2c900311f2f65:0x73621a062e2804fa!8m2!3d33.9909741!4d-118.2342333!16s%2Fg%2F11x2ltssdf"
@@ -75,14 +81,16 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover-elevate"
                 data-testid="footer-google"
+                aria-label="Google Maps"
               >
                 <SiGoogle className="h-5 w-5" />
+                <span className="sr-only">Google Maps</span>
               </a>
             </div>
           </div>
 
           <div>
-            <h4 className="font-semibold text-lg mb-6">Quick Links</h4>
+            <h3 className="font-semibold text-lg mb-6">Quick Links</h3>
             <ul className="space-y-3">
               <li>
                 <Link href="/" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-home">
@@ -117,7 +125,7 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-            <h4 className="font-semibold text-lg mt-6 mb-4">Tire Brands</h4>
+            <h3 className="font-semibold text-lg mt-6 mb-4">Tire Brands</h3>
             <ul className="space-y-3">
               <li>
                 <Link href="/dynamo" className="text-background/70 hover-elevate px-2 py-1 rounded-md" data-testid="footer-dynamo">
@@ -148,7 +156,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-lg mb-6">Contact Info</h4>
+            <h3 className="font-semibold text-lg mb-6">Contact Info</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
@@ -183,7 +191,7 @@ export function Footer() {
               </li>
             </ul>
             
-            <h4 className="font-semibold text-lg mt-8 mb-6">Payment Methods</h4>
+            <h3 className="font-semibold text-lg mt-8 mb-6">Payment Methods</h3>
             <div className="grid grid-cols-3 gap-3 max-w-[200px]">
               <div className="bg-background/10 rounded-md py-2 px-3 flex items-center justify-center">
                 <SiVisa className="h-6 w-10" />

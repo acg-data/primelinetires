@@ -169,7 +169,7 @@ export function ContactSection() {
             </Card>
 
             <div className="pt-4">
-              <h4 className="font-semibold mb-3">We Accept</h4>
+              <h3 className="font-semibold mb-3">We Accept</h3>
               <div className="flex flex-wrap gap-3 text-sm text-muted-foreground">
                 <span className="px-3 py-1.5 bg-muted rounded-md">Visa</span>
                 <span className="px-3 py-1.5 bg-muted rounded-md">Mastercard</span>

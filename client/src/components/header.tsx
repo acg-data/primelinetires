@@ -244,8 +244,10 @@ export function Header() {
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
               data-testid="link-facebook"
+              aria-label="Facebook"
             >
               <SiFacebook className="h-4 w-4" />
+              <span className="sr-only">Facebook</span>
             </a>
             <a
               href="https://www.instagram.com/primelinetiresinc/"
@@ -253,8 +255,10 @@ export function Header() {
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
               data-testid="link-instagram"
+              aria-label="Instagram"
             >
               <SiInstagram className="h-4 w-4" />
+              <span className="sr-only">Instagram</span>
             </a>
             <a
               href="https://www.yelp.com/biz/prime-line-tires-vernon-4"
@@ -262,8 +266,10 @@ export function Header() {
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
               data-testid="link-yelp"
+              aria-label="Yelp"
             >
               <SiYelp className="h-4 w-4" />
+              <span className="sr-only">Yelp</span>
             </a>
             <a
               href="https://www.google.com/maps/place/Prime+Line+Tires,+Inc./@33.9909741,-118.2342333,17z/data=!4m6!3m5!1s0x80c2c900311f2f65:0x73621a062e2804fa!8m2!3d33.9909741!4d-118.2342333!16s%2Fg%2F11x2ltssdf"
@@ -271,6 +277,7 @@ export function Header() {
               rel="noopener noreferrer"
               className="hover-elevate p-1 rounded-md"
               data-testid="link-google"
+              aria-label="Google Maps"
             >
               <SiGoogle className="h-4 w-4" />
             </a>
@@ -434,6 +441,7 @@ export function Header() {
                 className="lg:hidden p-2"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 data-testid="button-mobile-menu"
+                aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
               >
                 {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
               </button>
