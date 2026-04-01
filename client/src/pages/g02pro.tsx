@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02Pro from "@assets/G02PRO_1770219363927.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "385/65 R22.5", ply: "20 PR", price: "$555" },
@@ -44,6 +44,22 @@ export default function G02ProPage() {
         title="Pirelli G02Pro On-Off Steer Tire | Prime Line Tires"
         description="Pirelli G02 Pro on/off highway steer tire at wholesale. Rugged construction for demanding conditions. FET included."
         canonical="/g02pro"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "G02Pro",
+            description: "Pirelli G02 Pro on/off highway steer tire at wholesale. Rugged construction for demanding conditions. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "G02PRO",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/g02pro",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "G02Pro", url: "/g02pro" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89Trailer from "@assets/H89_TRAILER_1770306925175.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "295/75 R 22.5", ply: "14 PR", price: "$395" },
@@ -39,6 +39,22 @@ export default function H89TrailerPage() {
         title="Pirelli H89 Trailer Tire | Prime Line Tires"
         description="Pirelli H89 highway trailer tire at wholesale pricing. Low rolling resistance for fuel savings. FET included."
         canonical="/h89-trailer"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "H89 Trailer",
+            description: "Pirelli H89 highway trailer tire at wholesale pricing. Low rolling resistance for fuel savings. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "H89-TRAILER",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/h89-trailer",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "H89 Trailer", url: "/h89-trailer" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffMultiaxle from "@assets/G02_ON-OFF_MULTIAXLE_1770308496867.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "11 R 22.5", ply: "16 PR", price: "$476" },
@@ -41,6 +41,22 @@ export default function G02OnOffMultiaxlePage() {
         title="Pirelli G02 On-Off Multiaxle | Prime Line Tires"
         description="Pirelli G02 on/off highway multiaxle tire wholesale. Rugged all-position tire for construction use. FET included."
         canonical="/g02-multiaxle"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "G02 On-Off Multiaxle",
+            description: "Pirelli G02 on/off highway multiaxle tire wholesale. Rugged all-position tire for construction use. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "G02-MULTIAXLE",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/g02-multiaxle",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "G02 On-Off Multiaxle", url: "/g02-multiaxle" },
+          ]),
+        ]}
       />
       <Header />
       

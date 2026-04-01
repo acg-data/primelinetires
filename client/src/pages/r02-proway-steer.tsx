@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
@@ -39,6 +39,22 @@ export default function R02ProwaySteerPage() {
         title="Pirelli R02 ProWay Steer Tire | Prime Line Tires"
         description="Pirelli R02 ProWay steer tire at wholesale. Regional versatility with premium mileage performance. FET included."
         canonical="/r02-proway-steer"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R02 Proway Steer",
+            description: "Pirelli R02 ProWay steer tire at wholesale. Regional versatility with premium mileage performance. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R02-PROWAY-STEER",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r02-proway-steer",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R02 Proway Steer", url: "/r02-proway-steer" },
+          ]),
+        ]}
       />
       <Header />
       

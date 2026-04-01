@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89Drive from "@assets/R89-DRIVE_1770219363923.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "295/75 R22.5", ply: "16 PR", price: "$465" },
@@ -38,6 +38,22 @@ export default function R89DrivePage() {
         title="Pirelli R89 Drive Tire | Prime Line Tires"
         description="Pirelli R89 regional drive position tire at wholesale. Balanced traction and mileage performance. FET included."
         canonical="/r89-drive"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R89 Drive",
+            description: "Pirelli R89 regional drive position tire at wholesale. Balanced traction and mileage performance. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R89-DRIVE",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r89-drive",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R89 Drive", url: "/r89-drive" },
+          ]),
+        ]}
       />
       <Header />
       

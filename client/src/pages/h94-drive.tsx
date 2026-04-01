@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$476" },
@@ -40,6 +40,22 @@ export default function H94DrivePage() {
         title="Pirelli H94 Drive Tire | Prime Line Tires"
         description="Pirelli H94 coach drive tire at wholesale. Purpose-built for motorcoach and transit drive axles. FET included."
         canonical="/h94-drive"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "H94 Drive",
+            description: "Pirelli H94 coach drive tire at wholesale. Purpose-built for motorcoach and transit drive axles. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "H94-DRIVE",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/h94-drive",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "H94 Drive", url: "/h94-drive" },
+          ]),
+        ]}
       />
       <Header />
       

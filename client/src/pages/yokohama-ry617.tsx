@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$465" },
@@ -48,6 +48,22 @@ export default function YokohamaRY617Page() {
         title="Yokohama RY617 Steer Tire | Prime Line Tires"
         description="Yokohama RY617 all-position steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $465."
         canonical="/ry617"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "Yokohama RY617",
+            description: "Yokohama RY617 all-position steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $465.",
+            image: "",
+            brand: "Yokohama",
+            sku: "RY617",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/ry617",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Yokohama", url: "/yokohama" },
+            { name: "Yokohama RY617", url: "/ry617" },
+          ]),
+        ]}
       />
       <Header />
       

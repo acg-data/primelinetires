@@ -8,7 +8,7 @@ import { ArrowLeft, Calendar, User, Share2 } from "lucide-react";
 import { Link, useParams } from "wouter";
 import { getBlogPostBySlug } from "@shared/blog-posts";
 import { useToast } from "@/hooks/use-toast";
-import { SEO } from "@/components/seo";
+import { SEO, buildBlogPostJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 export default function BlogPostPage() {
   const params = useParams<{ slug: string }>();
@@ -49,6 +49,21 @@ export default function BlogPostPage() {
         title={`${post.title} | Prime Line Tires Blog`}
         description={post.excerpt.slice(0, 155)}
         canonical={`/blog/${post.slug}`}
+        jsonLd={[
+          buildBlogPostJsonLd({
+            title: post.title,
+            description: post.excerpt,
+            datePublished: post.date,
+            author: post.author,
+            image: post.image,
+            url: `/blog/${post.slug}`,
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Blog", url: "/blog" },
+            { name: post.title, url: `/blog/${post.slug}` },
+          ]),
+        ]}
       />
       <Header />
       

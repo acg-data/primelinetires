@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAT552 from "@assets/image_1769200287138.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "11 R22.5", ply: "14PR", price: "$255" },
@@ -28,6 +28,22 @@ export default function AT552Page() {
         title="ARISUN AT552 Drive Tire | Prime Line Tires"
         description="ARISUN AT552 closed-shoulder drive tire wholesale. Built for regional and highway applications. FET included."
         canonical="/at552"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AT552",
+            description: "ARISUN AT552 closed-shoulder drive tire wholesale. Built for regional and highway applications. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AT552",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/at552",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AT552", url: "/at552" },
+          ]),
+        ]}
       />
       <Header />
       

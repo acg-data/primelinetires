@@ -6,11 +6,13 @@ import { ServicesSection } from "@/components/services-section";
 import { AboutSection } from "@/components/about-section";
 import { HowItWorks } from "@/components/how-it-works";
 import { TestimonialsSection } from "@/components/testimonials-section";
-import { FAQSection } from "@/components/faq-section";
+import { FAQSection, faqs } from "@/components/faq-section";
 import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
-import { SEO } from "@/components/seo";
+import { SEO, buildHomeJsonLd } from "@/components/seo";
+
+const homeJsonLd = buildHomeJsonLd(faqs);
 
 export default function Home() {
   return (
@@ -19,6 +21,7 @@ export default function Home() {
         title="Wholesale Commercial Truck Tires | Prime Line Tires"
         description="Save up to 30% off retail on premium commercial truck tires in Southern California. FET included, free delivery within 20 miles, on-site installation."
         canonical="/"
+        jsonLd={homeJsonLd}
       />
       <Header />
       <main>

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "All Position", size: "335/80 R 20", ply: "16 PR", price: "$554" },
@@ -42,6 +42,22 @@ export default function PS22PistaPage() {
         title="Pirelli PS22 Pista Tire | Prime Line Tires"
         description="Pirelli PS22 Pista performance tire at wholesale pricing. Premium handling for specialized applications. FET included."
         canonical="/ps22-pista"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "PS22 Pista",
+            description: "Pirelli PS22 Pista performance tire at wholesale pricing. Premium handling for specialized applications. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "PS22-PISTA",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/ps22-pista",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "PS22 Pista", url: "/ps22-pista" },
+          ]),
+        ]}
       />
       <Header />
       

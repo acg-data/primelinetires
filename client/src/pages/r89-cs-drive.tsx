@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$480" },
@@ -42,6 +42,22 @@ export default function R89CSDrivePage() {
         title="Pirelli R89 CS Drive Tire | Prime Line Tires"
         description="Pirelli R89 CS closed-shoulder drive tire wholesale. Enhanced traction for regional operations. FET included."
         canonical="/r89-cs-drive"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R89 CS Drive",
+            description: "Pirelli R89 CS closed-shoulder drive tire wholesale. Enhanced traction for regional operations. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R89-CS-DRIVE",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r89-cs-drive",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R89 CS Drive", url: "/r89-cs-drive" },
+          ]),
+        ]}
       />
       <Header />
       

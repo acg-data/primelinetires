@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusDL301 from "@assets/image_1769199870087.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "295/75 R22.5", ply: "16PR", price: "$269" },
@@ -26,6 +26,22 @@ export default function DL301Page() {
         title="APLUS DL301 Drive Tire | Prime Line Tires"
         description="APLUS DL301 drive position tire at wholesale pricing. Built for regional and highway applications with FET included."
         canonical="/dl301"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "DL301",
+            description: "APLUS DL301 drive position tire at wholesale pricing. Built for regional and highway applications with FET included.",
+            image: "",
+            brand: "APLUS",
+            sku: "DL301",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/dl301",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "APLUS", url: "/aplus" },
+            { name: "DL301", url: "/dl301" },
+          ]),
+        ]}
       />
       <Header />
       

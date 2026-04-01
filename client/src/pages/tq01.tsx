@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTQ01 from "@assets/TQ_01_1770308546188.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$687" },
@@ -39,6 +39,22 @@ export default function TQ01Page() {
         title="Pirelli TQ:01 Trailer Tire | Prime Line Tires"
         description="Pirelli TQ:01 quarry and mining trailer tire wholesale. Heavy-duty construction for extreme loads. FET included."
         canonical="/tq01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "TQ:01",
+            description: "Pirelli TQ:01 quarry and mining trailer tire wholesale. Heavy-duty construction for extreme loads. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "TQ01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/tq01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "TQ:01", url: "/tq01" },
+          ]),
+        ]}
       />
       <Header />
       

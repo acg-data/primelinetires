@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "385/55 R 22.5", ply: "20 PR", price: "Please Call for a Quote" },
@@ -44,6 +44,22 @@ export default function R02ProTrailer225Page() {
         title="Pirelli R02 Pro Trailer 22.5 | Prime Line Tires"
         description="Pirelli R02 Pro Trailer 22.5 tire at wholesale. Fuel-efficient trailer tire for highway fleets. FET included."
         canonical="/r02-trailer-225"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R02 Pro Trailer 22.5 inch",
+            description: "Pirelli R02 Pro Trailer 22.5 tire at wholesale. Fuel-efficient trailer tire for highway fleets. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R02-TRAILER-225",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r02-trailer-225",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R02 Pro Trailer 22.5 inch", url: "/r02-trailer-225" },
+          ]),
+        ]}
       />
       <Header />
       

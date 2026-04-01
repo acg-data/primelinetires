@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusSL101 from "@assets/image_1769199728123.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / AP", size: "295/75 R22.5", ply: "16PR", price: "$265" },
@@ -26,6 +26,22 @@ export default function SL101Page() {
         title="APLUS SL101 Steer Tire | Prime Line Tires"
         description="APLUS SL101 long-haul steer tire at wholesale. Low rolling resistance for improved fuel economy. FET included."
         canonical="/sl101"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "SL101",
+            description: "APLUS SL101 long-haul steer tire at wholesale. Low rolling resistance for improved fuel economy. FET included.",
+            image: "",
+            brand: "APLUS",
+            sku: "SL101",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/sl101",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "APLUS", url: "/aplus" },
+            { name: "SL101", url: "/sl101" },
+          ]),
+        ]}
       />
       <Header />
       

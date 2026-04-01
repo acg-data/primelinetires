@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAT570 from "@assets/image_1769200255918.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer/Trailer", size: "455/50 R22.5", ply: "20PR", price: "$459" },
@@ -27,6 +27,22 @@ export default function AT570Page() {
         title="ARISUN AT570 Steer Tire | Prime Line Tires"
         description="ARISUN AT570 all-position steer tire at wholesale. Premium highway performance with excellent mileage. FET included."
         canonical="/at570"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AT570",
+            description: "ARISUN AT570 all-position steer tire at wholesale. Premium highway performance with excellent mileage. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AT570",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/at570",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AT570", url: "/at570" },
+          ]),
+        ]}
       />
       <Header />
       

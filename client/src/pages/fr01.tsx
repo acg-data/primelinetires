@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFR01 from "@assets/FR_01_1770307359023.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "$487" },
@@ -44,6 +44,22 @@ export default function FR01Page() {
         title="Pirelli FR:01 Regional Steer | Prime Line Tires"
         description="Pirelli FR:01 regional steer tire at wholesale pricing. Optimized for short and medium haul routes. FET included."
         canonical="/fr01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "FR:01",
+            description: "Pirelli FR:01 regional steer tire at wholesale pricing. Optimized for short and medium haul routes. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "FR01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/fr01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "FR:01", url: "/fr01" },
+          ]),
+        ]}
       />
       <Header />
       

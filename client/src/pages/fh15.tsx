@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFH15 from "@assets/FH15_1770307981386.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "255/70 R 22.5", ply: "16 PR", price: "$336" },
@@ -39,6 +39,22 @@ export default function FH15Page() {
         title="Pirelli FH15 Long Haul Steer Tire | Prime Line Tires"
         description="Pirelli FH15 long-haul steer tire at wholesale. Premium construction for maximum highway mileage. FET included."
         canonical="/fh15"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "FH15",
+            description: "Pirelli FH15 long-haul steer tire at wholesale. Premium construction for maximum highway mileage. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "FH15",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/fh15",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "FH15", url: "/fh15" },
+          ]),
+        ]}
       />
       <Header />
       

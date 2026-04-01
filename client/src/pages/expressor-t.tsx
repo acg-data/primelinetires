@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpExpressorT from "@assets/image_1769200127435.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "REGIONAL Steer / ALL POSITION", size: "295/75 R22.5", ply: "14PR", price: "$269" },
@@ -26,6 +26,22 @@ export default function ExpressorTPage() {
         title="RBP Expressor T Trailer Tire | Prime Line Tires"
         description="RBP Expressor T trailer tire at wholesale. Designed for spread-axle and high-scrub trailer use. FET included."
         canonical="/expressor-t"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "EXPRESSOR T",
+            description: "RBP Expressor T trailer tire at wholesale. Designed for spread-axle and high-scrub trailer use. FET included.",
+            image: "",
+            brand: "RBP",
+            sku: "EXPRESSOR-T",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/expressor-t",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "RBP", url: "/rbp" },
+            { name: "EXPRESSOR T", url: "/expressor-t" },
+          ]),
+        ]}
       />
       <Header />
       

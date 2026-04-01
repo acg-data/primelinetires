@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "$238" },
@@ -39,6 +39,22 @@ export default function R02ProTrailer175195Page() {
         title="Pirelli R02 Pro Trailer 17.5/19.5 | Prime Line"
         description="Pirelli R02 Pro Trailer 17.5 and 19.5 tire wholesale. Medium-duty trailer tire for regional fleets. FET included."
         canonical="/r02-trailer-175"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R02 Pro Trailer 17.5 and 19.5 inch",
+            description: "Pirelli R02 Pro Trailer 17.5 and 19.5 tire wholesale. Medium-duty trailer tire for regional fleets. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R02-TRAILER-175",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r02-trailer-175",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R02 Pro Trailer 17.5 and 19.5 inch", url: "/r02-trailer-175" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "All Position", size: "14.00 R 20", ply: "22 PR", price: "$823" },
@@ -39,6 +39,22 @@ export default function S02PistaPage() {
         title="Pirelli S02 Pista Performance Tire | Prime Line Tires"
         description="Pirelli S02 Pista high-performance tire at wholesale. Track-ready performance for commercial use. FET included."
         canonical="/s02-pista"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "S02 Pista",
+            description: "Pirelli S02 Pista high-performance tire at wholesale. Track-ready performance for commercial use. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "S02-PISTA",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/s02-pista",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "S02 Pista", url: "/s02-pista" },
+          ]),
+        ]}
       />
       <Header />
       

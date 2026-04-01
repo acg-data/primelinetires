@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFG01 from "@assets/FG01TM_1770219363925.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "315/80 R22.5", ply: "20 PR", price: "$552" },
@@ -35,6 +35,22 @@ export default function FG01Page() {
         title="Pirelli FG:01 Long Haul Steer | Prime Line Tires"
         description="Pirelli FG:01 fuel-efficient long-haul steer tire wholesale. SmartWay verified for maximum savings. FET included."
         canonical="/fg01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "FG:01™",
+            description: "Pirelli FG:01 fuel-efficient long-haul steer tire wholesale. SmartWay verified for maximum savings. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "FG01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/fg01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "FG:01™", url: "/fg01" },
+          ]),
+        ]}
       />
       <Header />
       

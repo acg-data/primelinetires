@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAS673 from "@assets/image_1769200380674.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$292" },
@@ -32,6 +32,22 @@ export default function AS673Page() {
         title="ARISUN AS673 Steer Tire | Prime Line Tires"
         description="ARISUN AS673 premium steer tire at wholesale pricing. Designed for long-haul highway comfort. FET included."
         canonical="/as673"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AS673",
+            description: "ARISUN AS673 premium steer tire at wholesale pricing. Designed for long-haul highway comfort. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AS673",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/as673",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AS673", url: "/as673" },
+          ]),
+        ]}
       />
       <Header />
       

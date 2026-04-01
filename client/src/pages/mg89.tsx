@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliMG89 from "@assets/MG89_1770219363928.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "315/80 R22.5", ply: "20 PR", price: "$575" },
@@ -39,6 +39,22 @@ export default function MG89Page() {
         title="Pirelli MG89 Mixed Service Tire | Prime Line Tires"
         description="Pirelli MG89 mixed-service all-position tire wholesale. Built for on/off road applications. FET included."
         canonical="/mg89"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "MG89",
+            description: "Pirelli MG89 mixed-service all-position tire wholesale. Built for on/off road applications. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "MG89",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/mg89",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "MG89", url: "/mg89" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD737 from "@assets/image_1769200500872.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R22.5", ply: "16PR", price: "$285" },
@@ -30,6 +30,22 @@ export default function AD737Page() {
         title="ARISUN AD737 Drive Tire | Prime Line Tires"
         description="ARISUN AD737 deep-tread drive tire at wholesale. Extra tread depth for extended mileage. FET included."
         canonical="/ad737"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AD737",
+            description: "ARISUN AD737 deep-tread drive tire at wholesale. Extra tread depth for extended mileage. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AD737",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/ad737",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AD737", url: "/ad737" },
+          ]),
+        ]}
       />
       <Header />
       

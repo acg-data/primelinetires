@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusTL001 from "@assets/image_1769199934393.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "295/75 R22.5", ply: "16PR", price: "$259" },
@@ -26,6 +26,22 @@ export default function TL001Page() {
         title="APLUS TL001 Trailer Tire | Prime Line Tires"
         description="APLUS TL001 trailer tire at wholesale. Optimized for highway trailer positions with excellent tread life. FET included."
         canonical="/tl001"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "TL001",
+            description: "APLUS TL001 trailer tire at wholesale. Optimized for highway trailer positions with excellent tread life. FET included.",
+            image: "",
+            brand: "APLUS",
+            sku: "TL001",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/tl001",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "APLUS", url: "/aplus" },
+            { name: "TL001", url: "/tl001" },
+          ]),
+        ]}
       />
       <Header />
       

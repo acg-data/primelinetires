@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTR01 from "@assets/TR_01_1770307384349.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "295/80 R 22.5", ply: "18 PR", price: "$509" },
@@ -40,6 +40,22 @@ export default function TR01Page() {
         title="Pirelli TR:01 Regional Drive Tire | Prime Line Tires"
         description="Pirelli TR:01 regional drive tire at wholesale pricing. All-season traction for demanding routes. FET included."
         canonical="/tr01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "TR:01",
+            description: "Pirelli TR:01 regional drive tire at wholesale pricing. All-season traction for demanding routes. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "TR01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/tr01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "TR:01", url: "/tr01" },
+          ]),
+        ]}
       />
       <Header />
       

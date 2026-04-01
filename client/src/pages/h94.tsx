@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH94 from "@assets/H94_1770219363932.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "315/80 R22.5", ply: "20 PR", price: "$540" },
@@ -39,6 +39,22 @@ export default function H94Page() {
         title="Pirelli H94 Coach Steer Tire | Prime Line Tires"
         description="Pirelli H94 coach and transit steer tire at wholesale. Designed for motorcoach and urban transit. FET included."
         canonical="/h94"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "H94 Coach",
+            description: "Pirelli H94 coach and transit steer tire at wholesale. Designed for motorcoach and urban transit. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "H94",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/h94",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "H94 Coach", url: "/h94" },
+          ]),
+        ]}
       />
       <Header />
       

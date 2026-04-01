@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$485" },
@@ -41,6 +41,22 @@ export default function G02OnOffDrivePage() {
         title="Pirelli G02 On-Off Drive Tire | Prime Line Tires"
         description="Pirelli G02 on/off highway drive tire wholesale. Maximum traction for construction and mining. FET included."
         canonical="/g02-off-drive"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "G02 On-Off Drive",
+            description: "Pirelli G02 on/off highway drive tire wholesale. Maximum traction for construction and mining. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "G02-OFF-DRIVE",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/g02-off-drive",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "G02 On-Off Drive", url: "/g02-off-drive" },
+          ]),
+        ]}
       />
       <Header />
       

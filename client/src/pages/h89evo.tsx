@@ -14,7 +14,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89EVO from "@assets/H89EVO_1770219363920.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   {
@@ -62,6 +62,22 @@ export default function H89EVOPage() {
         title="Pirelli H89EVO Steer Tire | Prime Line Tires"
         description="Pirelli H89 EVO all-position steer tire at wholesale. SmartWay verified for fuel efficiency. FET included."
         canonical="/h89evo"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "H89EVO",
+            description: "Pirelli H89 EVO all-position steer tire at wholesale. SmartWay verified for fuel efficiency. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "H89EVO",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/h89evo",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "H89EVO", url: "/h89evo" },
+          ]),
+        ]}
       />
       <Header />
 

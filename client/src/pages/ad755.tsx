@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD755 from "@assets/image_1769200589467.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "455/50 R22.5", ply: "20PR", price: "$479" },
@@ -26,6 +26,22 @@ export default function AD755Page() {
         title="ARISUN AD755 Drive Tire | Prime Line Tires"
         description="ARISUN AD755 long-haul drive tire at wholesale. Built for consistent performance on highway routes. FET included."
         canonical="/ad755"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AD755",
+            description: "ARISUN AD755 long-haul drive tire at wholesale. Built for consistent performance on highway routes. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AD755",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/ad755",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AD755", url: "/ad755" },
+          ]),
+        ]}
       />
       <Header />
       

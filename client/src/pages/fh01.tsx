@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFH01 from "@assets/FH01TM_1770219363930.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "295/80 R22.5", ply: "18 PR", price: "$508" },
@@ -39,6 +39,22 @@ export default function FH01Page() {
         title="Pirelli FH:01 Long Haul Steer | Prime Line Tires"
         description="Pirelli FH:01 long-haul steer tire at wholesale pricing. Exceptional mileage for over-the-road fleets. FET included."
         canonical="/fh01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "FH:01™ Coach",
+            description: "Pirelli FH:01 long-haul steer tire at wholesale pricing. Exceptional mileage for over-the-road fleets. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "FH01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/fh01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "FH:01™ Coach", url: "/fh01" },
+          ]),
+        ]}
       />
       <Header />
       

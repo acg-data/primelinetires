@@ -6,7 +6,7 @@ import {
 } from "@/components/ui/accordion";
 import { motion } from "framer-motion";
 
-const faqs = [
+export const faqs = [
   {
     question: "What areas do you deliver to?",
     answer:

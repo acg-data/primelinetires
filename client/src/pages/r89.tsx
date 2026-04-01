@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89 from "@assets/R89__1770228654964.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "11 R24.5", ply: "16 PR", price: "$507" },
@@ -43,6 +43,22 @@ export default function R89Page() {
         title="Pirelli R89 Regional Steer Tire | Prime Line Tires"
         description="Pirelli R89 regional all-position steer tire wholesale. Versatile performance for mixed applications. FET included."
         canonical="/r89"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "R89",
+            description: "Pirelli R89 regional all-position steer tire wholesale. Versatile performance for mixed applications. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "R89",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/r89",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "R89", url: "/r89" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAS600 from "@assets/image_1769200439406.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "16PR", price: "$281" },
@@ -28,6 +28,22 @@ export default function AS600Page() {
         title="ARISUN AS600+ Trailer Tire | Prime Line Tires"
         description="ARISUN AS600+ trailer position tire at wholesale. Optimized for fuel efficiency on highways. FET included."
         canonical="/as600"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "AS600+",
+            description: "ARISUN AS600+ trailer position tire at wholesale. Optimized for fuel efficiency on highways. FET included.",
+            image: "",
+            brand: "Arisun",
+            sku: "AS600",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/as600",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Arisun", url: "/arisun" },
+            { name: "AS600+", url: "/as600" },
+          ]),
+        ]}
       />
       <Header />
       

@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpDeliverorD from "@assets/image_1769200090711.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Long Haul Drive", size: "295/75 R22.5", ply: "14PR", price: "$271" },
@@ -27,6 +27,22 @@ export default function DeliverorDPage() {
         title="RBP Deliveror D Drive Tire | Prime Line Tires"
         description="RBP Deliveror D drive tire at wholesale. Built for regional delivery and pickup applications. FET included."
         canonical="/deliveror-d"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "DELIVEROR D",
+            description: "RBP Deliveror D drive tire at wholesale. Built for regional delivery and pickup applications. FET included.",
+            image: "",
+            brand: "RBP",
+            sku: "DELIVEROR-D",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/deliveror-d",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "RBP", url: "/rbp" },
+            { name: "DELIVEROR D", url: "/deliveror-d" },
+          ]),
+        ]}
       />
       <Header />
       

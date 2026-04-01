@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFG85 from "@assets/FG85_1770308506767.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$726" },
@@ -39,6 +39,22 @@ export default function FG85Page() {
         title="Pirelli FG85 On-Off Steer Tire | Prime Line Tires"
         description="Pirelli FG85 on/off highway steer tire at wholesale. Heavy-duty construction for mixed terrain. FET included."
         canonical="/fg85"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "FG85",
+            description: "Pirelli FG85 on/off highway steer tire at wholesale. Heavy-duty construction for mixed terrain. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "FG85",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/fg85",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "FG85", url: "/fg85" },
+          ]),
+        ]}
       />
       <Header />
       

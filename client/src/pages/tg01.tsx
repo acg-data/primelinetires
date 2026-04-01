@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTG01 from "@assets/TG_01_1770308521656.png";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "315/80 R 22.5", ply: "18 PR", price: "$740" },
@@ -39,6 +39,22 @@ export default function TG01Page() {
         title="Pirelli TG:01 On-Off Drive Tire | Prime Line Tires"
         description="Pirelli TG:01 on/off highway drive tire at wholesale. Deep tread for extended off-road mileage. FET included."
         canonical="/tg01"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "TG:01",
+            description: "Pirelli TG:01 on/off highway drive tire at wholesale. Deep tread for extended off-road mileage. FET included.",
+            image: "",
+            brand: "Pirelli",
+            sku: "TG01",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/tg01",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Pirelli", url: "/pirelli" },
+            { name: "TG:01", url: "/tg01" },
+          ]),
+        ]}
       />
       <Header />
       

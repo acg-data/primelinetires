@@ -7,7 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import continentalEcoplusHs3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
-import { SEO } from "@/components/seo";
+import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
   { position: "Steer (Long Haul)", size: "295/75R22.5", ply: "16 PR", price: "$630" },
@@ -49,6 +49,22 @@ export default function ContinentalEcoplusHs3Page() {
         title="Continental ECOPLUS HS3+ Steer | Prime Line Tires"
         description="Continental CONTI ECOPLUS HS3+ long-haul steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $610."
         canonical="/ecoplus-hs3"
+      jsonLd={[
+          buildProductJsonLd({
+            name: "Continental CONTI ECOPLUS HS3+",
+            description: "Continental CONTI ECOPLUS HS3+ long-haul steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $610.",
+            image: "",
+            brand: "Continental",
+            sku: "ECOPLUS-HS3",
+            prices: specifications.map(s => ({ size: s.size, price: s.price })),
+            url: "/ecoplus-hs3",
+          }),
+          buildBreadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Continental", url: "/continental" },
+            { name: "Continental CONTI ECOPLUS HS3+", url: "/ecoplus-hs3" },
+          ]),
+        ]}
       />
       <Header />
 
