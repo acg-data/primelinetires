@@ -42,19 +42,35 @@ app.use((req, res, next) => {
   next();
 });
 
+// Redirect trailing slashes to non-trailing slash (301)
+app.use((req, res, next) => {
+  if (req.path !== "/" && req.path.endsWith("/") && !req.path.startsWith("/api")) {
+    const cleanPath = req.path.replace(/\/+$/, "");
+    const query = req.url.includes("?") ? req.url.slice(req.url.indexOf("?")) : "";
+    return res.redirect(301, cleanPath + query);
+  }
+  next();
+});
+
 // Strip unnecessary URL parameters and redirect to clean URL
 app.use((req, res, next) => {
-  const url = new URL(req.url, `http://${req.headers.host}`);
-  if (url.searchParams.toString() && !req.path.startsWith("/api")) {
-    const allowedParams = new Set(["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "msclkid"]);
-    const hasOnlyAllowed = [...url.searchParams.keys()].every(k => allowedParams.has(k));
-    if (!hasOnlyAllowed) {
+  if (!req.path.startsWith("/api") && req.url.includes("?")) {
+    const qIndex = req.url.indexOf("?");
+    const queryString = req.url.slice(qIndex + 1);
+    if (queryString) {
+      const allowedParams = new Set(["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "msclkid"]);
+      const params = new URLSearchParams(queryString);
       const cleanParams = new URLSearchParams();
-      for (const [key, value] of url.searchParams) {
-        if (allowedParams.has(key)) cleanParams.set(key, value);
+      let hasDisallowed = false;
+      for (const [key, value] of params) {
+        if (allowedParams.has(key)) {
+          cleanParams.set(key, value);
+        } else {
+          hasDisallowed = true;
+        }
       }
-      const cleanUrl = cleanParams.toString() ? `${req.path}?${cleanParams}` : req.path;
-      if (cleanUrl !== req.url) {
+      if (hasDisallowed) {
+        const cleanUrl = cleanParams.toString() ? `${req.path}?${cleanParams}` : req.path;
         return res.redirect(301, cleanUrl);
       }
     }

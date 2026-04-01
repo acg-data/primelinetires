@@ -1,6 +1,7 @@
 import type { Request, Response, NextFunction } from 'express';
 import { isBot, getBotName } from './bot-detection';
 import { prerenderPage } from './prerender-service';
+import { isValidRoute } from '@shared/valid-routes';
 
 const PRERENDER_HEADER = 'X-Prerender-Request';
 
@@ -58,10 +59,11 @@ export function dynamicRenderingMiddleware() {
       const html = await prerenderPage(fullUrl);
       
       if (html) {
+        const statusCode = isValidRoute(req.path) ? 200 : 404;
         res.set('X-Prerendered', 'true');
         res.set('X-Bot-Detected', botName || 'unknown');
-        res.type('html').send(html);
-        console.log(`[Dynamic Rendering] Served prerendered page to ${botName}`);
+        res.status(statusCode).type('html').send(html);
+        console.log(`[Dynamic Rendering] Served prerendered page to ${botName} (${statusCode})`);
       } else {
         console.log(`[Dynamic Rendering] Prerender failed, falling back to SPA`);
         next();
