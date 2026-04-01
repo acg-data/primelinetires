@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpDeliverorD from "@assets/image_1769200090711.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Long Haul Drive", size: "295/75 R22.5", ply: "14PR", price: "$271" },
@@ -22,6 +23,11 @@ const features = [
 export default function DeliverorDPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="RBP Deliveror D Drive Tire | Prime Line Tires"
+        description="RBP Deliveror D drive tire at wholesale. Built for regional delivery and pickup applications. FET included."
+        canonical="/deliveror-d"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

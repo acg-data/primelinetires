@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAS600 from "@assets/image_1769200439406.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "16PR", price: "$281" },
@@ -23,6 +24,11 @@ const features = [
 export default function AS600Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AS600+ Trailer Tire | Prime Line Tires"
+        description="ARISUN AS600+ trailer position tire at wholesale. Optimized for fuel efficiency on highways. FET included."
+        canonical="/as600"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

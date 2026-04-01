@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$465" },
@@ -43,6 +44,11 @@ const features = [
 export default function YokohamaRY617Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Yokohama RY617 Steer Tire | Prime Line Tires"
+        description="Yokohama RY617 all-position steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $465."
+        canonical="/yokohama-ry617"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

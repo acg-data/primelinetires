@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import dynamoMTR02 from "@assets/image_1769199546959.png";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -20,6 +21,11 @@ const tireModels = [
 export default function DynamoPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Dynamo Truck Tires | Prime Line Tires"
+        description="Shop Dynamo commercial truck tires at wholesale prices. Durable tires built for demanding highway and regional conditions."
+        canonical="/dynamo"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

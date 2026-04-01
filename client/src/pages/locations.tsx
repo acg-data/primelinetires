@@ -1,6 +1,6 @@
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { Helmet } from "react-helmet-async";
+import { SEO } from "@/components/seo";
 import { locations } from "@shared/locations";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
@@ -12,10 +12,11 @@ export default function LocationsDirectory() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Helmet>
-        <title>Commercial Truck Tire Service Areas | Prime Line Tires</title>
-        <meta name="description" content="Prime Line Tires serves commercial truck fleets throughout Southern California. Browse our service locations including Los Angeles, San Diego, and more." />
-      </Helmet>
+      <SEO
+        title="Truck Tire Service Areas in SoCal | Prime Line Tires"
+        description="Prime Line Tires delivers wholesale commercial truck tires throughout Southern California. Browse service areas including LA, San Diego, and more."
+        canonical="/locations"
+      />
       <Header />
       <main className="py-20 md:py-28">
         <div className="container mx-auto px-4">

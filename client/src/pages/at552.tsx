@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAT552 from "@assets/image_1769200287138.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "11 R22.5", ply: "14PR", price: "$255" },
@@ -23,6 +24,11 @@ const features = [
 export default function AT552Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AT552 Drive Tire | Prime Line Tires"
+        description="ARISUN AT552 closed-shoulder drive tire wholesale. Built for regional and highway applications. FET included."
+        canonical="/at552"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

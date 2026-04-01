@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTR01 from "@assets/TR_01_1770307384349.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "295/80 R 22.5", ply: "18 PR", price: "$509" },
@@ -35,6 +36,11 @@ const features = [
 export default function TR01Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli TR:01 Regional Drive Tire | Prime Line Tires"
+        description="Pirelli TR:01 regional drive tire at wholesale pricing. All-season traction for demanding routes. FET included."
+        canonical="/tr01"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

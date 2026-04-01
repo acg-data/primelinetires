@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "$236" },
@@ -40,6 +41,11 @@ const features = [
 export default function R02ProfuelSteerPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli R02 ProFuel Steer Tire | Prime Line Tires"
+        description="Pirelli R02 ProFuel steer tire wholesale. Maximum fuel efficiency for cost-conscious fleets. FET included."
+        canonical="/r02-profuel-steer"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

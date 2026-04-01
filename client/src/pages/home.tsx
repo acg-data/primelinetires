@@ -10,10 +10,16 @@ import { FAQSection } from "@/components/faq-section";
 import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
+import { SEO } from "@/components/seo";
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Wholesale Commercial Truck Tires | Prime Line Tires"
+        description="Save up to 30% off retail on premium commercial truck tires in Southern California. FET included, free delivery within 20 miles, on-site installation."
+        canonical="/"
+      />
       <Header />
       <main>
         <HeroSection />

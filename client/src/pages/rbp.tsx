@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import rbpExpressorT from "@assets/image_1769200127435.png";
 import rbpDeliverorD from "@assets/image_1769200090711.png";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -29,6 +30,11 @@ const tireModels = [
 export default function RBPPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="RBP Rolling Big Power Tires | Prime Line Tires"
+        description="Shop RBP commercial truck tires at wholesale prices. Performance tires for regional and all-position applications."
+        canonical="/rbp"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD737 from "@assets/image_1769200500872.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R22.5", ply: "16PR", price: "$285" },
@@ -25,6 +26,11 @@ const features = [
 export default function AD737Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AD737 Drive Tire | Prime Line Tires"
+        description="ARISUN AD737 deep-tread drive tire at wholesale. Extra tread depth for extended mileage. FET included."
+        canonical="/ad737"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTG01 from "@assets/TG_01_1770308521656.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "315/80 R 22.5", ply: "18 PR", price: "$740" },
@@ -34,6 +35,11 @@ const features = [
 export default function TG01Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli TG:01 On-Off Drive Tire | Prime Line Tires"
+        description="Pirelli TG:01 on/off highway drive tire at wholesale. Deep tread for extended off-road mileage. FET included."
+        canonical="/tg01"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

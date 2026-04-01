@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, Phone, ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
+import { SEO } from "@/components/seo";
 
 declare global {
   interface Window {
@@ -29,6 +30,11 @@ export default function ThankYouPage() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title="Thank You | Prime Line Tires, Inc."
+        description="Your quote request has been received. Our team will contact you shortly with wholesale pricing on commercial truck tires."
+        canonical="/thank-you"
+      />
       <Header />
       
       <main className="flex-1 py-20 md:py-28">

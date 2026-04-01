@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusTL001 from "@assets/image_1769199934393.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "295/75 R22.5", ply: "16PR", price: "$259" },
@@ -21,6 +22,11 @@ const features = [
 export default function TL001Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="APLUS TL001 Trailer Tire | Prime Line Tires"
+        description="APLUS TL001 trailer tire at wholesale. Optimized for highway trailer positions with excellent tread life. FET included."
+        canonical="/tl001"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

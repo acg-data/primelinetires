@@ -10,7 +10,7 @@ import { FAQSection } from "@/components/faq-section";
 import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
-import { Helmet } from "react-helmet-async";
+import { SEO } from "@/components/seo";
 import { locations } from "@shared/locations";
 import { useRoute } from "wouter";
 import NotFound from "@/pages/not-found";
@@ -26,14 +26,11 @@ export default function DynamicLocationPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Helmet>
-        <title>{location.metaTitle}</title>
-        <meta name="description" content={location.metaDescription} />
-        <link rel="canonical" href={`https://primelinetires.com/truck-tires/${location.slug}`} />
-        <meta property="og:title" content={location.metaTitle} />
-        <meta property="og:description" content={location.metaDescription} />
-        <meta property="og:url" content={`https://primelinetires.com/truck-tires/${location.slug}`} />
-      </Helmet>
+      <SEO
+        title={location.metaTitle}
+        description={location.metaDescription}
+        canonical={`/truck-tires/${location.slug}`}
+      />
       <Header />
       <main>
         <HeroSection 

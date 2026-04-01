@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89 from "@assets/R89__1770228654964.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "11 R24.5", ply: "16 PR", price: "$507" },
@@ -38,6 +39,11 @@ const features = [
 export default function R89Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli R89 Regional Steer Tire | Prime Line Tires"
+        description="Pirelli R89 regional all-position steer tire wholesale. Versatile performance for mixed applications. FET included."
+        canonical="/r89"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

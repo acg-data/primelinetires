@@ -39,6 +39,7 @@ import pirelliTG85 from "@assets/TG85_1770308525568.png";
 import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
 import pirelliTQ01 from "@assets/TQ_01_1770308546188.png";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -244,6 +245,11 @@ const tireModels = [
 export default function PirelliPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli Commercial Truck Tires | Prime Line Tires"
+        description="Authorized Pirelli truck tire dealer. 30+ models for steer, drive, and trailer at wholesale prices with FET included."
+        canonical="/pirelli"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import bridgestoneR213 from "@assets/R213-ECOPIA_1772088769762.webp";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -20,6 +21,11 @@ const tireModels = [
 export default function BridgestonePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Bridgestone Truck Tires | Prime Line Tires"
+        description="Shop Bridgestone ECOPIA commercial truck tires wholesale. Fuel-efficient, eco-friendly tires for long-haul fleets."
+        canonical="/bridgestone"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

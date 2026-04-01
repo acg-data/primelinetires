@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFH15 from "@assets/FH15_1770307981386.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "255/70 R 22.5", ply: "16 PR", price: "$336" },
@@ -34,6 +35,11 @@ const features = [
 export default function FH15Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli FH15 Long Haul Steer Tire | Prime Line Tires"
+        description="Pirelli FH15 long-haul steer tire at wholesale. Premium construction for maximum highway mileage. FET included."
+        canonical="/fh15"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

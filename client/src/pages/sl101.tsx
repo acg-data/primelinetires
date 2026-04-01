@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusSL101 from "@assets/image_1769199728123.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / AP", size: "295/75 R22.5", ply: "16PR", price: "$265" },
@@ -21,6 +22,11 @@ const features = [
 export default function SL101Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="APLUS SL101 Steer Tire | Prime Line Tires"
+        description="APLUS SL101 long-haul steer tire at wholesale. Low rolling resistance for improved fuel economy. FET included."
+        canonical="/sl101"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

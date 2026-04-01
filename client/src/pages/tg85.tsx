@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTG85 from "@assets/TG85_1770308525568.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "12.00 R 24 TT", ply: "20 PR", price: "Please Call for a Quote" },
@@ -34,6 +35,11 @@ const features = [
 export default function TG85Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli TG85 On-Off Drive Tire | Prime Line Tires"
+        description="Pirelli TG85 on/off highway drive tire wholesale. Aggressive tread for severe off-road conditions. FET included."
+        canonical="/tg85"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliMG89 from "@assets/MG89_1770219363928.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "315/80 R22.5", ply: "20 PR", price: "$575" },
@@ -34,6 +35,11 @@ const features = [
 export default function MG89Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli MG89 Mixed Service Tire | Prime Line Tires"
+        description="Pirelli MG89 mixed-service all-position tire wholesale. Built for on/off road applications. FET included."
+        canonical="/mg89"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

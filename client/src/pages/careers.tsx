@@ -13,6 +13,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { SEO } from "@/components/seo";
 
 export default function CareersPage() {
   const { toast } = useToast();
@@ -85,6 +86,11 @@ export default function CareersPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Careers at Prime Line Tires, Inc."
+        description="Join Southern California's trusted wholesale truck tire team. View open positions in tire sales, delivery, and installation."
+        canonical="/careers"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89RegionalTrailer from "@assets/H89_REGIONAL_TRAILER_1770307974177.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Trailer", size: "11 R 22.5", ply: "14 PR", price: "$440" },
@@ -35,6 +36,11 @@ const features = [
 export default function H89RegionalTrailerPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli H89 Regional Trailer | Prime Line Tires"
+        description="Pirelli H89 regional trailer tire at wholesale pricing. Versatile trailer performance for mixed routes. FET included."
+        canonical="/h89-regional-trailer"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

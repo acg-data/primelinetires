@@ -14,6 +14,7 @@ import arisunAS600 from "@assets/image_1769200439406.png";
 import arisunAD737 from "@assets/image_1769200500872.png";
 import arisunAD759 from "@assets/image_1769200543602.png";
 import arisunAD755 from "@assets/image_1769200589467.png";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -69,6 +70,11 @@ const tireModels = [
 export default function ArisunPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN Commercial Truck Tires | Prime Line Tires"
+        description="Full line of ARISUN truck tires at wholesale pricing. Steer, drive, and trailer tires for highway and regional use."
+        canonical="/arisun"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

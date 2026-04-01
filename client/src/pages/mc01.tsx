@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliMC01 from "@assets/MC_01_1770308007548.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer / All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
@@ -38,6 +39,11 @@ const features = [
 export default function MC01Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli MC:01 Mixed Service Tire | Prime Line Tires"
+        description="Pirelli MC:01 mixed-service tire at wholesale pricing. On/off road versatility for demanding jobs. FET included."
+        canonical="/mc01"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

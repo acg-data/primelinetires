@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "$489" },
@@ -37,6 +38,11 @@ const features = [
 export default function R02ProfuelDrivePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli R02 ProFuel Drive Tire | Prime Line Tires"
+        description="Pirelli R02 ProFuel drive tire wholesale. Fuel-saving drive axle tire for long-haul operations. FET included."
+        canonical="/r02-profuel-drive"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

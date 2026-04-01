@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { blogPosts } from "@shared/blog-posts";
+import { SEO } from "@/components/seo";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -69,6 +70,11 @@ function BlogCard({ post }: { post: typeof blogPosts[0] }) {
 export default function BlogPage() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Truck Tire Tips & Industry News | Prime Line Tires"
+        description="Expert advice on commercial truck tire maintenance, selection, and industry trends from Prime Line Tires in Vernon, CA."
+        canonical="/blog"
+      />
       <Header />
       
       <main className="py-16 md:py-24">

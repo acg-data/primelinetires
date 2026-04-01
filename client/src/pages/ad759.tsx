@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD759 from "@assets/image_1769200543602.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R22.5", ply: "16PR", price: "$292" },
@@ -24,6 +25,11 @@ const features = [
 export default function AD759Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AD759 Drive Tire | Prime Line Tires"
+        description="ARISUN AD759 regional drive tire at wholesale pricing. Versatile traction for on/off highway. FET included."
+        canonical="/ad759"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

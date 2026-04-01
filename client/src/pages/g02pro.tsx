@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02Pro from "@assets/G02PRO_1770219363927.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "385/65 R22.5", ply: "20 PR", price: "$555" },
@@ -39,6 +40,11 @@ const features = [
 export default function G02ProPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli G02Pro On-Off Steer Tire | Prime Line Tires"
+        description="Pirelli G02 Pro on/off highway steer tire at wholesale. Rugged construction for demanding conditions. FET included."
+        canonical="/g02pro"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

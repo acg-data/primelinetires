@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFG85 from "@assets/FG85_1770308506767.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$726" },
@@ -34,6 +35,11 @@ const features = [
 export default function FG85Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli FG85 On-Off Steer Tire | Prime Line Tires"
+        description="Pirelli FG85 on/off highway steer tire at wholesale. Heavy-duty construction for mixed terrain. FET included."
+        canonical="/fg85"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

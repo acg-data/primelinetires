@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Shield, Eye, Lock, Users, FileText, Mail } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function PrivacyPolicyPage() {
   useEffect(() => {
@@ -14,6 +15,11 @@ export default function PrivacyPolicyPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Privacy Policy | Prime Line Tires, Inc."
+        description="Learn how Prime Line Tires, Inc. collects, uses, and protects your personal information when you visit our website."
+        canonical="/privacy-policy"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

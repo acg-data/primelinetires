@@ -8,6 +8,7 @@ import { ArrowLeft, Calendar, User, Share2 } from "lucide-react";
 import { Link, useParams } from "wouter";
 import { getBlogPostBySlug } from "@shared/blog-posts";
 import { useToast } from "@/hooks/use-toast";
+import { SEO } from "@/components/seo";
 
 export default function BlogPostPage() {
   const params = useParams<{ slug: string }>();
@@ -44,6 +45,11 @@ export default function BlogPostPage() {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`${post.title} | Prime Line Tires Blog`}
+        description={post.excerpt.slice(0, 155)}
+        canonical={`/blog/${post.slug}`}
+      />
       <Header />
       
       <main className="py-16">

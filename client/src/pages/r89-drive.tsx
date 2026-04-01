@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89Drive from "@assets/R89-DRIVE_1770219363923.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "295/75 R22.5", ply: "16 PR", price: "$465" },
@@ -33,6 +34,11 @@ const features = [
 export default function R89DrivePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli R89 Drive Tire | Prime Line Tires"
+        description="Pirelli R89 regional drive position tire at wholesale. Balanced traction and mileage performance. FET included."
+        canonical="/r89-drive"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

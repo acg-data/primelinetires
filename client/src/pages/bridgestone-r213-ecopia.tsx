@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import bridgestoneR213Ecopia from "@assets/R213-ECOPIA_1772088769762.webp";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$660" },
@@ -35,6 +36,11 @@ const features = [
 export default function BridgestoneR213EcopiaPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Bridgestone R213 ECOPIA Steer | Prime Line Tires"
+        description="Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $655."
+        canonical="/bridgestone-r213-ecopia"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

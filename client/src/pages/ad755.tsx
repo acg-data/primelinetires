@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD755 from "@assets/image_1769200589467.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "455/50 R22.5", ply: "20PR", price: "$479" },
@@ -21,6 +22,11 @@ const features = [
 export default function AD755Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AD755 Drive Tire | Prime Line Tires"
+        description="ARISUN AD755 long-haul drive tire at wholesale. Built for consistent performance on highway routes. FET included."
+        canonical="/ad755"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

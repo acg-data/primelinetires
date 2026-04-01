@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAT570 from "@assets/image_1769200255918.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer/Trailer", size: "455/50 R22.5", ply: "20PR", price: "$459" },
@@ -22,6 +23,11 @@ const features = [
 export default function AT570Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AT570 Steer Tire | Prime Line Tires"
+        description="ARISUN AT570 all-position steer tire at wholesale. Premium highway performance with excellent mileage. FET included."
+        canonical="/at570"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { RotateCcw, Clock, Receipt, CheckCircle, XCircle, Phone } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function ReturnPolicyPage() {
   useEffect(() => {
@@ -14,6 +15,11 @@ export default function ReturnPolicyPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Return Policy | Prime Line Tires, Inc."
+        description="Review Prime Line Tires return and warranty policy for wholesale commercial truck tires purchased in Southern California."
+        canonical="/return-policy"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

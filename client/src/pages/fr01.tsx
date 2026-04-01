@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFR01 from "@assets/FR_01_1770307359023.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "$487" },
@@ -39,6 +40,11 @@ const features = [
 export default function FR01Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli FR:01 Regional Steer | Prime Line Tires"
+        description="Pirelli FR:01 regional steer tire at wholesale pricing. Optimized for short and medium haul routes. FET included."
+        canonical="/fr01"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

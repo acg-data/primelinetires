@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAS673 from "@assets/image_1769200380674.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$292" },
@@ -27,6 +28,11 @@ const features = [
 export default function AS673Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="ARISUN AS673 Steer Tire | Prime Line Tires"
+        description="ARISUN AS673 premium steer tire at wholesale pricing. Designed for long-haul highway comfort. FET included."
+        canonical="/as673"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

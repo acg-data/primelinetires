@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "All Position", size: "335/80 R 20", ply: "16 PR", price: "$554" },
@@ -37,6 +38,11 @@ const features = [
 export default function PS22PistaPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli PS22 Pista Tire | Prime Line Tires"
+        description="Pirelli PS22 Pista performance tire at wholesale pricing. Premium handling for specialized applications. FET included."
+        canonical="/ps22-pista"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

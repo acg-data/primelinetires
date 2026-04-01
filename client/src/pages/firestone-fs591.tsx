@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import firestoneFs591 from "@assets/FS591_1772088769764.webp";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$520" },
@@ -44,6 +45,11 @@ const features = [
 export default function FirestoneFs591Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Firestone FS591 Steer Tire | Prime Line Tires"
+        description="Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $520."
+        canonical="/firestone-fs591"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "275/70 R 22.5", ply: "18 PR", price: "$476" },
@@ -35,6 +36,11 @@ const features = [
 export default function U02UrbanEProMultiaxlePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli U02 Urban-e Pro Tire | Prime Line Tires"
+        description="Pirelli U02 Urban-e Pro multiaxle tire at wholesale. Designed for urban transit and electric vehicles. FET included."
+        canonical="/u02-urban-e-pro-multiaxle"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

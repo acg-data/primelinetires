@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$480" },
@@ -37,6 +38,11 @@ const features = [
 export default function R89CSDrivePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli R89 CS Drive Tire | Prime Line Tires"
+        description="Pirelli R89 CS closed-shoulder drive tire wholesale. Enhanced traction for regional operations. FET included."
+        canonical="/r89-cs-drive"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

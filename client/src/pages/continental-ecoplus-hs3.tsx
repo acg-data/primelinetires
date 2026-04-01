@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import continentalEcoplusHs3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer (Long Haul)", size: "295/75R22.5", ply: "16 PR", price: "$630" },
@@ -44,6 +45,11 @@ const features = [
 export default function ContinentalEcoplusHs3Page() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Continental ECOPLUS HS3+ Steer | Prime Line Tires"
+        description="Continental CONTI ECOPLUS HS3+ long-haul steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $610."
+        canonical="/continental-ecoplus-hs3"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

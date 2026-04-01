@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import firestoneFS591 from "@assets/FS591_1772088769764.webp";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -20,6 +21,11 @@ const tireModels = [
 export default function FirestonePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Firestone Truck Tires | Prime Line Tires"
+        description="Buy Firestone SmartWay verified commercial truck tires at wholesale. Fuel-efficient steer tires with free local delivery."
+        canonical="/firestone"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

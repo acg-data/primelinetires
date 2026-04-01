@@ -9,6 +9,7 @@ import { Link } from "wouter";
 import aplusSL101 from "@assets/image_1769199728123.png";
 import aplusDL301 from "@assets/image_1769199870087.png";
 import aplusTL001 from "@assets/image_1769199934393.png";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -46,6 +47,11 @@ const tireModels = [
 export default function AplusPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="APLUS Commercial Truck Tires | Prime Line Tires"
+        description="Buy APLUS truck tires wholesale — steer, drive, and trailer options. Quality tires at competitive prices with FET included."
+        canonical="/aplus"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "All Position", size: "14.00 R 20", ply: "22 PR", price: "$823" },
@@ -34,6 +35,11 @@ const features = [
 export default function S02PistaPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli S02 Pista Performance Tire | Prime Line Tires"
+        description="Pirelli S02 Pista high-performance tire at wholesale. Track-ready performance for commercial use. FET included."
+        canonical="/s02-pista"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

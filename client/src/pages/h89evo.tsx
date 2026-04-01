@@ -14,6 +14,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89EVO from "@assets/H89EVO_1770219363920.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   {
@@ -57,6 +58,11 @@ const features = [
 export default function H89EVOPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli H89EVO Steer Tire | Prime Line Tires"
+        description="Pirelli H89 EVO all-position steer tire at wholesale. SmartWay verified for fuel efficiency. FET included."
+        canonical="/h89evo"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

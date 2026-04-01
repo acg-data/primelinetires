@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89EVODrive from "@assets/H89_EVO_DRIVE_1770306904848.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$485" },
@@ -35,6 +36,11 @@ const features = [
 export default function H89EVODrivePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli H89 EVO Drive Tire | Prime Line Tires"
+        description="Pirelli H89 EVO drive tire at wholesale pricing. Fuel-efficient drive axle performance for highways. FET included."
+        canonical="/h89-evo-drive"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

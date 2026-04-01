@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$476" },
@@ -35,6 +36,11 @@ const features = [
 export default function H94DrivePage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli H94 Drive Tire | Prime Line Tires"
+        description="Pirelli H94 coach drive tire at wholesale. Purpose-built for motorcoach and transit drive axles. FET included."
+        canonical="/h94-drive"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

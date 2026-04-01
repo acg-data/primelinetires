@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpExpressorT from "@assets/image_1769200127435.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "REGIONAL Steer / ALL POSITION", size: "295/75 R22.5", ply: "14PR", price: "$269" },
@@ -21,6 +22,11 @@ const features = [
 export default function ExpressorTPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="RBP Expressor T Trailer Tire | Prime Line Tires"
+        description="RBP Expressor T trailer tire at wholesale. Designed for spread-axle and high-scrub trailer use. FET included."
+        canonical="/expressor-t"
+      />
       <Header />
       
       <main className="flex-1 bg-background">

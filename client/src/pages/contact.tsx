@@ -3,10 +3,16 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Mail, MapPin, Phone } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function ContactPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Contact Us | Prime Line Tires, Inc."
+        description="Get a free quote on wholesale commercial truck tires. Call (323) 342-5080 or visit us at 2104 E 57th Street, Vernon, CA 90058."
+        canonical="/contact"
+      />
       <Header />
       
       <main className="flex-1 relative overflow-hidden">

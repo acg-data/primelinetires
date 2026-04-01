@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import continentalHS3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -20,6 +21,11 @@ const tireModels = [
 export default function ContinentalPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Continental Truck Tires | Prime Line Tires"
+        description="Shop Continental commercial truck tires wholesale. Advanced long-haul steer tires with exceptional fuel efficiency."
+        canonical="/continental"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

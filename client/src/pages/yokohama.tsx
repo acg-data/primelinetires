@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
+import { SEO } from "@/components/seo";
 
 const tireModels = [
   {
@@ -20,6 +21,11 @@ const tireModels = [
 export default function YokohamaPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Yokohama Truck Tires | Prime Line Tires"
+        description="Buy Yokohama commercial truck tires at wholesale prices. All-position steer tires built for long-haul performance."
+        canonical="/yokohama"
+      />
       <Header />
 
       <main className="flex-1 bg-background">

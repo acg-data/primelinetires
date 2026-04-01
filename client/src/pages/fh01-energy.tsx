@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFH01Energy from "@assets/FH_01_ENERGY_1770307230920.png";
+import { SEO } from "@/components/seo";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/75 R 22.5", ply: "18 PR", price: "$421" },
@@ -34,6 +35,11 @@ const features = [
 export default function FH01EnergyPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO
+        title="Pirelli FH:01 Energy Steer | Prime Line Tires"
+        description="Pirelli FH:01 Energy fuel-saving steer tire wholesale. Next-gen fuel efficiency for long-haul fleets. FET included."
+        canonical="/fh01-energy"
+      />
       <Header />
       
       <main className="flex-1 bg-background">
