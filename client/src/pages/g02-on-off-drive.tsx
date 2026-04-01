@@ -40,7 +40,7 @@ export default function G02OnOffDrivePage() {
       <SEO
         title="Pirelli G02 On-Off Drive Tire | Prime Line Tires"
         description="Pirelli G02 on/off highway drive tire wholesale. Maximum traction for construction and mining. FET included."
-        canonical="/g02-on-off-drive"
+        canonical="/g02-off-drive"
       />
       <Header />
       

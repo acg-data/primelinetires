@@ -43,7 +43,7 @@ export default function R02ProTrailer225Page() {
       <SEO
         title="Pirelli R02 Pro Trailer 22.5 | Prime Line Tires"
         description="Pirelli R02 Pro Trailer 22.5 tire at wholesale. Fuel-efficient trailer tire for highway fleets. FET included."
-        canonical="/r02-pro-trailer-225"
+        canonical="/r02-trailer-225"
       />
       <Header />
       

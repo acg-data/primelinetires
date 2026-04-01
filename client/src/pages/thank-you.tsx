@@ -33,7 +33,7 @@ export default function ThankYouPage() {
       <SEO
         title="Thank You | Prime Line Tires, Inc."
         description="Your quote request has been received. Our team will contact you shortly with wholesale pricing on commercial truck tires."
-        canonical="/thank-you"
+        canonical="/thanks"
       />
       <Header />
       

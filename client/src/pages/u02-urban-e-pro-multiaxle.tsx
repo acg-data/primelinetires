@@ -39,7 +39,7 @@ export default function U02UrbanEProMultiaxlePage() {
       <SEO
         title="Pirelli U02 Urban-e Pro Tire | Prime Line Tires"
         description="Pirelli U02 Urban-e Pro multiaxle tire at wholesale. Designed for urban transit and electric vehicles. FET included."
-        canonical="/u02-urban-e-pro-multiaxle"
+        canonical="/u02-urban-e-pro"
       />
       <Header />
       

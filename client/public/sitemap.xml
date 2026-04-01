@@ -27,17 +27,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/privacy-policy</loc>
+    <loc>https://primelinetiresinc.com/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/return-policy</loc>
+    <loc>https://primelinetiresinc.com/returns</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/thank-you</loc>
+    <loc>https://primelinetiresinc.com/thanks</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -91,22 +91,22 @@
 
   <!-- Tire Product Pages -->
   <url>
-    <loc>https://primelinetiresinc.com/firestone-fs591</loc>
+    <loc>https://primelinetiresinc.com/fs591</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/bridgestone-r213-ecopia</loc>
+    <loc>https://primelinetiresinc.com/r213-ecopia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/yokohama-ry617</loc>
+    <loc>https://primelinetiresinc.com/ry617</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/continental-ecoplus-hs3</loc>
+    <loc>https://primelinetiresinc.com/ecoplus-hs3</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -276,12 +276,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/r02-pro-trailer-225</loc>
+    <loc>https://primelinetiresinc.com/r02-trailer-225</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/h89-regional-trailer</loc>
+    <loc>https://primelinetiresinc.com/h89-reg-trailer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -291,12 +291,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/r02-pro-trailer-175-195</loc>
+    <loc>https://primelinetiresinc.com/r02-trailer-175</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/u02-urban-e-pro-multiaxle</loc>
+    <loc>https://primelinetiresinc.com/u02-urban-e-pro</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -306,7 +306,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/g02-on-off-multiaxle</loc>
+    <loc>https://primelinetiresinc.com/g02-multiaxle</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -316,7 +316,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/g02-on-off-drive</loc>
+    <loc>https://primelinetiresinc.com/g02-off-drive</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

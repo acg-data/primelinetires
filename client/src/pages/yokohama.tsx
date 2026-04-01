@@ -12,7 +12,7 @@ import { SEO } from "@/components/seo";
 const tireModels = [
   {
     name: "RY617",
-    slug: "yokohama-ry617",
+    slug: "ry617",
     image: yokohamaRY617,
     description: "Commercial Truck/Bus. SmartWay Verified Medium-Duty Truck All-Position/Steer Radial tire Suitable for Long Haul and Regional Service. Features five-rib tread design, stone ejectors, and Stress Wear Control Groove (SCG) for confident handling and long even wear.",
   },

@@ -224,10 +224,10 @@ export function Footer() {
               © {currentYear} Prime Line Tires, Inc. All Rights Reserved.
             </p>
             <div className="flex items-center gap-6 text-sm flex-wrap">
-              <Link href="/privacy-policy" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-privacy">
+              <Link href="/privacy" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-privacy">
                 Privacy Policy
               </Link>
-              <Link href="/return-policy" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-return">
+              <Link href="/returns" className="text-background/60 hover-elevate px-2 py-1 rounded-md" data-testid="footer-return">
                 Return Policy
               </Link>
             </div>

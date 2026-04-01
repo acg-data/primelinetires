@@ -39,7 +39,7 @@ export default function BridgestoneR213EcopiaPage() {
       <SEO
         title="Bridgestone R213 ECOPIA Steer | Prime Line Tires"
         description="Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $655."
-        canonical="/bridgestone-r213-ecopia"
+        canonical="/r213-ecopia"
       />
       <Header />
       

@@ -48,7 +48,7 @@ export default function ContinentalEcoplusHs3Page() {
       <SEO
         title="Continental ECOPLUS HS3+ Steer | Prime Line Tires"
         description="Continental CONTI ECOPLUS HS3+ long-haul steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $610."
-        canonical="/continental-ecoplus-hs3"
+        canonical="/ecoplus-hs3"
       />
       <Header />
 

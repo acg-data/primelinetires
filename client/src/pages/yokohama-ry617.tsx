@@ -47,7 +47,7 @@ export default function YokohamaRY617Page() {
       <SEO
         title="Yokohama RY617 Steer Tire | Prime Line Tires"
         description="Yokohama RY617 all-position steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $465."
-        canonical="/yokohama-ry617"
+        canonical="/ry617"
       />
       <Header />
       

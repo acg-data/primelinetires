@@ -18,7 +18,7 @@ export default function ReturnPolicyPage() {
       <SEO
         title="Return Policy | Prime Line Tires, Inc."
         description="Review Prime Line Tires return and warranty policy for wholesale commercial truck tires purchased in Southern California."
-        canonical="/return-policy"
+        canonical="/returns"
       />
       <Header />
       

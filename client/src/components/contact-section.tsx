@@ -61,7 +61,7 @@ export function ContactSection() {
     },
     onSuccess: () => {
       form.reset();
-      setLocation("/thank-you");
+      setLocation("/thanks");
     },
     onError: () => {
       toast({

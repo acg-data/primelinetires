@@ -12,7 +12,7 @@ import { SEO } from "@/components/seo";
 const tireModels = [
   {
     name: "FS591",
-    slug: "firestone-fs591",
+    slug: "fs591",
     image: firestoneFS591,
     description: "Commercial Truck/Bus. SmartWay Verified Medium-Duty Truck On-Highway Steer/All-Position Radial tire Recommended for Steering Applications in Long Haul and Regional Service. Features ULTI-Rib design, continuous shoulder, and EPA SmartWay verified and CARB compliant.",
   },

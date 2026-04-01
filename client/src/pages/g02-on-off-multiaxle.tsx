@@ -40,7 +40,7 @@ export default function G02OnOffMultiaxlePage() {
       <SEO
         title="Pirelli G02 On-Off Multiaxle | Prime Line Tires"
         description="Pirelli G02 on/off highway multiaxle tire wholesale. Rugged all-position tire for construction use. FET included."
-        canonical="/g02-on-off-multiaxle"
+        canonical="/g02-multiaxle"
       />
       <Header />
       

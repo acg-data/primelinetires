@@ -39,7 +39,7 @@ export default function H89RegionalTrailerPage() {
       <SEO
         title="Pirelli H89 Regional Trailer | Prime Line Tires"
         description="Pirelli H89 regional trailer tire at wholesale pricing. Versatile trailer performance for mixed routes. FET included."
-        canonical="/h89-regional-trailer"
+        canonical="/h89-reg-trailer"
       />
       <Header />
       

@@ -12,7 +12,7 @@ import { SEO } from "@/components/seo";
 const tireModels = [
   {
     name: "R213 ECOPIA",
-    slug: "bridgestone-r213-ecopia",
+    slug: "r213-ecopia",
     image: bridgestoneR213,
     description: "Commercial Truck/Bus. SmartWay Verified Medium-Duty Truck All-Position Radial tire Recommended for Steer Positions. Features IntelliShape sidewall and NanoPro-Tech polymers for reduced rolling resistance and better fuel economy. 15% longer removal mileage than predecessor R284 Ecopia.",
   },

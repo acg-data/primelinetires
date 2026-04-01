@@ -18,7 +18,7 @@ export default function PrivacyPolicyPage() {
       <SEO
         title="Privacy Policy | Prime Line Tires, Inc."
         description="Learn how Prime Line Tires, Inc. collects, uses, and protects your personal information when you visit our website."
-        canonical="/privacy-policy"
+        canonical="/privacy"
       />
       <Header />
       

@@ -158,13 +158,13 @@ const tireModels = [
   },
   {
     name: "R02 Pro Trailer 22.5\"",
-    slug: "r02-pro-trailer-225",
+    slug: "r02-trailer-225",
     image: pirelliR02ProTrailer225,
     description: "The latest generation of trailer tires for regional and long-haul transport designed for maximum versatility, durability and mileage.",
   },
   {
     name: "H89 Regional Trailer",
-    slug: "h89-regional-trailer",
+    slug: "h89-reg-trailer",
     image: pirelliH89RegionalTrailer,
     description: "Engineered for fuel efficiency, extended mileage, and superior wet handling for regional transportation.",
   },
@@ -176,13 +176,13 @@ const tireModels = [
   },
   {
     name: "R02 Pro Trailer 17.5\" & 19.5\"",
-    slug: "r02-pro-trailer-175-195",
+    slug: "r02-trailer-175",
     image: pirelliR02ProTrailer175195,
     description: "The latest generation of trailer tires for regional and long-haul transport designed for maximum versatility, durability and mileage.",
   },
   {
     name: "U02 Urban-e Pro Multiaxle",
-    slug: "u02-urban-e-pro-multiaxle",
+    slug: "u02-urban-e-pro",
     image: pirelliU02UrbanEPro,
     description: "The latest generation of tires specifically designed for electric & hybrid engine urban transport featuring an increased load capacity and improved levels of comfort and sustainability.",
   },
@@ -194,7 +194,7 @@ const tireModels = [
   },
   {
     name: "G02 On-Off Multiaxle",
-    slug: "g02-on-off-multiaxle",
+    slug: "g02-multiaxle",
     image: pirelliG02OnOffMultiaxle,
     description: "The latest generation all position tire designed for severe service, featuring high retreadability and chip & cut resistant compound for outstanding on-off road performance.",
   },
@@ -206,7 +206,7 @@ const tireModels = [
   },
   {
     name: "G02 On-Off Drive",
-    slug: "g02-on-off-drive",
+    slug: "g02-off-drive",
     image: pirelliG02OnOffDrive,
     description: "The latest generation of drive tires designed for severe service, featuring high retreadability and chip & cut resistant compound for outstanding on-off road traction performance.",
   },

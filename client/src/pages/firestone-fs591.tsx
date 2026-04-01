@@ -48,7 +48,7 @@ export default function FirestoneFs591Page() {
       <SEO
         title="Firestone FS591 Steer Tire | Prime Line Tires"
         description="Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $520."
-        canonical="/firestone-fs591"
+        canonical="/fs591"
       />
       <Header />
 

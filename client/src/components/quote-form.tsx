@@ -82,7 +82,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
         termsAccepted: false,
       });
       
-      setLocation("/thank-you");
+      setLocation("/thanks");
     } catch (error) {
       toast({
         title: "Submission Error",

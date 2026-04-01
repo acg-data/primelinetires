@@ -12,7 +12,7 @@ import { SEO } from "@/components/seo";
 const tireModels = [
   {
     name: "CONTI ECOPLUS HS3+",
-    slug: "continental-ecoplus-hs3",
+    slug: "ecoplus-hs3",
     image: continentalHS3,
     description: "Commercial Truck/Bus. SmartWay Verified Medium-Duty Truck Radial Long Haul Steer tire. Features technologically advanced cap compounds, improved footprint shape, and innovative Conti 3G casing. Select sizes available with Intelligent Tire (iT) with embedded TPMS.",
   },

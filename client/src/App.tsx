@@ -1,4 +1,4 @@
-import { Switch, Route } from "wouter";
+import { Switch, Route, Redirect } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -84,9 +84,9 @@ function Router() {
       <Route path="/locations" component={LocationsPage} />
       <Route path="/blog" component={BlogPage} />
       <Route path="/blog/:slug" component={BlogPostPage} />
-      <Route path="/privacy-policy" component={PrivacyPolicyPage} />
-      <Route path="/return-policy" component={ReturnPolicyPage} />
-      <Route path="/thank-you" component={ThankYouPage} />
+      <Route path="/privacy" component={PrivacyPolicyPage} />
+      <Route path="/returns" component={ReturnPolicyPage} />
+      <Route path="/thanks" component={ThankYouPage} />
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
@@ -125,29 +125,42 @@ function Router() {
       <Route path="/r02-proway-drive" component={R02ProwayDrivePage} />
       <Route path="/tr01" component={TR01Page} />
       <Route path="/r02-profuel-drive" component={R02ProfuelDrivePage} />
-      <Route path="/r02-pro-trailer-225" component={R02ProTrailer225Page} />
-      <Route path="/h89-regional-trailer" component={H89RegionalTrailerPage} />
+      <Route path="/r02-trailer-225" component={R02ProTrailer225Page} />
+      <Route path="/h89-reg-trailer" component={H89RegionalTrailerPage} />
       <Route path="/fh15" component={FH15Page} />
-      <Route path="/r02-pro-trailer-175-195" component={R02ProTrailer175195Page} />
-      <Route path="/u02-urban-e-pro-multiaxle" component={U02UrbanEProPage} />
+      <Route path="/r02-trailer-175" component={R02ProTrailer175195Page} />
+      <Route path="/u02-urban-e-pro" component={U02UrbanEProPage} />
       <Route path="/mc01" component={MC01Page} />
-      <Route path="/g02-on-off-multiaxle" component={G02OnOffMultiaxlePage} />
+      <Route path="/g02-multiaxle" component={G02OnOffMultiaxlePage} />
       <Route path="/fg85" component={FG85Page} />
-      <Route path="/g02-on-off-drive" component={G02OnOffDrivePage} />
+      <Route path="/g02-off-drive" component={G02OnOffDrivePage} />
       <Route path="/tg01" component={TG01Page} />
       <Route path="/tg85" component={TG85Page} />
       <Route path="/s02-pista" component={S02PistaPage} />
       <Route path="/ps22-pista" component={PS22PistaPage} />
       <Route path="/tq01" component={TQ01Page} />
       <Route path="/firestone" component={FirestonePage} />
-      <Route path="/firestone-fs591" component={FirestoneFS591Page} />
+      <Route path="/fs591" component={FirestoneFS591Page} />
       <Route path="/bridgestone" component={BridgestonePage} />
-      <Route path="/bridgestone-r213-ecopia" component={BridgestoneR213EcopiaPage} />
+      <Route path="/r213-ecopia" component={BridgestoneR213EcopiaPage} />
       <Route path="/yokohama" component={YokohamaPage} />
-      <Route path="/yokohama-ry617" component={YokohamaRY617Page} />
+      <Route path="/ry617" component={YokohamaRY617Page} />
       <Route path="/continental" component={ContinentalPage} />
-      <Route path="/continental-ecoplus-hs3" component={ContinentalEcoplusHS3Page} />
+      <Route path="/ecoplus-hs3" component={ContinentalEcoplusHS3Page} />
       <Route path="/truck-tires/:slug" component={DynamicLocationPage} />
+      <Route path="/privacy-policy">{() => <Redirect to="/privacy" />}</Route>
+      <Route path="/return-policy">{() => <Redirect to="/returns" />}</Route>
+      <Route path="/thank-you">{() => <Redirect to="/thanks" />}</Route>
+      <Route path="/firestone-fs591">{() => <Redirect to="/fs591" />}</Route>
+      <Route path="/bridgestone-r213-ecopia">{() => <Redirect to="/r213-ecopia" />}</Route>
+      <Route path="/yokohama-ry617">{() => <Redirect to="/ry617" />}</Route>
+      <Route path="/continental-ecoplus-hs3">{() => <Redirect to="/ecoplus-hs3" />}</Route>
+      <Route path="/u02-urban-e-pro-multiaxle">{() => <Redirect to="/u02-urban-e-pro" />}</Route>
+      <Route path="/g02-on-off-multiaxle">{() => <Redirect to="/g02-multiaxle" />}</Route>
+      <Route path="/g02-on-off-drive">{() => <Redirect to="/g02-off-drive" />}</Route>
+      <Route path="/h89-regional-trailer">{() => <Redirect to="/h89-reg-trailer" />}</Route>
+      <Route path="/r02-pro-trailer-225">{() => <Redirect to="/r02-trailer-225" />}</Route>
+      <Route path="/r02-pro-trailer-175-195">{() => <Redirect to="/r02-trailer-175" />}</Route>
       <Route component={NotFound} />
     </Switch>
   );
