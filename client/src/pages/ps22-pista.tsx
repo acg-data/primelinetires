@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "All Position", size: "335/80 R 20", ply: "16 PR", price: "$554" },
@@ -159,6 +160,8 @@ export default function PS22PistaPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="ps22-pista" />
         </div>
       </main>
 

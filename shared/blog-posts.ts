@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Choosing the right semi-truck tires comes down to knowing your routes, load needs, and the type of performance you want. When you match the right tire to the job, you get better safety, longer tread life, and lower operating costs.</p>
 
-      <p>At Prime Line Tires Inc., we help fleets and owner-operators fight their challenges by choosing suitable tires for their needs. If you ever need guidance or want to check our inventory and pricing, we're here to help you find the best option for your truck and budget.</p>
+      <p>At Prime Line Tires Inc., we carry top brands like <a href="/pirelli">Pirelli</a>, <a href="/firestone">Firestone</a>, <a href="/bridgestone">Bridgestone</a>, <a href="/yokohama">Yokohama</a>, and <a href="/continental">Continental</a> — all at wholesale prices with FET included. Browse our SmartWay verified options like the <a href="/fs591">Firestone FS591</a>, <a href="/r213-ecopia">Bridgestone R213 ECOPIA</a>, or <a href="/ry617">Yokohama RY617</a>. <a href="/contact">Contact us</a> for a free quote.</p>
     `
   },
   {
@@ -187,7 +187,7 @@ export const blogPosts: BlogPost[] = [
         <li>Fast quotes and friendly service</li>
       </ul>
 
-      <p>Don't overpay for semi-truck tires. Come to Prime Line Tires Inc. and take advantage of true wholesale / discount pricing with FET included.</p>
+      <p>Don't overpay for semi-truck tires. Come to Prime Line Tires Inc. and take advantage of true wholesale / discount pricing with FET included. Browse our brands including <a href="/pirelli">Pirelli</a>, <a href="/firestone">Firestone</a>, <a href="/bridgestone">Bridgestone</a>, <a href="/yokohama">Yokohama</a>, and <a href="/continental">Continental</a>, or <a href="/contact">get a free quote</a> today.</p>
     `
   },
   {
@@ -244,7 +244,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Retreadable:</strong> Designed for multiple retreads, lowering cost per mile</li>
       </ul>
 
-      <p>Contact Prime Line Tires INC. today to learn how ARISUN Super Singles can help your fleet save money and stay safe on the road.</p>
+      <p><a href="/contact">Contact Prime Line Tires INC.</a> today to learn how <a href="/arisun">ARISUN</a> Super Singles can help your fleet save money and stay safe on the road. Check out the <a href="/at570">ARISUN AT570</a> wide-base super single, or browse our full lineup of <a href="/arisun">ARISUN commercial truck tires</a>.</p>
     `
   },
   {
@@ -327,7 +327,7 @@ export const blogPosts: BlogPost[] = [
         <li>Durable, high-performance tires minimize breakdowns, keeping your fleet on the road</li>
       </ul>
 
-      <p>As a wholesale semi truck tire distributor, we have the best tires for fleets with top-of-the-line tire brands. Contact us today to learn about our tires.</p>
+      <p>As a wholesale semi truck tire distributor, we carry top-of-the-line tire brands including <a href="/pirelli">Pirelli</a>, <a href="/firestone">Firestone</a>, <a href="/bridgestone">Bridgestone</a>, and <a href="/continental">Continental</a>. Explore our <a href="/fs591">SmartWay verified steer tires</a> or browse <a href="/locations">service areas</a> across Southern California. <a href="/contact">Contact us</a> today to learn about our tires.</p>
     `
   },
   {
@@ -397,8 +397,10 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Analyze Your Routes:</strong> Are they driving city blocks all day, or do they spend most hours on highways?</li>
         <li><strong>Assess Load Types:</strong> Frequent changes in cargo weight can affect tire choice</li>
         <li><strong>Factor In Total Cost of Ownership:</strong> Consider longevity, downtime, fuel costs, and maintenance</li>
-        <li><strong>Consult With Wholesale Tire Experts:</strong> Contact us so one of our tire wholesale experts can help you pick the best tires for your fleet's specific needs</li>
+        <li><strong>Consult With Wholesale Tire Experts:</strong> <a href="/contact">Contact us</a> so one of our tire wholesale experts can help you pick the best tires for your fleet's specific needs</li>
       </ul>
+
+      <p>For long-haul steer tires, check out the <a href="/h89evo">Pirelli H89EVO</a> or <a href="/ecoplus-hs3">Continental ECOPLUS HS3+</a>. For regional applications, the <a href="/r89">Pirelli R89</a> delivers excellent durability. Browse all our <a href="/pirelli">Pirelli commercial tires</a> or explore our full <a href="/blog">tire resource library</a>.</p>
     `
   },
   {
@@ -436,7 +438,7 @@ export const blogPosts: BlogPost[] = [
       <h3>5. Adapt To The Industry</h3>
       <p>Fuel efficiency regulations, evolving fleet technologies, and sustainable practices are changing the trucking landscape. Top tire distributors stay ahead of trends, offering energy-efficient, low-rolling-resistance tires and retread options.</p>
 
-      <p>Reliable commercial truck tire distributors are more than just suppliers, they're strategic partners as well. Their role touches everything from safety and efficiency to cost savings and environmental sustainability. Contact us to find out how we can help with your fleet's needs.</p>
+      <p>Reliable commercial truck tire distributors are more than just suppliers, they're strategic partners as well. Their role touches everything from safety and efficiency to cost savings and environmental sustainability. We carry <a href="/pirelli">Pirelli</a>, <a href="/firestone">Firestone</a>, <a href="/bridgestone">Bridgestone</a>, <a href="/yokohama">Yokohama</a>, <a href="/continental">Continental</a>, <a href="/arisun">ARISUN</a>, <a href="/dynamo">Dynamo</a>, <a href="/aplus">APLUS</a>, and <a href="/rbp">RBP</a>. <a href="/contact">Contact us</a> to find out how we can help with your fleet's needs.</p>
     `
   },
   {
@@ -489,7 +491,7 @@ export const blogPosts: BlogPost[] = [
       <h3>Maintenance & Downtime</h3>
       <p>When your tires wear evenly and have extended life spans, you save time and money by not having to replace your tires frequently.</p>
 
-      <p>With deep industry knowledge, we offer a streamlined solution that enhances efficiency, saves money, and provides a consistent supply of semi truck tires so you can manage your large-scale fleet business. Contact us with any questions so we can help you get the right tires for your fleet.</p>
+      <p>With deep industry knowledge, we offer a streamlined solution that enhances efficiency, saves money, and provides a consistent supply of semi truck tires so you can manage your large-scale fleet business. We carry brands like <a href="/pirelli">Pirelli</a>, <a href="/bridgestone">Bridgestone</a>, <a href="/firestone">Firestone</a>, and more — all at <a href="/blog/why-pay-retail-save-big-wholesale-tires">wholesale prices with FET included</a>. <a href="/contact">Contact us</a> with any questions so we can help you get the right tires for your fleet.</p>
     `
   }
 ];

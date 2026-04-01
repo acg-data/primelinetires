@@ -5,6 +5,7 @@ import { locations } from "@shared/locations";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { MapPin } from "lucide-react";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function LocationsDirectory() {
   // Sort locations alphabetically by city name
@@ -60,6 +61,8 @@ export default function LocationsDirectory() {
               </motion.div>
             ))}
           </div>
+
+          <RelatedLinks pageType="location" />
         </div>
       </main>
       <Footer />

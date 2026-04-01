@@ -4,6 +4,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function ContactPage() {
   return (
@@ -85,6 +86,12 @@ export default function ContactPage() {
           </div>
         </div>
       </main>
+
+      <section className="bg-background">
+        <div className="container mx-auto px-4 pb-16">
+          <RelatedLinks pageType="static" />
+        </div>
+      </section>
 
       <Footer />
     </div>

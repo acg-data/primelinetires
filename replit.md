@@ -71,6 +71,13 @@ Database schema includes:
 - Production: `npm run build` creates optimized bundles using esbuild (server) and Vite (client)
 - Output: `dist/` directory with `index.cjs` (server) and `public/` (client assets)
 
+### Internal Linking System (SEO)
+The site implements comprehensive internal linking for SEO and user retention:
+- **Data Layer**: `shared/internal-links.ts` — centralized product/brand/blog data with relationship functions (`getRelatedProducts`, `getOtherBrands`, `getBrandForProduct`)
+- **Component**: `client/src/components/related-links.tsx` — reusable `RelatedLinks` component with 5 page types: `product`, `brand`, `blog`, `static`, `location`
+- **Coverage**: All 70+ pages include internal links — product pages link to related products, other brands, and blog posts; brand pages link to other brands and blog resources; blog posts have contextual inline links within content and related links sections; static pages (careers, privacy, returns, contact) link to brands, products, and blog
+- **Blog Content Links**: All 7 blog posts contain contextual `<a href>` links to product pages, brand pages, and the contact page within their HTML content
+
 ## External Dependencies
 
 ### Database

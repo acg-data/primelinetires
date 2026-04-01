@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProwayDrive from "@assets/R02_PROWAY_DRIVE_1770307642839.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "295/60 R 22.5", ply: "18 PR", price: "$433" },
@@ -153,6 +154,8 @@ export default function R02ProwayDrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r02-proway-drive" />
         </div>
       </main>
 

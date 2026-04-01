@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliMC01 from "@assets/MC_01_1770308007548.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
@@ -160,6 +161,8 @@ export default function MC01Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="mc01" />
         </div>
       </main>
 

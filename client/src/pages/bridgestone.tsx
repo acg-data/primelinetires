@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import bridgestoneR213 from "@assets/R213-ECOPIA_1772088769762.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -91,6 +92,8 @@ export default function BridgestonePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="bridgestone" />
         </div>
       </main>
 

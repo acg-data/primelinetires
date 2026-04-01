@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89 from "@assets/R89__1770228654964.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / All Position", size: "11 R24.5", ply: "16 PR", price: "$507" },
@@ -160,6 +161,8 @@ export default function R89Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r89" />
         </div>
       </main>
 

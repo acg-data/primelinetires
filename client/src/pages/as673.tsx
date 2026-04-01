@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAS673 from "@assets/image_1769200380674.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$292" },
@@ -146,6 +147,8 @@ export default function AS673Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="as673" />
         </div>
       </main>
 

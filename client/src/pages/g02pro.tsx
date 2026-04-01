@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02Pro from "@assets/G02PRO_1770219363927.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer", size: "385/65 R22.5", ply: "20 PR", price: "$555" },
@@ -161,6 +162,8 @@ export default function G02ProPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="g02pro" />
         </div>
       </main>
 

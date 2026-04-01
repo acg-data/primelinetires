@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import continentalHS3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -91,6 +92,8 @@ export default function ContinentalPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="continental" />
         </div>
       </main>
 

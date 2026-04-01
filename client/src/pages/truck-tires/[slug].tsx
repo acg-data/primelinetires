@@ -11,6 +11,7 @@ import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 import { locations } from "@shared/locations";
 import { useRoute } from "wouter";
 import NotFound from "@/pages/not-found";
@@ -50,6 +51,9 @@ export default function DynamicLocationPage() {
         <FAQSection />
         <ContactSection />
         <CTASection />
+        <div className="container mx-auto px-4 pb-16">
+          <RelatedLinks pageType="location" />
+        </div>
       </main>
       <Footer />
     </div>

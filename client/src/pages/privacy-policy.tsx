@@ -7,6 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Shield, Eye, Lock, Users, FileText, Mail } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function PrivacyPolicyPage() {
   useEffect(() => {
@@ -229,6 +230,8 @@ export default function PrivacyPolicyPage() {
               </Card>
             </motion.div>
           </div>
+
+          <RelatedLinks pageType="static" />
         </div>
       </main>
 

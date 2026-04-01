@@ -10,6 +10,7 @@ import aplusSL101 from "@assets/image_1769199728123.webp";
 import aplusDL301 from "@assets/image_1769199870087.webp";
 import aplusTL001 from "@assets/image_1769199934393.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -115,6 +116,8 @@ export default function AplusPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="aplus" />
         </div>
       </main>
 

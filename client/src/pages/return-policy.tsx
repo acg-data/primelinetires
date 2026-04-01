@@ -7,6 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { RotateCcw, Clock, Receipt, CheckCircle, XCircle, Phone } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function ReturnPolicyPage() {
   useEffect(() => {
@@ -173,6 +174,8 @@ export default function ReturnPolicyPage() {
               </Card>
             </motion.div>
           </div>
+
+          <RelatedLinks pageType="static" />
         </div>
       </main>
 

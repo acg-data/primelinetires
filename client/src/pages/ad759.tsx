@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAD759 from "@assets/image_1769200543602.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "11 R22.5", ply: "16PR", price: "$292" },
@@ -143,6 +144,8 @@ export default function AD759Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="ad759" />
         </div>
       </main>
 

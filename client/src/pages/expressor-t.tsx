@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpExpressorT from "@assets/image_1769200127435.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "REGIONAL Steer / ALL POSITION", size: "295/75 R22.5", ply: "14PR", price: "$269" },
@@ -141,6 +142,8 @@ export default function ExpressorTPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="expressor-t" />
         </div>
       </main>
 

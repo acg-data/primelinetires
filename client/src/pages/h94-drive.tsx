@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$476" },
@@ -157,6 +158,8 @@ export default function H94DrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="h94-drive" />
         </div>
       </main>
 

@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTQ01 from "@assets/TQ_01_1770308546188.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$687" },
@@ -156,6 +157,8 @@ export default function TQ01Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="tq01" />
         </div>
       </main>
 

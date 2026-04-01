@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$485" },
@@ -158,6 +159,8 @@ export default function G02OnOffDrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="g02-off-drive" />
         </div>
       </main>
 

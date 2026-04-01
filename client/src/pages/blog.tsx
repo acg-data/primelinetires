@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { blogPosts } from "@shared/blog-posts";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -104,6 +105,8 @@ export default function BlogPage() {
               <BlogCard key={post.id} post={post} />
             ))}
           </motion.div>
+
+          <RelatedLinks pageType="blog" />
         </div>
       </main>
 

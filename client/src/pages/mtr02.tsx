@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / Trailer (AP)", size: "11 R22.5", ply: "16PR", price: "$263" },
@@ -175,6 +176,8 @@ export default function MTR02Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="mtr02" />
         </div>
       </main>
 

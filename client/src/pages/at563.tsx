@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import arisunAT563 from "@assets/image_1769200326936.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Trailer", size: "11 R22.5", ply: "14PR", price: "$265" },
@@ -143,6 +144,8 @@ export default function AT563Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="at563" />
         </div>
       </main>
 

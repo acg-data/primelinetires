@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "$489" },
@@ -159,6 +160,8 @@ export default function R02ProfuelDrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r02-profuel-drive" />
         </div>
       </main>
 

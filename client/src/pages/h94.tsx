@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH94 from "@assets/H94_1770219363932.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / All Position", size: "315/80 R22.5", ply: "20 PR", price: "$540" },
@@ -156,6 +157,8 @@ export default function H94Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="h94" />
         </div>
       </main>
 

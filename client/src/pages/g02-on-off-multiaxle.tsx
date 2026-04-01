@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliG02OnOffMultiaxle from "@assets/G02_ON-OFF_MULTIAXLE_1770308496867.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / All Position", size: "11 R 22.5", ply: "16 PR", price: "$476" },
@@ -158,6 +159,8 @@ export default function G02OnOffMultiaxlePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="g02-multiaxle" />
         </div>
       </main>
 

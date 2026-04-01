@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFR01 from "@assets/FR_01_1770307359023.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "$487" },
@@ -161,6 +162,8 @@ export default function FR01Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="fr01" />
         </div>
       </main>
 

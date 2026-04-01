@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89EVODrive from "@assets/H89_EVO_DRIVE_1770306904848.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "14 PR", price: "$485" },
@@ -157,6 +158,8 @@ export default function H89EVODrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="h89-evo-drive" />
         </div>
       </main>
 

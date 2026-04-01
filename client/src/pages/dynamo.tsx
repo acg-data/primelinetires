@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -91,6 +92,8 @@ export default function DynamoPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="dynamo" />
         </div>
       </main>
 

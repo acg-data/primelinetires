@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliTG85 from "@assets/TG85_1770308525568.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "12.00 R 24 TT", ply: "20 PR", price: "Please Call for a Quote" },
@@ -156,6 +157,8 @@ export default function TG85Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="tg85" />
         </div>
       </main>
 

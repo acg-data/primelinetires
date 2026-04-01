@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "$238" },
@@ -156,6 +157,8 @@ export default function R02ProTrailer175195Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r02-trailer-175" />
         </div>
       </main>
 

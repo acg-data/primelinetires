@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer - All Position", size: "295/80 R 22.5", ply: "18 PR", price: "Please Call for a Quote" },
@@ -156,6 +157,8 @@ export default function R02ProwaySteerPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r02-proway-steer" />
         </div>
       </main>
 

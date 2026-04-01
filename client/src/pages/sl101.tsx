@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import aplusSL101 from "@assets/image_1769199728123.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer / AP", size: "295/75 R22.5", ply: "16PR", price: "$265" },
@@ -140,6 +141,8 @@ export default function SL101Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="sl101" />
         </div>
       </main>
 

@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliFH15 from "@assets/FH15_1770307981386.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Trailer", size: "255/70 R 22.5", ply: "16 PR", price: "$336" },
@@ -156,6 +157,8 @@ export default function FH15Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="fh15" />
         </div>
       </main>
 

@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import yokohamaRY617 from "@assets/RY617_1772088769764.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -91,6 +92,8 @@ export default function YokohamaPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="yokohama" />
         </div>
       </main>
 

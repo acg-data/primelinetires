@@ -40,6 +40,7 @@ import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.webp";
 import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.webp";
 import pirelliTQ01 from "@assets/TQ_01_1770308546188.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -315,6 +316,8 @@ export default function PirelliPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="pirelli" />
         </div>
       </main>
 

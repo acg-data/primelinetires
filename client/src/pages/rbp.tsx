@@ -9,6 +9,7 @@ import { Link } from "wouter";
 import rbpExpressorT from "@assets/image_1769200127435.webp";
 import rbpDeliverorD from "@assets/image_1769200090711.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -92,6 +93,8 @@ export default function RBPPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="rbp" />
         </div>
       </main>
 

@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import rbpDeliverorD from "@assets/image_1769200090711.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Long Haul Drive", size: "295/75 R22.5", ply: "14PR", price: "$271" },
@@ -142,6 +143,8 @@ export default function DeliverorDPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="deliveror-d" />
         </div>
       </main>
 

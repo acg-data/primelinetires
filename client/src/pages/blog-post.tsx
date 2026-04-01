@@ -9,6 +9,7 @@ import { Link, useParams } from "wouter";
 import { getBlogPostBySlug } from "@shared/blog-posts";
 import { useToast } from "@/hooks/use-toast";
 import { SEO, buildBlogPostJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function BlogPostPage() {
   const params = useParams<{ slug: string }>();
@@ -142,6 +143,8 @@ export default function BlogPostPage() {
               </CardContent>
             </Card>
           </motion.div>
+
+          <RelatedLinks pageType="blog" currentBlogSlug={params.slug} />
         </div>
       </main>
 

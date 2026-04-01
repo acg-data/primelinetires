@@ -15,6 +15,7 @@ import arisunAD737 from "@assets/image_1769200500872.webp";
 import arisunAD759 from "@assets/image_1769200543602.webp";
 import arisunAD755 from "@assets/image_1769200589467.webp";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const tireModels = [
   {
@@ -140,6 +141,8 @@ export default function ArisunPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="brand" currentBrandSlug="arisun" />
         </div>
       </main>
 

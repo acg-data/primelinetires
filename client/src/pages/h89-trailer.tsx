@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliH89Trailer from "@assets/H89_TRAILER_1770306925175.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Trailer", size: "295/75 R 22.5", ply: "14 PR", price: "$395" },
@@ -156,6 +157,8 @@ export default function H89TrailerPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="h89-trailer" />
         </div>
       </main>
 

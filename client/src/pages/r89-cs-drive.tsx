@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Drive", size: "11 R 22.5", ply: "16 PR", price: "$480" },
@@ -159,6 +160,8 @@ export default function R89CSDrivePage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r89-cs-drive" />
         </div>
       </main>
 

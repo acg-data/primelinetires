@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import continentalEcoplusHs3 from "@assets/ECOPLUS-HS3+_1772088769763.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer (Long Haul)", size: "295/75R22.5", ply: "16 PR", price: "$630" },
@@ -169,6 +170,8 @@ export default function ContinentalEcoplusHs3Page() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="ecoplus-hs3" />
         </div>
       </main>
 

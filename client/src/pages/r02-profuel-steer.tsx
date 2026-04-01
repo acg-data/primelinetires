@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
   { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "$236" },
@@ -162,6 +163,8 @@ export default function R02ProfuelSteerPage() {
           >
             <QuoteForm />
           </motion.div>
+
+          <RelatedLinks pageType="product" currentProductSlug="r02-profuel-steer" />
         </div>
       </main>
 

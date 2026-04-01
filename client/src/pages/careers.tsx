@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { SEO } from "@/components/seo";
+import { RelatedLinks } from "@/components/related-links";
 
 export default function CareersPage() {
   const { toast } = useToast();
@@ -286,6 +287,8 @@ export default function CareersPage() {
               </CardContent>
             </Card>
           </motion.div>
+
+          <RelatedLinks pageType="static" />
         </div>
       </main>
 
