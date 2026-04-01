@@ -293,6 +293,8 @@ export function Header() {
                 src={logoImage} 
                 alt="Prime Line Tires, Inc." 
                 className="h-10 md:h-12 w-auto"
+                width="120"
+                height="48"
                 data-testid="img-logo"
               />
             </button>

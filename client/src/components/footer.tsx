@@ -34,6 +34,9 @@ export function Footer() {
                 src={logoImage} 
                 alt="Prime Line Tires, Inc." 
                 className="h-12 w-auto brightness-0 invert"
+                width="120"
+                height="48"
+                loading="lazy"
                 data-testid="footer-logo"
               />
             </Link>

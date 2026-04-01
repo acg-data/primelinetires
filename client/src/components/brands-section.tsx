@@ -108,6 +108,9 @@ export function BrandsSection() {
                         src={brand.logo} 
                         alt={`${brand.name} logo`}
                         className="max-h-full max-w-full object-contain"
+                        width="200"
+                        height="80"
+                        loading="lazy"
                       />
                     </div>
                     <h3 className="font-semibold text-lg mb-2 flex items-center gap-2">
