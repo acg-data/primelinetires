@@ -54,7 +54,7 @@ export default function ReturnPolicyPage() {
                     <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                       <Clock className="w-8 h-8 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold mb-2" data-testid="text-return-days">30 Days</h3>
+                    <h2 className="text-2xl font-bold mb-2" data-testid="text-return-days">30 Days</h2>
                     <p className="text-muted-foreground" data-testid="text-return-days-desc">Return window from date of purchase</p>
                   </CardContent>
                 </Card>
@@ -70,7 +70,7 @@ export default function ReturnPolicyPage() {
                     <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                       <Receipt className="w-8 h-8 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold mb-2" data-testid="text-return-fee">10% Return Fee</h3>
+                    <h2 className="text-2xl font-bold mb-2" data-testid="text-return-fee">10% Return Fee</h2>
                     <p className="text-muted-foreground" data-testid="text-return-fee-desc">Restocking fee applies to all returns</p>
                   </CardContent>
                 </Card>

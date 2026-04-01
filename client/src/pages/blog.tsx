@@ -50,9 +50,9 @@ function BlogCard({ post }: { post: typeof blogPosts[0] }) {
                 {post.date}
               </span>
             </div>
-            <h3 className="text-lg font-bold mb-3 line-clamp-2 group-hover:text-primary transition-colors">
+            <h2 className="text-lg font-bold mb-3 line-clamp-2 group-hover:text-primary transition-colors">
               {post.title}
-            </h3>
+            </h2>
             <p className="text-muted-foreground mb-4 line-clamp-3">
               {post.excerpt}
             </p>

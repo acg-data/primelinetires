@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
                     <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                       <Shield className="w-7 h-7 text-primary" />
                     </div>
-                    <h3 className="text-lg font-bold mb-2" data-testid="text-data-protection">Data Protection</h3>
+                    <h2 className="text-lg font-bold mb-2" data-testid="text-data-protection">Data Protection</h2>
                     <p className="text-muted-foreground text-sm">Your data is securely stored and protected</p>
                   </CardContent>
                 </Card>
@@ -70,7 +70,7 @@ export default function PrivacyPolicyPage() {
                     <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                       <Lock className="w-7 h-7 text-primary" />
                     </div>
-                    <h3 className="text-lg font-bold mb-2" data-testid="text-secure-info">Secure Information</h3>
+                    <h2 className="text-lg font-bold mb-2" data-testid="text-secure-info">Secure Information</h2>
                     <p className="text-muted-foreground text-sm">We never sell your personal information</p>
                   </CardContent>
                 </Card>
@@ -86,7 +86,7 @@ export default function PrivacyPolicyPage() {
                     <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                       <Eye className="w-7 h-7 text-primary" />
                     </div>
-                    <h3 className="text-lg font-bold mb-2" data-testid="text-transparency">Transparency</h3>
+                    <h2 className="text-lg font-bold mb-2" data-testid="text-transparency">Transparency</h2>
                     <p className="text-muted-foreground text-sm">Clear information about data usage</p>
                   </CardContent>
                 </Card>

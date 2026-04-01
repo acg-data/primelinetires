@@ -117,7 +117,7 @@ export default function CareersPage() {
 
             <div className="space-y-6 mb-12">
               <div>
-                <h2 className="font-bold text-lg mb-2">Key Responsibilities:</h2>
+                <h3 className="font-bold text-lg mb-2">Key Responsibilities:</h3>
                 <p className="text-muted-foreground mb-2">
                   <span className="font-semibold text-foreground">Door-to-Door Sales:</span> Actively visit commercial truck operators, small to medium transportation fleets, and tire dealers to introduce and sell our truck tire products.
                 </p>
@@ -127,7 +127,7 @@ export default function CareersPage() {
               </div>
 
               <div>
-                <h2 className="font-bold text-lg mb-2">Qualifications:</h2>
+                <h3 className="font-bold text-lg mb-2">Qualifications:</h3>
                 <ul className="list-disc list-inside text-muted-foreground space-y-1">
                   <li>Minimum of 10 years of experience in door-to-door sales, field sales, and commercial tire sales.</li>
                   <li>Hard-working and highly motivated individual with a strong desire to meet and exceed sales targets.</li>

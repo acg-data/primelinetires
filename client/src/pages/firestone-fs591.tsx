@@ -94,7 +94,7 @@ export default function FirestoneFs591Page() {
               </p>
 
               <div>
-                <h3 className="text-lg font-semibold mb-4 text-foreground">Features & Benefits</h3>
+                <h2 className="text-lg font-semibold mb-4 text-foreground">Features & Benefits</h2>
                 <ul className="space-y-4">
                   {features.map((feature) => (
                     <li key={feature.title} className="flex items-start gap-2">
