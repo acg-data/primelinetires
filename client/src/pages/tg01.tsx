@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliTG01 from "@assets/TG_01_1770308521656.png";
+import pirelliTG01 from "@assets/TG_01_1770308521656.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function TG01Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliTG01}
                     alt="Pirelli TG:01 Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

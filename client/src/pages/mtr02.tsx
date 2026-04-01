@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import dynamoMTR02 from "@assets/image_1769199546959.png";
+import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -75,6 +75,7 @@ export default function MTR02Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-8 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={dynamoMTR02}
                     alt="Dynamo MTR02 Regional Trailer Tire"
                     className="w-full max-w-md h-auto object-contain"

@@ -60,6 +60,7 @@ export default function YokohamaPage() {
                     <div className="flex flex-col sm:flex-row gap-6">
                       <div className="flex-shrink-0 flex items-center justify-center">
                         <img
+                          loading="lazy"
                           src={tire.image}
                           alt={`Yokohama ${tire.name}`}
                           className="w-40 h-auto object-contain"

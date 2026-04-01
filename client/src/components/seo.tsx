@@ -30,7 +30,7 @@ const organizationSchema = {
   "@type": "Organization",
   name: "Prime Line Tires, Inc.",
   url: SITE_URL,
-  logo: `${SITE_URL}/assets/logos/prime-line-tires-logo.png`,
+  logo: `${SITE_URL}/assets/logos/prime-line-tires-logo.webp`,
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+1-323-342-5080",
@@ -51,7 +51,7 @@ const localBusinessBase = {
   telephone: "+1-323-342-5080",
   email: "sales@primelinetiresinc.com",
   priceRange: "$$",
-  image: `${SITE_URL}/assets/logos/prime-line-tires-logo.png`,
+  image: `${SITE_URL}/assets/logos/prime-line-tires-logo.webp`,
   address: {
     "@type": "PostalAddress",
     streetAddress: "4219 Alcoa Ave",
@@ -140,7 +140,7 @@ export function buildProductJsonLd(product: {
 
   const imageUrl = product.image && product.image.length > 1
     ? (product.image.startsWith("http") ? product.image : `${SITE_URL}${product.image}`)
-    : `${SITE_URL}/assets/logos/prime-line-tires-logo.png`;
+    : `${SITE_URL}/assets/logos/prime-line-tires-logo.webp`;
 
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -198,7 +198,7 @@ export function buildBlogPostJsonLd(post: {
       name: "Prime Line Tires, Inc.",
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}/assets/logos/prime-line-tires-logo.png`,
+        url: `${SITE_URL}/assets/logos/prime-line-tires-logo.webp`,
       },
     },
     image: post.image.startsWith("http") ? post.image : `${SITE_URL}${post.image}`,

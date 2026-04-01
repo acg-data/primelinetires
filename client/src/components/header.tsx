@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
 import { useLocation, Link } from "wouter";
-import logoImage from "@assets/image_1769200928561.png";
+import logoImage from "@assets/image_1769200928561.webp";
 import { locations } from "@shared/locations";
 import {
   DropdownMenu,

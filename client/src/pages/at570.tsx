@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import arisunAT570 from "@assets/image_1769200255918.png";
+import arisunAT570 from "@assets/image_1769200255918.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -67,6 +67,7 @@ export default function AT570Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={arisunAT570}
                     alt="ARISUN AT570 Steer/Trailer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

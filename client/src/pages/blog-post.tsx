@@ -85,6 +85,7 @@ export default function BlogPostPage() {
               <CardContent className="p-0">
                 <div className="overflow-hidden rounded-lg mb-8">
                   <img
+                    loading="lazy"
                     src={post.image}
                     alt={post.title}
                     className="w-full h-[400px] object-cover"

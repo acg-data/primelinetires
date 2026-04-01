@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import rbpExpressorT from "@assets/image_1769200127435.png";
+import rbpExpressorT from "@assets/image_1769200127435.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -66,6 +66,7 @@ export default function ExpressorTPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={rbpExpressorT}
                     alt="RBP Expressor T Trailer Tire"
                     className="w-auto max-w-xs h-auto object-contain"

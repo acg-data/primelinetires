@@ -19,7 +19,7 @@ export const blogPosts: BlogPost[] = [
     category: "Tire Guide",
     date: "November 21, 2025",
     author: "Eddie Amroyan",
-    image: "/assets/blog/pexels-baikoo-30140976.jpg",
+    image: "/assets/blog/pexels-baikoo-30140976.webp",
     content: `
       <p>Choosing the right semi-truck tires isn't just about price — it affects fuel economy, safety, tire longevity, and overall fleet operating costs. With so many brands, tire types, and load requirements on the market, many fleet managers struggle to determine which tire is best for their specific routes and operations. This guide breaks down everything you need to know to make the right choice in 2025.</p>
 
@@ -125,7 +125,7 @@ export const blogPosts: BlogPost[] = [
     category: "Savings",
     date: "October 10, 2025",
     author: "Eddie Amroyan",
-    image: "/assets/blog/whatsapp-truck-desert.jpeg",
+    image: "/assets/blog/whatsapp-truck-desert.webp",
     content: `
       <p>If you're in the trucking business, you know that commercial tires are a major expense. At Prime Line Tires Inc., we're here to change that. As a trusted commercial semi-truck tire wholesaler, we offer up to 30% off retail prices — and all our prices include FET (Federal Excise Tax).</p>
 
@@ -198,7 +198,7 @@ export const blogPosts: BlogPost[] = [
     category: "Tire Guide",
     date: "October 9, 2025",
     author: "Eddie Amroyan",
-    image: "/assets/blog/whatsapp-ryder-truck.jpeg",
+    image: "/assets/blog/whatsapp-ryder-truck.webp",
     content: `
       <p>In today's trucking industry, every mile matters — for fuel efficiency, safety, and overall cost savings. That's why more fleets and owner-operators are turning to super single tires, also known as wide-base tires, especially the 445/50R22.5 size. Whether you operate tanker trucks, dry vans, or flatbeds, Prime Line Tires INC's ARISUN brand is a top choice offering all the features drivers and fleet managers want.</p>
 
@@ -255,7 +255,7 @@ export const blogPosts: BlogPost[] = [
     category: "Fleet Management",
     date: "May 15, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kelly-4320464.jpg",
+    image: "/assets/blog/pexels-kelly-4320464.webp",
     content: `
       <p>Fleet truck managers and fleet owners deal with complex challenges on a daily basis. Between rising operational costs, changing regulation, driver shortages, and a growing need for data-driven efficiency, effective fleet management requires more than just logistics.</p>
 
@@ -338,7 +338,7 @@ export const blogPosts: BlogPost[] = [
     category: "Tire Guide",
     date: "May 13, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kevinbidwell-2348359.jpg",
+    image: "/assets/blog/pexels-kevinbidwell-2348359.webp",
     content: `
       <p>Whether you're operating a single delivery truck or managing a national fleet, choosing the right commercial tires is crucial to your bottom line and safety.</p>
 
@@ -409,7 +409,7 @@ export const blogPosts: BlogPost[] = [
     category: "Industry",
     date: "April 11, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kelly-4320464.jpg",
+    image: "/assets/blog/pexels-kelly-4320464.webp",
     content: `
       <p>The transportation industry runs on wheels—literally. For trucking companies and fleet managers, commercial truck tires are more than just equipment; they're the most important part of every successful delivery.</p>
 
@@ -447,7 +447,7 @@ export const blogPosts: BlogPost[] = [
     category: "Industry",
     date: "March 31, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kevinbidwell-2348359.jpg",
+    image: "/assets/blog/pexels-kevinbidwell-2348359.webp",
     content: `
       <p>In the automotive industry where innovation and efficiency are key, you may not know that tire wholesalers are an important part of the supply chain. Tire wholesalers are important because they give truck fleets, commercial tire dealers, and national accounts access to a variety of tire brands and models without having to buy directly from manufacturers.</p>
 

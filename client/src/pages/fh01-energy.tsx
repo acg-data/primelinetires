@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliFH01Energy from "@assets/FH_01_ENERGY_1770307230920.png";
+import pirelliFH01Energy from "@assets/FH_01_ENERGY_1770307230920.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function FH01EnergyPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliFH01Energy}
                     alt="Pirelli FH:01 Energy Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

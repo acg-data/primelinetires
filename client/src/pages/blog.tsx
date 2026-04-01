@@ -36,6 +36,7 @@ function BlogCard({ post }: { post: typeof blogPosts[0] }) {
         <Card className="group h-full cursor-pointer overflow-hidden hover:shadow-xl transition-all duration-300 border-border/50" data-testid={`card-blog-${post.id}`}>
           <div className="overflow-hidden rounded-t-lg">
             <img
+              loading="lazy"
               src={post.image}
               alt={post.title}
               className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"

@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliFG85 from "@assets/FG85_1770308506767.png";
+import pirelliFG85 from "@assets/FG85_1770308506767.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function FG85Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliFG85}
                     alt="Pirelli FG85 Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

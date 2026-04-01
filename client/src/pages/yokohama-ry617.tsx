@@ -88,6 +88,7 @@ export default function YokohamaRY617Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={yokohamaRY617}
                     alt="Yokohama RY617 Steer All-Position Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

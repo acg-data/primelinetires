@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliFR01 from "@assets/FR_01_1770307359023.png";
+import pirelliFR01 from "@assets/FR_01_1770307359023.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -84,6 +84,7 @@ export default function FR01Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliFR01}
                     alt="Pirelli FR:01 Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

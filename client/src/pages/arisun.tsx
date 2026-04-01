@@ -6,14 +6,14 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import arisunAT570 from "@assets/image_1769200255918.png";
-import arisunAT552 from "@assets/image_1769200287138.png";
-import arisunAT563 from "@assets/image_1769200326936.png";
-import arisunAS673 from "@assets/image_1769200380674.png";
-import arisunAS600 from "@assets/image_1769200439406.png";
-import arisunAD737 from "@assets/image_1769200500872.png";
-import arisunAD759 from "@assets/image_1769200543602.png";
-import arisunAD755 from "@assets/image_1769200589467.png";
+import arisunAT570 from "@assets/image_1769200255918.webp";
+import arisunAT552 from "@assets/image_1769200287138.webp";
+import arisunAT563 from "@assets/image_1769200326936.webp";
+import arisunAS673 from "@assets/image_1769200380674.webp";
+import arisunAS600 from "@assets/image_1769200439406.webp";
+import arisunAD737 from "@assets/image_1769200500872.webp";
+import arisunAD759 from "@assets/image_1769200543602.webp";
+import arisunAD755 from "@assets/image_1769200589467.webp";
 import { SEO } from "@/components/seo";
 
 const tireModels = [
@@ -109,6 +109,7 @@ export default function ArisunPage() {
                     <div className="flex flex-col sm:flex-row gap-6">
                       <div className="flex-shrink-0 flex items-center justify-center">
                         <img
+                          loading="lazy"
                           src={tire.image}
                           alt={`ARISUN ${tire.name}`}
                           className="w-32 h-auto object-contain"

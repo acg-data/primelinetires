@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.png";
+import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -84,6 +84,7 @@ export default function R02ProTrailer225Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR02ProTrailer225}
                     alt="Pirelli R02 Pro Trailer 22.5 Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

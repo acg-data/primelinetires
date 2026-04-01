@@ -6,9 +6,9 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import aplusSL101 from "@assets/image_1769199728123.png";
-import aplusDL301 from "@assets/image_1769199870087.png";
-import aplusTL001 from "@assets/image_1769199934393.png";
+import aplusSL101 from "@assets/image_1769199728123.webp";
+import aplusDL301 from "@assets/image_1769199870087.webp";
+import aplusTL001 from "@assets/image_1769199934393.webp";
 import { SEO } from "@/components/seo";
 
 const tireModels = [
@@ -81,6 +81,7 @@ export default function AplusPage() {
                 <Card className="h-full">
                   <CardContent className="p-6 flex flex-col items-center text-center">
                     <img
+                      loading="lazy"
                       src={tire.image}
                       alt={`APLUS ${tire.name}`}
                       className="w-32 h-auto object-contain mb-6"

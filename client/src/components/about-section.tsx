@@ -64,6 +64,7 @@ export function AboutSection() {
           >
             <div className="relative rounded-lg overflow-hidden">
               <img
+                loading="lazy"
                 src="https://images.unsplash.com/photo-1565891741441-64926e441838?q=80&w=2071&auto=format&fit=crop"
                 alt="Commercial truck tires in warehouse"
                 className="w-full h-[400px] object-cover rounded-lg"

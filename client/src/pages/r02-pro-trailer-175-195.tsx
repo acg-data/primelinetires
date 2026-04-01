@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.png";
+import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function R02ProTrailer175195Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR02ProTrailer175195}
                     alt="Pirelli R02 Pro Trailer 17.5 and 19.5 Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

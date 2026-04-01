@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.png";
+import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -82,6 +82,7 @@ export default function R02ProfuelDrivePage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR02ProfuelDrive}
                     alt="Pirelli R02 Profuel Drive Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

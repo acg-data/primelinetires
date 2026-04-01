@@ -89,6 +89,7 @@ export default function FirestoneFs591Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={firestoneFs591}
                     alt="Firestone FS591 Steer/All-Position Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

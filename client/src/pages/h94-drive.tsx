@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.png";
+import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -80,6 +80,7 @@ export default function H94DrivePage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliH94Drive}
                     alt="Pirelli H94 Drive Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

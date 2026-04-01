@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.png";
+import pirelliR89CSDrive from "@assets/R89_CS_DRIVE_1770307377348.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -82,6 +82,7 @@ export default function R89CSDrivePage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR89CSDrive}
                     alt="Pirelli R89 CS Drive Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

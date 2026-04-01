@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliMG89 from "@assets/MG89_1770219363928.png";
+import pirelliMG89 from "@assets/MG89_1770219363928.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function MG89Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliMG89}
                     alt="Pirelli MG89 Steer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

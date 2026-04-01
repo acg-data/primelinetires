@@ -89,6 +89,7 @@ export default function ContinentalEcoplusHs3Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={continentalEcoplusHs3}
                     alt="Continental CONTI ECOPLUS HS3+ Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

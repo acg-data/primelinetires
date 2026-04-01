@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import arisunAD737 from "@assets/image_1769200500872.png";
+import arisunAD737 from "@assets/image_1769200500872.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -70,6 +70,7 @@ export default function AD737Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={arisunAD737}
                     alt="ARISUN AD737 Drive Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

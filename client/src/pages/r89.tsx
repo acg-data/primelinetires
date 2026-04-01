@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR89 from "@assets/R89__1770228654964.png";
+import pirelliR89 from "@assets/R89__1770228654964.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -83,6 +83,7 @@ export default function R89Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR89}
                     alt="Pirelli R89 Steer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

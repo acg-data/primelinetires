@@ -1,7 +1,7 @@
 import { MapPin, Phone, Clock } from "lucide-react";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle, SiVisa, SiMastercard, SiAmericanexpress, SiDiscover, SiApplepay, SiGooglepay } from "react-icons/si";
 import { Link, useLocation } from "wouter";
-import logoImage from "@assets/image_1769200928561.png";
+import logoImage from "@assets/image_1769200928561.webp";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();

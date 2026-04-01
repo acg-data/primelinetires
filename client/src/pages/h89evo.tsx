@@ -13,7 +13,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliH89EVO from "@assets/H89EVO_1770219363920.png";
+import pirelliH89EVO from "@assets/H89EVO_1770219363920.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -102,6 +102,7 @@ export default function H89EVOPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliH89EVO}
                     alt="Pirelli H89EVO Steer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

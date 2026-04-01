@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.png";
+import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -85,6 +85,7 @@ export default function R02ProfuelSteerPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR02ProfuelSteer}
                     alt="Pirelli R02 Profuel Steer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

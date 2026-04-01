@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliH89RegionalTrailer from "@assets/H89_REGIONAL_TRAILER_1770307974177.png";
+import pirelliH89RegionalTrailer from "@assets/H89_REGIONAL_TRAILER_1770307974177.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -80,6 +80,7 @@ export default function H89RegionalTrailerPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliH89RegionalTrailer}
                     alt="Pirelli H89 Regional Trailer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.png";
+import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -81,6 +81,7 @@ export default function G02OnOffDrivePage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliG02OnOffDrive}
                     alt="Pirelli G02 On-Off Drive Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

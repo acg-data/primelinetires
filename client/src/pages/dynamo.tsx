@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import dynamoMTR02 from "@assets/image_1769199546959.png";
+import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import { SEO } from "@/components/seo";
 
 const tireModels = [
@@ -60,6 +60,7 @@ export default function DynamoPage() {
                     <div className="flex flex-col sm:flex-row gap-6">
                       <div className="flex-shrink-0 flex items-center justify-center">
                         <img
+                          loading="lazy"
                           src={tire.image}
                           alt={`Dynamo ${tire.name}`}
                           className="w-40 h-auto object-contain"

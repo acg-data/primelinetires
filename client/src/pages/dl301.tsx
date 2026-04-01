@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import aplusDL301 from "@assets/image_1769199870087.png";
+import aplusDL301 from "@assets/image_1769199870087.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -66,6 +66,7 @@ export default function DL301Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={aplusDL301}
                     alt="APLUS DL301 Drive Tire"
                     className="w-auto max-w-xs h-auto object-contain"

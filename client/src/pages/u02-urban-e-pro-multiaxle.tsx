@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.png";
+import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -80,6 +80,7 @@ export default function U02UrbanEProMultiaxlePage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliU02UrbanEPro}
                     alt="Pirelli U02 Urban-e Pro Multiaxle Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
+import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function S02PistaPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliS02Pista}
                     alt="Pirelli S02 Pista Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

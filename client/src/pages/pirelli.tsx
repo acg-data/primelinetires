@@ -6,39 +6,39 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import pirelliH89EVO from "@assets/H89EVO_1770219363920.png";
-import pirelliR89 from "@assets/R89__1770228654964.png";
-import pirelliH94 from "@assets/H94_1770219363932.png";
-import pirelliFH01 from "@assets/FH01TM_1770219363930.png";
-import pirelliMG89 from "@assets/MG89_1770219363928.png";
-import pirelliG02Pro from "@assets/G02PRO_1770219363927.png";
-import pirelliFG01 from "@assets/FG01TM_1770219363925.png";
-import pirelliR89Drive from "@assets/R89-DRIVE_1770219363923.png";
-import pirelliH89EvoDrive from "@assets/H89_EVO_DRIVE_1770306904848.png";
-import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.png";
-import pirelliH89Trailer from "@assets/H89_TRAILER_1770306925175.png";
-import pirelliFH01Energy from "@assets/FH_01_ENERGY_1770307230920.png";
-import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.png";
-import pirelliFR01 from "@assets/FR_01_1770307359023.png";
-import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.png";
-import pirelliR89CsDrive from "@assets/R89_CS_DRIVE_1770307377348.png";
-import pirelliR02ProwayDrive from "@assets/R02_PROWAY_DRIVE_1770307642839.png";
-import pirelliTR01 from "@assets/TR_01_1770307384349.png";
-import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.png";
-import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.png";
-import pirelliH89RegionalTrailer from "@assets/H89_REGIONAL_TRAILER_1770307974177.png";
-import pirelliFH15 from "@assets/FH15_1770307981386.png";
-import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.png";
-import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.png";
-import pirelliMC01 from "@assets/MC_01_1770308007548.png";
-import pirelliG02OnOffMultiaxle from "@assets/G02_ON-OFF_MULTIAXLE_1770308496867.png";
-import pirelliFG85 from "@assets/FG85_1770308506767.png";
-import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.png";
-import pirelliTG01 from "@assets/TG_01_1770308521656.png";
-import pirelliTG85 from "@assets/TG85_1770308525568.png";
-import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.png";
-import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
-import pirelliTQ01 from "@assets/TQ_01_1770308546188.png";
+import pirelliH89EVO from "@assets/H89EVO_1770219363920.webp";
+import pirelliR89 from "@assets/R89__1770228654964.webp";
+import pirelliH94 from "@assets/H94_1770219363932.webp";
+import pirelliFH01 from "@assets/FH01TM_1770219363930.webp";
+import pirelliMG89 from "@assets/MG89_1770219363928.webp";
+import pirelliG02Pro from "@assets/G02PRO_1770219363927.webp";
+import pirelliFG01 from "@assets/FG01TM_1770219363925.webp";
+import pirelliR89Drive from "@assets/R89-DRIVE_1770219363923.webp";
+import pirelliH89EvoDrive from "@assets/H89_EVO_DRIVE_1770306904848.webp";
+import pirelliH94Drive from "@assets/H94_DRIVE_1770306914531.webp";
+import pirelliH89Trailer from "@assets/H89_TRAILER_1770306925175.webp";
+import pirelliFH01Energy from "@assets/FH_01_ENERGY_1770307230920.webp";
+import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.webp";
+import pirelliFR01 from "@assets/FR_01_1770307359023.webp";
+import pirelliR02ProfuelSteer from "@assets/R02_PROFUEL_STEER_1770307368701.webp";
+import pirelliR89CsDrive from "@assets/R89_CS_DRIVE_1770307377348.webp";
+import pirelliR02ProwayDrive from "@assets/R02_PROWAY_DRIVE_1770307642839.webp";
+import pirelliTR01 from "@assets/TR_01_1770307384349.webp";
+import pirelliR02ProfuelDrive from "@assets/R02_PROFUEL_DRIVE_1770307958480.webp";
+import pirelliR02ProTrailer225 from "@assets/R02_PRO_TRAILER_22.5_1770307965272.webp";
+import pirelliH89RegionalTrailer from "@assets/H89_REGIONAL_TRAILER_1770307974177.webp";
+import pirelliFH15 from "@assets/FH15_1770307981386.webp";
+import pirelliR02ProTrailer175195 from "@assets/R02_PRO_TRAILER_17.5_&_19.5_1770307990861.webp";
+import pirelliU02UrbanEPro from "@assets/U02_URBAN-e_PRO_MULTIAXLE_1770308001241.webp";
+import pirelliMC01 from "@assets/MC_01_1770308007548.webp";
+import pirelliG02OnOffMultiaxle from "@assets/G02_ON-OFF_MULTIAXLE_1770308496867.webp";
+import pirelliFG85 from "@assets/FG85_1770308506767.webp";
+import pirelliG02OnOffDrive from "@assets/G02_ON-OFF_DRIVE_1770308514856.webp";
+import pirelliTG01 from "@assets/TG_01_1770308521656.webp";
+import pirelliTG85 from "@assets/TG85_1770308525568.webp";
+import pirelliS02Pista from "@assets/S02_PISTA_1770308532222.webp";
+import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.webp";
+import pirelliTQ01 from "@assets/TQ_01_1770308546188.webp";
 import { SEO } from "@/components/seo";
 
 const tireModels = [
@@ -284,6 +284,7 @@ export default function PirelliPage() {
                     <div className="flex flex-col sm:flex-row gap-6">
                       <div className="flex-shrink-0 flex items-center justify-center">
                         <img
+                          loading="lazy"
                           src={tire.image}
                           alt={`Pirelli ${tire.name}`}
                           className="w-32 h-auto object-contain"

@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.png";
+import pirelliR02ProwaySteer from "@assets/R02_PROWAY_STEER_1770307348386.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -79,6 +79,7 @@ export default function R02ProwaySteerPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliR02ProwaySteer}
                     alt="Pirelli R02 Proway Steer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

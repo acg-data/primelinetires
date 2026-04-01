@@ -6,8 +6,8 @@ import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
-import rbpExpressorT from "@assets/image_1769200127435.png";
-import rbpDeliverorD from "@assets/image_1769200090711.png";
+import rbpExpressorT from "@assets/image_1769200127435.webp";
+import rbpDeliverorD from "@assets/image_1769200090711.webp";
 import { SEO } from "@/components/seo";
 
 const tireModels = [
@@ -64,6 +64,7 @@ export default function RBPPage() {
                 <Card className="h-full">
                   <CardContent className="p-6 flex flex-col items-center text-center">
                     <img
+                      loading="lazy"
                       src={tire.image}
                       alt={`RBP ${tire.name}`}
                       className="w-48 h-auto object-contain mb-6"

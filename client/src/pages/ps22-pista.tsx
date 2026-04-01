@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.png";
+import pirelliPS22Pista from "@assets/PS22_PISTA_1770308539858.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -82,6 +82,7 @@ export default function PS22PistaPage() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-6 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={pirelliPS22Pista}
                     alt="Pirelli PS22 Pista Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"

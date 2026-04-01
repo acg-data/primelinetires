@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import aplusTL001 from "@assets/image_1769199934393.png";
+import aplusTL001 from "@assets/image_1769199934393.webp";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 
 const specifications = [
@@ -66,6 +66,7 @@ export default function TL001Page() {
               <Card className="overflow-hidden bg-white">
                 <CardContent className="p-4 flex items-center justify-center">
                   <img
+                    loading="lazy"
                     src={aplusTL001}
                     alt="APLUS TL001 Trailer Tire"
                     className="w-auto max-w-[200px] h-auto object-contain"
