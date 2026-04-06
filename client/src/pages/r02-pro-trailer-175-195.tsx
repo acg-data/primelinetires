@@ -11,11 +11,11 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "$238" },
-  { position: "Trailer", size: "215/75 R 17.5", ply: "18 PR", price: "$246" },
-  { position: "Trailer", size: "235/70 R 17.5", ply: "18 PR", price: "$284" },
-  { position: "Trailer", size: "245/70 R 17.5", ply: "18 PR", price: "$290" },
-  { position: "Trailer", size: "285/70 R 19.5", ply: "18 PR", price: "$380" },
+  { position: "Trailer", size: "205/65 R 17.5", ply: "18 PR", price: "$218" },
+  { position: "Trailer", size: "215/75 R 17.5", ply: "18 PR", price: "$226" },
+  { position: "Trailer", size: "235/70 R 17.5", ply: "18 PR", price: "$264" },
+  { position: "Trailer", size: "245/70 R 17.5", ply: "18 PR", price: "$270" },
+  { position: "Trailer", size: "285/70 R 19.5", ply: "18 PR", price: "$360" },
 ];
 
 const features = [
