@@ -11,10 +11,10 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "$469" },
-  { position: "Drive", size: "245/70 R 19.5", ply: "16 PR", price: "$286" },
-  { position: "Drive", size: "265/75 R 19.5", ply: "14 PR", price: "$349" },
-  { position: "Drive", size: "285/70 R 19.5", ply: "16 PR", price: "$380" },
+  { position: "Drive", size: "225/70 R 19.5", ply: "14 PR", price: "$489" },
+  { position: "Drive", size: "245/70 R 19.5", ply: "16 PR", price: "$306" },
+  { position: "Drive", size: "265/75 R 19.5", ply: "14 PR", price: "$369" },
+  { position: "Drive", size: "285/70 R 19.5", ply: "16 PR", price: "$400" },
 ];
 
 const features = [

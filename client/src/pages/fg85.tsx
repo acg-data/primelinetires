@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer - All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$706" },
+  { position: "Steer - All Position", size: "12.00 R 24 TT", ply: "20 PR", price: "$726" },
 ];
 
 const features = [
