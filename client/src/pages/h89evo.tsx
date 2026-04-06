@@ -22,13 +22,13 @@ const specifications = [
     position: "Steer / All Position",
     size: "295/75 R22.5",
     ply: "16 PR",
-    price: "$455",
+    price: "$435",
   },
   {
     position: "Steer / All Position",
     size: "11 R22.5",
     ply: "16 PR",
-    price: "$480",
+    price: "$460",
   },
 ];
 

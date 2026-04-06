@@ -11,13 +11,13 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "$236" },
-  { position: "Steer - All Position", size: "215/75 R 17.5", ply: "14 PR", price: "$244" },
-  { position: "Steer - All Position", size: "235/75 R 17.5", ply: "14 PR", price: "$275" },
-  { position: "Steer - All Position", size: "225/70 R 19.5", ply: "14 PR", price: "$251" },
-  { position: "Steer - All Position", size: "245/70 R 19.5", ply: "16 PR", price: "$299" },
-  { position: "Steer - All Position", size: "265/70 R 19.5", ply: "14 PR", price: "$366" },
-  { position: "Steer - All Position", size: "285/70 R 19.5", ply: "16 PR", price: "$394" },
+  { position: "Steer - All Position", size: "205/75 R 17.5", ply: "14 PR", price: "$216" },
+  { position: "Steer - All Position", size: "215/75 R 17.5", ply: "14 PR", price: "$224" },
+  { position: "Steer - All Position", size: "235/75 R 17.5", ply: "14 PR", price: "$255" },
+  { position: "Steer - All Position", size: "225/70 R 19.5", ply: "14 PR", price: "$231" },
+  { position: "Steer - All Position", size: "245/70 R 19.5", ply: "16 PR", price: "$279" },
+  { position: "Steer - All Position", size: "265/70 R 19.5", ply: "14 PR", price: "$346" },
+  { position: "Steer - All Position", size: "285/70 R 19.5", ply: "16 PR", price: "$374" },
 ];
 
 const features = [
