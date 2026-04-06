@@ -11,12 +11,12 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$292" },
-  { position: "Steer", size: "11 R24.5", ply: "16PR", price: "$291" },
-  { position: "Steer", size: "225/70 R19.5", ply: "14PR", price: "$165" },
-  { position: "Steer", size: "245/70 R19.5", ply: "16PR", price: "$192" },
-  { position: "Steer", size: "255/70 R22.5", ply: "16PR", price: "$227" },
-  { position: "Steer", size: "295/75 R22.5", ply: "16PR", price: "$279" },
+  { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$272" },
+  { position: "Steer", size: "11 R24.5", ply: "16PR", price: "$271" },
+  { position: "Steer", size: "225/70 R19.5", ply: "14PR", price: "$145" },
+  { position: "Steer", size: "245/70 R19.5", ply: "16PR", price: "$172" },
+  { position: "Steer", size: "255/70 R22.5", ply: "16PR", price: "$207" },
+  { position: "Steer", size: "295/75 R22.5", ply: "16PR", price: "$259" },
 ];
 
 const features = [
