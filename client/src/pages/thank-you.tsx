@@ -21,7 +21,7 @@ export default function ThankYouPage() {
     // Fire Google Ads conversion event
     if (window.gtag) {
       window.gtag('event', 'conversion', {
-        'send_to': 'AW-17907119918/1k0KCPK8tvEbEK7u49pC',
+        'send_to': 'AW-17907119918/n-neCMTuyfsbEK7u49pC',
         'value': 1.0,
         'currency': 'USD'
       });
