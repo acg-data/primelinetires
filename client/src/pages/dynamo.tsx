@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
+import dynamoMAR02 from "@assets/image_1776267092869.png";
 import { SEO } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
@@ -16,6 +17,12 @@ const tireModels = [
     slug: "mtr02",
     image: dynamoMTR02,
     description: "The Dynamo MTR02 Regional Trailer tire is best suited for on highway trailer positions.",
+  },
+  {
+    name: "MAR02",
+    slug: "mar02",
+    image: dynamoMAR02,
+    description: "The Dynamo MAR02 Regional All Position tire is best suited for on highway steer and trailer positions.",
   },
 ];
 
@@ -48,7 +55,7 @@ export default function DynamoPage() {
             </p>
           </motion.div>
 
-          <div className="max-w-xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {tireModels.map((tire, index) => (
               <motion.div
                 key={tire.slug}
@@ -58,8 +65,8 @@ export default function DynamoPage() {
               >
                 <Card className="h-full">
                   <CardContent className="p-6">
-                    <div className="flex flex-col sm:flex-row gap-6">
-                      <div className="flex-shrink-0 flex items-center justify-center">
+                    <div className="flex flex-col items-center text-center gap-4">
+                      <div className="flex items-center justify-center">
                         <img
                           loading="lazy"
                           src={tire.image}
@@ -68,9 +75,9 @@ export default function DynamoPage() {
                           data-testid={`img-tire-${tire.slug}`}
                         />
                       </div>
-                      <div className="flex-1 space-y-4">
+                      <div className="space-y-3">
                         <h2 className="text-2xl font-bold">{tire.name}</h2>
-                        <p className="text-muted-foreground">{tire.description}</p>
+                        <p className="text-muted-foreground text-sm">{tire.description}</p>
                         <Link href={`/${tire.slug}`}>
                           <Button variant="outline" className="border-primary text-primary" data-testid={`button-view-${tire.slug}`}>
                             View Details

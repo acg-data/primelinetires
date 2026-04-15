@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import MTR02Page from "@/pages/mtr02";
+import MAR02Page from "@/pages/mar02";
 import SL101Page from "@/pages/sl101";
 import DL301Page from "@/pages/dl301";
 import TL001Page from "@/pages/tl001";
@@ -88,6 +89,7 @@ function Router() {
       <Route path="/returns" component={ReturnPolicyPage} />
       <Route path="/thanks" component={ThankYouPage} />
       <Route path="/mtr02" component={MTR02Page} />
+      <Route path="/mar02" component={MAR02Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
       <Route path="/tl001" component={TL001Page} />
