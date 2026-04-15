@@ -10,6 +10,7 @@ import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import dynamoMAR02 from "@assets/image_1776267092869.png";
 import dynamoMAM08 from "@assets/image_1776268197284.png";
 import dynamoMDL05 from "@assets/image_1776268500128.png";
+import dynamoMDR06 from "@assets/image_1776268720397.png";
 import { SEO } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
@@ -37,6 +38,12 @@ const tireModels = [
     slug: "mdl05",
     image: dynamoMDL05,
     description: "The Dynamo MDL05 closed shoulder drive tire features deep tread and aggressive design for line haul and regional highway.",
+  },
+  {
+    name: "MDR06",
+    slug: "mdr06",
+    image: dynamoMDR06,
+    description: "The Dynamo MDR06 regional drive tire features aggressive open shoulder tread for exceptional traction in mud and snow.",
   },
 ];
 
