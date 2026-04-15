@@ -89,7 +89,7 @@ export default function BlogPostPage() {
                     loading="lazy"
                     src={post.image}
                     alt={post.title}
-                    className="w-full h-[400px] object-cover object-bottom"
+                    className={`w-full h-[400px] object-cover ${post.imagePosition === "bottom" ? "object-bottom" : "object-center"}`}
                     data-testid="img-blog-hero"
                   />
                 </div>

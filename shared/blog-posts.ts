@@ -5,6 +5,7 @@ export interface BlogPost {
   excerpt: string;
   content: string;
   image: string;
+  imagePosition?: string;
   category: string;
   date: string;
   author: string;
@@ -199,6 +200,7 @@ export const blogPosts: BlogPost[] = [
     date: "October 9, 2025",
     author: "Eddie Amroyan",
     image: "/assets/blog/super-single-truck.png",
+    imagePosition: "bottom",
     content: `
       <p>In today's trucking industry, every mile matters — for fuel efficiency, safety, and overall cost savings. That's why more fleets and owner-operators are turning to super single tires, also known as wide-base tires, especially the 445/50R22.5 size. Whether you operate tanker trucks, dry vans, or flatbeds, Prime Line Tires INC's ARISUN brand is a top choice offering all the features drivers and fleet managers want.</p>
 
@@ -256,6 +258,7 @@ export const blogPosts: BlogPost[] = [
     date: "May 15, 2025",
     author: "Prime Line Tires",
     image: "/assets/blog/fleet-management-trucks.png",
+    imagePosition: "center",
     content: `
       <p>Fleet truck managers and fleet owners deal with complex challenges on a daily basis. Between rising operational costs, changing regulation, driver shortages, and a growing need for data-driven efficiency, effective fleet management requires more than just logistics.</p>
 

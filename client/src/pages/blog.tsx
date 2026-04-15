@@ -40,7 +40,7 @@ function BlogCard({ post }: { post: typeof blogPosts[0] }) {
               loading="lazy"
               src={post.image}
               alt={post.title}
-              className="w-full h-48 object-cover object-bottom group-hover:scale-105 transition-transform duration-300"
+              className={`w-full h-48 object-cover ${post.imagePosition === "bottom" ? "object-bottom" : "object-center"} group-hover:scale-105 transition-transform duration-300`}
             />
           </div>
           <CardContent className="p-6">
