@@ -11,8 +11,8 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer / Trailer (AP)", size: "11 R22.5", ply: "16PR", price: "$243" },
-  { position: "Steer / Trailer (AP)", size: "295/75 R22.5", ply: "16PR", price: "$243" },
+  { position: "Steer / Trailer (AP)", size: "11 R22.5", ply: "16PR", price: "$241" },
+  { position: "Steer / Trailer (AP)", size: "295/75 R22.5", ply: "16PR", price: "$241" },
 ];
 
 const applications = [

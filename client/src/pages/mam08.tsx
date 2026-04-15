@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Mixed Service All Position", size: "315/80 R22.5", ply: "20PR", price: "$372" },
+  { position: "Mixed Service All Position", size: "315/80 R22.5", ply: "20PR", price: "$370" },
 ];
 
 const applications = [
@@ -33,7 +33,7 @@ export default function MAM08Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Dynamo MAM08 Mixed Service All Position Tire | Prime Line Tires"
-        description="Dynamo MAM08 mixed service all position tire at wholesale. 20PR in 315/80R22.5 at $372."
+        description="Dynamo MAM08 mixed service all position tire at wholesale. 20PR in 315/80R22.5 at $370."
         canonical="/mam08"
         jsonLd={[
           buildProductJsonLd({
