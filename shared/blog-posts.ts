@@ -338,7 +338,7 @@ export const blogPosts: BlogPost[] = [
     category: "Tire Guide",
     date: "May 13, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kevinbidwell-2348359.webp",
+    image: "/assets/blog/regional-longhaul-truck.png",
     content: `
       <p>Whether you're operating a single delivery truck or managing a national fleet, choosing the right commercial tires is crucial to your bottom line and safety.</p>
 
