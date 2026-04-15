@@ -112,6 +112,10 @@ export default function CareersPage() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="max-w-4xl"
           >
+            <p className="text-xl italic text-muted-foreground mb-8">
+              Prime Line Tires Inc. is looking for a Sales Executive with at least 7 years of experience, preferably with a background in the commercial semi-truck industry.
+            </p>
+
             <div className="space-y-8 mb-12">
               <div>
                 <h3 className="font-bold text-lg mb-2">About Us</h3>
