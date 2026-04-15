@@ -15,7 +15,7 @@ export const brands: BrandLink[] = [
   { name: "Pirelli", slug: "pirelli", productCount: 33 },
   { name: "ARISUN", slug: "arisun", productCount: 8 },
   { name: "APLUS", slug: "aplus", productCount: 3 },
-  { name: "Dynamo", slug: "dynamo", productCount: 2 },
+  { name: "Dynamo", slug: "dynamo", productCount: 3 },
   { name: "RBP", slug: "rbp", productCount: 2 },
   { name: "Firestone", slug: "firestone", productCount: 1 },
   { name: "Bridgestone", slug: "bridgestone", productCount: 1 },
@@ -26,6 +26,7 @@ export const brands: BrandLink[] = [
 export const products: ProductLink[] = [
   { name: "MTR02", slug: "mtr02", brand: "Dynamo", position: "trailer" },
   { name: "MAR02", slug: "mar02", brand: "Dynamo", position: "steer" },
+  { name: "MAM08", slug: "mam08", brand: "Dynamo", position: "all-position" },
   { name: "SL101", slug: "sl101", brand: "APLUS", position: "steer" },
   { name: "DL301", slug: "dl301", brand: "APLUS", position: "drive" },
   { name: "TL001", slug: "tl001", brand: "APLUS", position: "trailer" },

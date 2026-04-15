@@ -8,6 +8,7 @@ import { Link } from "wouter";
 
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import dynamoMAR02 from "@assets/image_1776267092869.png";
+import dynamoMAM08 from "@assets/image_1776268197284.png";
 import { SEO } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
@@ -23,6 +24,12 @@ const tireModels = [
     slug: "mar02",
     image: dynamoMAR02,
     description: "The Dynamo MAR02 Regional All Position tire is best suited for on highway steer and trailer positions.",
+  },
+  {
+    name: "MAM08",
+    slug: "mam08",
+    image: dynamoMAM08,
+    description: "The Dynamo MAM08 is an all-position rib suitable for both on and off-road mixed service applications.",
   },
 ];
 
