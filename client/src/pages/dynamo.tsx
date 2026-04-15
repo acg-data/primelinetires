@@ -9,6 +9,7 @@ import { Link } from "wouter";
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
 import dynamoMAR02 from "@assets/image_1776267092869.png";
 import dynamoMAM08 from "@assets/image_1776268197284.png";
+import dynamoMDL05 from "@assets/image_1776268500128.png";
 import { SEO } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
@@ -30,6 +31,12 @@ const tireModels = [
     slug: "mam08",
     image: dynamoMAM08,
     description: "The Dynamo MAM08 is an all-position rib suitable for both on and off-road mixed service applications.",
+  },
+  {
+    name: "MDL05",
+    slug: "mdl05",
+    image: dynamoMDL05,
+    description: "The Dynamo MDL05 closed shoulder drive tire features deep tread and aggressive design for line haul and regional highway.",
   },
 ];
 

@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import MTR02Page from "@/pages/mtr02";
 import MAR02Page from "@/pages/mar02";
 import MAM08Page from "@/pages/mam08";
+import MDL05Page from "@/pages/mdl05";
 import SL101Page from "@/pages/sl101";
 import DL301Page from "@/pages/dl301";
 import TL001Page from "@/pages/tl001";
@@ -92,6 +93,7 @@ function Router() {
       <Route path="/mtr02" component={MTR02Page} />
       <Route path="/mar02" component={MAR02Page} />
       <Route path="/mam08" component={MAM08Page} />
+      <Route path="/mdl05" component={MDL05Page} />
       <Route path="/sl101" component={SL101Page} />
       <Route path="/dl301" component={DL301Page} />
       <Route path="/tl001" component={TL001Page} />
