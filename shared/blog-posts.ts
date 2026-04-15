@@ -255,7 +255,7 @@ export const blogPosts: BlogPost[] = [
     category: "Fleet Management",
     date: "May 15, 2025",
     author: "Prime Line Tires",
-    image: "/assets/blog/pexels-kelly-4320464.webp",
+    image: "/assets/blog/fleet-management-trucks.png",
     content: `
       <p>Fleet truck managers and fleet owners deal with complex challenges on a daily basis. Between rising operational costs, changing regulation, driver shortages, and a growing need for data-driven efficiency, effective fleet management requires more than just logistics.</p>
 
