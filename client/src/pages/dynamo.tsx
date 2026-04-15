@@ -7,10 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 import { Link } from "wouter";
 
 import dynamoMTR02 from "@assets/image_1769199546959.webp";
-import dynamoMAR02 from "@assets/image_1776267092869.png";
-import dynamoMAM08 from "@assets/image_1776268197284.png";
-import dynamoMDL05 from "@assets/image_1776268500128.png";
-import dynamoMDR06 from "@assets/image_1776268720397.png";
+import dynamoNewTire from "@assets/image_1776269064613.png";
 import { SEO } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
@@ -24,25 +21,25 @@ const tireModels = [
   {
     name: "MAR02",
     slug: "mar02",
-    image: dynamoMAR02,
+    image: dynamoNewTire,
     description: "The Dynamo MAR02 Regional All Position tire is best suited for on highway steer and trailer positions.",
   },
   {
     name: "MAM08",
     slug: "mam08",
-    image: dynamoMAM08,
+    image: dynamoNewTire,
     description: "The Dynamo MAM08 is an all-position rib suitable for both on and off-road mixed service applications.",
   },
   {
     name: "MDL05",
     slug: "mdl05",
-    image: dynamoMDL05,
+    image: dynamoNewTire,
     description: "The Dynamo MDL05 closed shoulder drive tire features deep tread and aggressive design for line haul and regional highway.",
   },
   {
     name: "MDR06",
     slug: "mdr06",
-    image: dynamoMDR06,
+    image: dynamoNewTire,
     description: "The Dynamo MDR06 regional drive tire features aggressive open shoulder tread for exceptional traction in mud and snow.",
   },
 ];

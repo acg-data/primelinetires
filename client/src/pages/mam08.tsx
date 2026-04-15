@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuoteForm } from "@/components/quote-form";
-import dynamoMAM08 from "@assets/image_1776268197284.png";
+import dynamoMAM08 from "@assets/image_1776269064613.png";
 import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo";
 import { RelatedLinks } from "@/components/related-links";
 
