@@ -112,33 +112,74 @@ export default function CareersPage() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="max-w-4xl"
           >
-            <p className="text-xl italic text-muted-foreground mb-8">
-              Prime Line Tires Inc. is looking for a Sales Executive with at least 10 years of experience, preferably with a background in the commercial semi-truck industry.
-            </p>
-
-            <div className="space-y-6 mb-12">
+            <div className="space-y-8 mb-12">
               <div>
-                <h3 className="font-bold text-lg mb-2">Key Responsibilities:</h3>
-                <p className="text-muted-foreground mb-2">
-                  <span className="font-semibold text-foreground">Door-to-Door Sales:</span> Actively visit commercial truck operators, small to medium transportation fleets, and tire dealers to introduce and sell our truck tire products.
-                </p>
+                <h3 className="font-bold text-lg mb-2">About Us</h3>
                 <p className="text-muted-foreground">
-                  <span className="font-semibold text-foreground">Remote Work Flexibility:</span> Depending on proven success in the role, remote options can be considered.
+                  We are a growing commercial truck tire company serving Southern California. Our mission is to provide fleet operators and municipal clients with high-quality tires, competitive pricing, and exceptional service. We are seeking a motivated and experienced Outside Sales Representative to expand our presence by securing city, government, and commercial fleet accounts.
                 </p>
               </div>
 
               <div>
-                <h3 className="font-bold text-lg mb-2">Qualifications:</h3>
+                <h3 className="font-bold text-lg mb-2">Key Responsibilities</h3>
                 <ul className="list-disc list-inside text-muted-foreground space-y-1">
-                  <li>Minimum of 10 years of experience in door-to-door sales, field sales, and commercial tire sales.</li>
-                  <li>Hard-working and highly motivated individual with a strong desire to meet and exceed sales targets.</li>
-                  <li>Excellent communication and interpersonal skills to engage potential customers.</li>
+                  <li>Prospect and develop new fleet and municipal accounts through door-to-door visits, cold calling, and networking.</li>
+                  <li>Build long-term relationships with fleet managers, maintenance supervisors, and purchasing departments.</li>
+                  <li>Present tailored tire solutions that reduce cost-per-mile and improve fleet efficiency.</li>
+                  <li>Prepare and deliver sales proposals and negotiate contracts.</li>
+                  <li>Maintain an active pipeline of leads and opportunities using CRM tools.</li>
+                  <li>Collaborate with internal teams to ensure excellent customer service and account retention.</li>
+                  <li>Meet or exceed monthly and quarterly sales targets.</li>
                 </ul>
               </div>
 
-              <p className="font-bold">
-                Compensation: For highly skilled sales account executive make up to 150k a year plus commission.
-              </p>
+              <div>
+                <h3 className="font-bold text-lg mb-2">Qualifications</h3>
+                <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                  <li>7+ years of B2B outside sales experience, preferably in: commercial truck tires, transportation or logistics, and fleet maintenance or heavy-duty parts.</li>
+                  <li>Proven track record of securing fleet or municipal contracts.</li>
+                  <li>Existing relationships within the trucking or public sector industry are highly desirable.</li>
+                  <li>Strong prospecting, negotiation, and closing skills.</li>
+                  <li>Self-motivated with the ability to work independently.</li>
+                  <li>Valid driver's license and willingness to travel locally.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="font-bold text-lg mb-2">Compensation & Benefits</h3>
+                <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                  <li>Competitive Base Salary (commensurate with experience)</li>
+                  <li>Uncapped Commission Structure</li>
+                  <li>Bonus Opportunities for landing large fleet or municipal accounts</li>
+                  <li>Car Allowance or Mileage Reimbursement</li>
+                  <li>Flexible Commission-Only Option for experienced independent reps</li>
+                  <li>Ongoing Sales and Product Training</li>
+                  <li>Opportunity for Career Growth within a rapidly expanding company</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="font-bold text-lg mb-2">Why Join Us?</h3>
+                <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                  <li>High-demand, essential products with strong repeat business.</li>
+                  <li>Competitive pricing and service support to help you close deals.</li>
+                  <li>Entrepreneurial environment where your efforts directly impact growth.</li>
+                  <li>Ability to build long-term, residual income through recurring fleet sales.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="font-bold text-lg mb-2">How to Apply</h3>
+                <p className="text-muted-foreground mb-2">
+                  Interested candidates should submit their resume and a brief summary of their relevant experience using the form below, or email us:
+                </p>
+                <p className="text-muted-foreground">
+                  sales@primelinetiresinc.com | (323) 342-5080
+                </p>
+                <p className="text-muted-foreground text-sm mt-1">
+                  Please include "Commercial Tire Sales Representative" in the subject line.
+                </p>
+              </div>
             </div>
 
             <Card>
