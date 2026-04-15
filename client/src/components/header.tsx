@@ -22,6 +22,10 @@ const tireBrands = [
     id: "dynamo",
     models: [
       { name: "MTR02", slug: "mtr02" },
+      { name: "MAR02", slug: "mar02" },
+      { name: "MAM08", slug: "mam08" },
+      { name: "MDL05", slug: "mdl05" },
+      { name: "MDR06", slug: "mdr06" },
     ],
   },
   {
