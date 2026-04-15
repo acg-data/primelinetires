@@ -198,7 +198,7 @@ export const blogPosts: BlogPost[] = [
     category: "Tire Guide",
     date: "October 9, 2025",
     author: "Eddie Amroyan",
-    image: "/assets/blog/whatsapp-ryder-truck.webp",
+    image: "/assets/blog/super-single-truck.png",
     content: `
       <p>In today's trucking industry, every mile matters — for fuel efficiency, safety, and overall cost savings. That's why more fleets and owner-operators are turning to super single tires, also known as wide-base tires, especially the 445/50R22.5 size. Whether you operate tanker trucks, dry vans, or flatbeds, Prime Line Tires INC's ARISUN brand is a top choice offering all the features drivers and fleet managers want.</p>
 
