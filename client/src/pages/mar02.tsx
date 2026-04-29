@@ -11,8 +11,8 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Regional All Position", size: "225/70 R19.5", ply: "14PR", price: "$152" },
-  { position: "Regional All Position", size: "245/70 R19.5", ply: "16PR", price: "$174" },
+  { position: "Regional All Position", size: "225/70 R19.5", ply: "14PR", price: "$149" },
+  { position: "Regional All Position", size: "245/70 R19.5", ply: "16PR", price: "$169" },
 ];
 
 const applications = [
@@ -34,12 +34,12 @@ export default function MAR02Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Dynamo MAR02 Regional All Position Tire | Prime Line Tires"
-        description="Dynamo MAR02 regional all position tire at wholesale. Available in 225/70R19.5 and 245/70R19.5 starting at $152."
+        description="Dynamo MAR02 regional all position tire at wholesale. Available in 225/70R19.5 and 245/70R19.5 starting at $149."
         canonical="/mar02"
         jsonLd={[
           buildProductJsonLd({
             name: "MAR02",
-            description: "Dynamo MAR02 regional all position tire at wholesale. Available in 225/70R19.5 and 245/70R19.5 starting at $152.",
+            description: "Dynamo MAR02 regional all position tire at wholesale. Available in 225/70R19.5 and 245/70R19.5 starting at $149.",
             image: "",
             brand: "Dynamo",
             sku: "MAR02",
