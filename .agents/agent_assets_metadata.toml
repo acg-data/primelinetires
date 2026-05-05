@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "sY5AXwNMCQbv2fo_auMt5"
+uri = "file://client/public/site-images.tar.gz"
+type = "unspecified"
+title = "Prime Line Tires - All Site Images"
