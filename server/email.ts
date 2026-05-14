@@ -134,54 +134,17 @@ interface BrochureFormData {
   email: string;
 }
 
-export async function sendBrochureEmail(data: BrochureFormData, siteUrl: string) {
+export async function sendBrochureEmail(data: BrochureFormData) {
   const { client, fromEmail } = await getUncachableResendClient();
 
-  const brochureUrl = `${siteUrl}/prime-line-tires-catalog.html`;
-
-  const userHtml = `
-    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #222;">
-      <div style="background: #cc1111; padding: 24px 32px;">
-        <h1 style="color: #fff; margin: 0; font-size: 22px;">Prime Line Tires, Inc.</h1>
-        <p style="color: rgba(255,255,255,0.85); margin: 6px 0 0; font-size: 14px;">Commercial Truck Tire Wholesale Supplier</p>
-      </div>
-      <div style="padding: 32px;">
-        <p style="font-size: 16px;">Hi ${data.name},</p>
-        <p>Thank you for your interest in Prime Line Tires! Your product brochure is ready to view below.</p>
-        <p>It includes our full lineup of commercial truck tires with pricing, sizes, and specifications across all brands including Dynamo, APLUS, ARISUN, RBP, Pirelli, Firestone, Bridgestone, Yokohama, and Continental.</p>
-        <div style="text-align: center; margin: 32px 0;">
-          <a href="${brochureUrl}" style="background: #cc1111; color: #fff; text-decoration: none; padding: 14px 32px; border-radius: 6px; font-size: 16px; font-weight: bold; display: inline-block;">
-            View Product Brochure
-          </a>
-        </div>
-        <p style="font-size: 14px; color: #555;">Or copy this link: <a href="${brochureUrl}" style="color: #cc1111;">${brochureUrl}</a></p>
-        <hr style="border: none; border-top: 1px solid #eee; margin: 24px 0;" />
-        <p style="font-size: 14px; color: #555;">Have questions or ready to order? Contact us:</p>
-        <p style="font-size: 14px;"><strong>📞 (323) 342-5080</strong></p>
-        <p style="font-size: 14px;">2104 E 57th Street, Vernon, CA 90058</p>
-        <p style="font-size: 14px; color: #555;">Mon–Fri: 7AM–5PM &nbsp;|&nbsp; Sat: By Appointment</p>
-      </div>
-      <div style="background: #f5f5f5; padding: 16px 32px; font-size: 12px; color: #888;">
-        You received this email because you requested a brochure from primelinetiresinc.com
-      </div>
-    </div>
-  `;
-
   const internalHtml = `
-    <h2>New Brochure Download Request</h2>
+    <h2>New Brochure Download Lead</h2>
     <hr/>
     <p><strong>Name:</strong> ${data.name}</p>
     <p><strong>Email:</strong> ${data.email}</p>
     <hr/>
     <p style="color: #666; font-size: 12px;">This lead was captured via the Download Brochure form on the Prime Line Tires website.</p>
   `;
-
-  await client.emails.send({
-    from: fromEmail,
-    to: [data.email],
-    subject: 'Your Prime Line Tires Product Brochure',
-    html: userHtml,
-  });
 
   await client.emails.send({
     from: fromEmail,

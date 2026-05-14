@@ -104,15 +104,17 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Name and email are required" });
       }
 
-      const proto = req.headers["x-forwarded-proto"] || req.protocol;
-      const host = req.headers["x-forwarded-host"] || req.get("host");
-      const siteUrl = `${proto}://${host}`;
+      // Send internal lead notification only
+      try {
+        await sendBrochureEmail({ name, email });
+      } catch (emailError) {
+        console.error("Failed to send brochure lead notification:", emailError);
+      }
 
-      await sendBrochureEmail({ name, email }, siteUrl);
       res.status(200).json({ success: true });
     } catch (error) {
-      console.error("Brochure email error:", error);
-      res.status(500).json({ success: false, error: "Failed to send brochure" });
+      console.error("Brochure route error:", error);
+      res.status(500).json({ success: false, error: "Failed to process request" });
     }
   });
 
