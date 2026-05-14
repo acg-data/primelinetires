@@ -432,7 +432,7 @@ export function Header() {
                 Contact
               </button>
               <button
-                onClick={() => setBrochureOpen(true)}
+                onClick={() => navigateToPage("/brochure")}
                 className="text-sm font-medium hover-elevate px-3 py-1.5 rounded-md border border-primary text-primary flex items-center gap-1.5"
                 data-testid="nav-brochure"
               >
@@ -454,7 +454,7 @@ export function Header() {
                 </Button>
               </a>
               <button
-                onClick={() => setBrochureOpen(true)}
+                onClick={() => navigateToPage("/brochure")}
                 className="lg:hidden flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-primary text-primary text-sm font-medium"
                 data-testid="mobile-brochure-btn"
               >
@@ -534,7 +534,7 @@ export function Header() {
                 Contact
               </button>
               <button
-                onClick={() => { setBrochureOpen(true); setMobileMenuOpen(false); }}
+                onClick={() => { navigateToPage("/brochure"); setMobileMenuOpen(false); }}
                 className="text-left py-3 px-4 rounded-md border border-primary text-primary font-medium flex items-center gap-2"
                 data-testid="mobile-nav-brochure"
               >

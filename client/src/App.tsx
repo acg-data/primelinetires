@@ -78,12 +78,14 @@ import YokohamaPage from "@/pages/yokohama";
 import YokohamaRY617Page from "@/pages/yokohama-ry617";
 import ContinentalPage from "@/pages/continental";
 import ContinentalEcoplusHS3Page from "@/pages/continental-ecoplus-hs3";
+import BrochurePage from "@/pages/brochure";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/contact" component={ContactPage} />
+      <Route path="/brochure" component={BrochurePage} />
       <Route path="/careers" component={CareersPage} />
       <Route path="/locations" component={LocationsPage} />
       <Route path="/blog" component={BlogPage} />
