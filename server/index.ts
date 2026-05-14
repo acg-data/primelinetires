@@ -4,6 +4,7 @@ import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
 import { dynamicRenderingMiddleware } from "./dynamic-rendering";
+import path from "path";
 
 const app = express();
 const httpServer = createServer(app);
@@ -15,6 +16,14 @@ declare module "http" {
 }
 
 app.use(compression());
+
+// Direct PDF brochure access — no login or form required
+app.get("/quick-brochure", (_req, res) => {
+  const pdfPath = path.join(process.cwd(), "client/public/prime-line-tires-brochure-short.pdf");
+  res.setHeader("Content-Type", "application/pdf");
+  res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
+  res.sendFile(pdfPath);
+});
 
 app.use(
   express.json({
