@@ -129,30 +129,6 @@ export async function sendContactEmail(data: ContactFormData) {
   return result;
 }
 
-interface BrochureFormData {
-  name: string;
-  email: string;
-}
-
-export async function sendBrochureEmail(data: BrochureFormData) {
-  const { client, fromEmail } = await getUncachableResendClient();
-
-  const internalHtml = `
-    <h2>New Brochure Download Lead</h2>
-    <hr/>
-    <p><strong>Name:</strong> ${data.name}</p>
-    <p><strong>Email:</strong> ${data.email}</p>
-    <hr/>
-    <p style="color: #666; font-size: 12px;">This lead was captured via the Download Brochure form on the Prime Line Tires website.</p>
-  `;
-
-  await client.emails.send({
-    from: fromEmail,
-    to: RECIPIENT_EMAILS,
-    subject: `Brochure Download - ${data.name} (${data.email})`,
-    html: internalHtml,
-  });
-}
 
 export async function sendCareerEmail(data: CareerFormData) {
   const { client, fromEmail } = await getUncachableResendClient();

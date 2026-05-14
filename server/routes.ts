@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
-import { sendQuoteEmail, sendContactEmail, sendCareerEmail, sendBrochureEmail } from "./email";
+import { sendQuoteEmail, sendContactEmail, sendCareerEmail } from "./email";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -98,24 +98,11 @@ export async function registerRoutes(
   });
 
   app.post("/api/brochure", async (req, res) => {
-    try {
-      const { name, email } = req.body;
-      if (!name || !email) {
-        return res.status(400).json({ success: false, error: "Name and email are required" });
-      }
-
-      // Send internal lead notification only
-      try {
-        await sendBrochureEmail({ name, email });
-      } catch (emailError) {
-        console.error("Failed to send brochure lead notification:", emailError);
-      }
-
-      res.status(200).json({ success: true });
-    } catch (error) {
-      console.error("Brochure route error:", error);
-      res.status(500).json({ success: false, error: "Failed to process request" });
+    const { name, email } = req.body;
+    if (!name || !email) {
+      return res.status(400).json({ success: false, error: "Name and email are required" });
     }
+    res.status(200).json({ success: true });
   });
 
   return httpServer;
