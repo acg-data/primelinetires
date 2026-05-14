@@ -454,6 +454,14 @@ export function Header() {
                 </Button>
               </a>
               <button
+                onClick={() => setBrochureOpen(true)}
+                className="lg:hidden flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-primary text-primary text-sm font-medium"
+                data-testid="mobile-brochure-btn"
+              >
+                <FileText className="h-4 w-4" />
+                <span className="hidden xs:inline">Brochure</span>
+              </button>
+              <button
                 className="lg:hidden p-2"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 data-testid="button-mobile-menu"
