@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight } from "lucide-react";
+import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight, FileText } from "lucide-react";
+import { BrochureModal } from "@/components/brochure-modal";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
 import { useLocation, Link } from "wouter";
 import logoImage from "@assets/image_1769200928561.webp";
@@ -196,6 +197,7 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [brochureOpen, setBrochureOpen] = useState(false);
   const [location, navigate] = useLocation();
 
   const scrollToSection = (id: string) => {
@@ -429,6 +431,14 @@ export function Header() {
               >
                 Contact
               </button>
+              <button
+                onClick={() => setBrochureOpen(true)}
+                className="text-sm font-medium hover-elevate px-3 py-1.5 rounded-md border border-primary text-primary flex items-center gap-1.5"
+                data-testid="nav-brochure"
+              >
+                <FileText className="h-4 w-4" />
+                Download Brochure
+              </button>
             </nav>
 
             <div className="flex items-center gap-3">
@@ -515,6 +525,14 @@ export function Header() {
               >
                 Contact
               </button>
+              <button
+                onClick={() => { setBrochureOpen(true); setMobileMenuOpen(false); }}
+                className="text-left py-3 px-4 rounded-md border border-primary text-primary font-medium flex items-center gap-2"
+                data-testid="mobile-nav-brochure"
+              >
+                <FileText className="h-4 w-4" />
+                Download Brochure
+              </button>
               <div className="pt-2 flex flex-col gap-2 text-sm text-muted-foreground">
                 <div className="flex items-center gap-2">
                   <MapPin className="h-4 w-4 text-primary" />
@@ -529,6 +547,8 @@ export function Header() {
           </div>
         )}
       </header>
+
+      <BrochureModal open={brochureOpen} onOpenChange={setBrochureOpen} />
     </>
   );
 }

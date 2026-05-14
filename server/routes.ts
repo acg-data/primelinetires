@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
-import { sendQuoteEmail, sendContactEmail, sendCareerEmail } from "./email";
+import { sendQuoteEmail, sendContactEmail, sendCareerEmail, sendBrochureEmail } from "./email";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -94,6 +94,25 @@ export async function registerRoutes(
     } catch (error) {
       console.error("Career form submission error:", error);
       res.status(500).json({ success: false, error: "Failed to submit application" });
+    }
+  });
+
+  app.post("/api/brochure", async (req, res) => {
+    try {
+      const { name, email } = req.body;
+      if (!name || !email) {
+        return res.status(400).json({ success: false, error: "Name and email are required" });
+      }
+
+      const proto = req.headers["x-forwarded-proto"] || req.protocol;
+      const host = req.headers["x-forwarded-host"] || req.get("host");
+      const siteUrl = `${proto}://${host}`;
+
+      await sendBrochureEmail({ name, email }, siteUrl);
+      res.status(200).json({ success: true });
+    } catch (error) {
+      console.error("Brochure email error:", error);
+      res.status(500).json({ success: false, error: "Failed to send brochure" });
     }
   });
 
