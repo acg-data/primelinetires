@@ -19,10 +19,7 @@ app.use(compression());
 
 // Direct PDF brochure access — no login or form required
 app.get("/quick-brochure", (_req, res) => {
-  const pdfPath = path.join(process.cwd(), "client/public/prime-line-tires-brochure-short.pdf");
-  res.setHeader("Content-Type", "application/pdf");
-  res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
-  res.sendFile(pdfPath);
+  res.redirect(302, "/prime-line-tires-brochure-short.pdf");
 });
 
 app.use(
