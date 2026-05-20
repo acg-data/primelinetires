@@ -353,11 +353,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://primelinetiresinc.com/truck-tires/san-diego</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://primelinetiresinc.com/truck-tires/long-beach</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -369,11 +364,6 @@
   </url>
   <url>
     <loc>https://primelinetiresinc.com/truck-tires/santa-ana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://primelinetiresinc.com/truck-tires/riverside</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

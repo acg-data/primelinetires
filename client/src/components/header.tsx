@@ -135,10 +135,10 @@ const featuredLocations = locations
 
 const headerLocations = [
   { slug: "los-angeles", city: "Los Angeles" },
-  { slug: "san-diego", city: "San Diego" },
   { slug: "long-beach", city: "Long Beach" },
-  { slug: "riverside", city: "Riverside" },
   { slug: "anaheim", city: "Anaheim" },
+  { slug: "santa-ana", city: "Santa Ana" },
+  { slug: "irvine", city: "Irvine" },
 ];
 
 function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void }) {

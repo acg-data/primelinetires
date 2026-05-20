@@ -17,14 +17,6 @@ export const locations: Location[] = [
     tier: 1
   },
   {
-    slug: "san-diego",
-    city: "San Diego",
-    state: "CA",
-    metaTitle: "San Diego Commercial Truck Tires | Prime Line Tires",
-    metaDescription: "San Diego's trusted commercial truck tire dealer. Wholesale pricing, free delivery, and professional fleet service throughout San Diego County.",
-    tier: 1
-  },
-  {
     slug: "long-beach",
     city: "Long Beach",
     state: "CA",
@@ -46,14 +38,6 @@ export const locations: Location[] = [
     state: "CA",
     metaTitle: "Santa Ana Commercial Truck Tires | Prime Line Tires",
     metaDescription: "Wholesale commercial truck tires in Santa Ana, CA. Fast delivery and expert installation for all semi-truck fleets in Orange County.",
-    tier: 2
-  },
-  {
-    slug: "riverside",
-    city: "Riverside",
-    state: "CA",
-    metaTitle: "Riverside Commercial Truck Tires | Prime Line Tires",
-    metaDescription: "Inland Empire truck tire experts serving Riverside, CA. Wholesale pricing on commercial truck tires with free delivery and 24/7 service.",
     tier: 2
   },
   {
