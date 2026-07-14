@@ -20,36 +20,42 @@ app.use(compression());
 
 // Direct brochure access — no login or form required
 app.get("/quick-brochure", (_req, res) => {
-  // In production __dirname = /home/runner/workspace/dist
-  // In dev __dirname is not reliable, use cwd
-  const workspaceRoot = process.env.NODE_ENV === "production"
-    ? path.resolve(__dirname, "..")
-    : process.cwd();
+  // process.cwd() = /home/runner/workspace in both dev and production
+  const root = process.cwd();
+  console.log("[quick-brochure] root:", root);
 
-  // Ordered list: try largest/newest first, fall back to confirmed git-committed 21MB file
   const candidates = [
-    path.join(workspaceRoot, "dist", "public", "prime-line-tires-brochure-short.pdf"),
-    path.join(workspaceRoot, "dist", "public", "prime-line-tires-quick.pdf"),
-    path.join(workspaceRoot, "client", "public", "prime-line-tires-brochure-short.pdf"),
-    path.join(workspaceRoot, "client", "public", "prime-line-tires-quick.pdf"),
-    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1784009726649.pdf"),
-    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1784009305264.pdf"),
-    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1783972232940.pdf"),
-    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1783971467699.pdf"),
-    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_Brochure_1781630143331.pdf"),
+    path.join(root, "attached_assets", "Prime_Line_Tires_Brochure_1781630143331.pdf"),
+    path.join(root, "dist", "public", "prime-line-tires-brochure-short.pdf"),
+    path.join(root, "dist", "public", "prime-line-tires-quick.pdf"),
+    path.join(root, "client", "public", "prime-line-tires-brochure-short.pdf"),
   ];
 
-  const chosen = candidates.find(f => {
-    try { return fs.statSync(f).size > 10000; } catch { return false; }
+  const results = candidates.map(f => {
+    try { return { f, size: fs.statSync(f).size }; } catch { return { f, size: -1 }; }
   });
+  console.log("[quick-brochure] scan:", JSON.stringify(results));
+
+  // LFS pointer files are only 134 bytes — require >10KB for a real PDF
+  const chosen = results.find(r => r.size > 10000);
 
   if (!chosen) {
+    console.error("[quick-brochure] No valid PDF found");
     return res.status(404).send("Brochure not available.");
   }
 
+  console.log("[quick-brochure] Serving:", chosen.f, "bytes:", chosen.size);
+
   res.setHeader("Content-Type", "application/pdf");
   res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
-  res.sendFile(chosen);
+  res.setHeader("Content-Length", String(chosen.size));
+
+  const stream = fs.createReadStream(chosen.f);
+  stream.on("error", (err) => {
+    console.error("[quick-brochure] stream error:", err.message);
+    if (!res.headersSent) res.status(500).send("Error reading brochure.");
+  });
+  stream.pipe(res);
 });
 
 app.use(
