@@ -19,12 +19,30 @@ app.use(compression());
 
 // Direct brochure access — no login or form required
 app.get("/quick-brochure", (_req, res) => {
-  const pdfPath = process.env.NODE_ENV === "production"
-    ? path.resolve(__dirname, "public/prime-line-tires-quick.pdf")
-    : path.join(process.cwd(), "client/public/prime-line-tires-quick.pdf");
+  const isProduction = process.env.NODE_ENV === "production";
+  const baseDir = isProduction
+    ? path.resolve(__dirname, "public")
+    : path.join(process.cwd(), "client/public");
+
+  const candidates = [
+    "prime-line-tires-brochure-short.pdf",
+    "prime-line-tires-quick.pdf",
+    "prime-line-tires-brochure.pdf",
+  ];
+
+  const fs = require("fs");
+  const chosen = candidates.find(f => {
+    const full = path.join(baseDir, f);
+    try { return fs.statSync(full).size > 1000; } catch { return false; }
+  });
+
+  if (!chosen) {
+    return res.status(404).send("Brochure not available.");
+  }
+
   res.setHeader("Content-Type", "application/pdf");
   res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
-  res.sendFile(pdfPath);
+  res.sendFile(path.join(baseDir, chosen));
 });
 
 app.use(
