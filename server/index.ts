@@ -5,6 +5,7 @@ import { serveStatic } from "./static";
 import { createServer } from "http";
 import { dynamicRenderingMiddleware } from "./dynamic-rendering";
 import path from "path";
+import fs from "fs";
 
 const app = express();
 const httpServer = createServer(app);
@@ -17,9 +18,23 @@ declare module "http" {
 
 app.use(compression());
 
-// Direct brochure access — redirects to Google Drive hosted PDF
+// Direct brochure access — streams PDF inline so browser displays it without downloading
 app.get("/quick-brochure", (_req, res) => {
-  res.redirect(302, "https://drive.google.com/file/d/1Y6UDOCwRYr4h0XNy0DZPNTi_8fznYGt0/preview");
+  const pdfPath = path.join(process.cwd(), "attached_assets", "Prime_Line_Tires_Brochure_1781630143331.pdf");
+  let stat: fs.Stats;
+  try {
+    stat = fs.statSync(pdfPath);
+  } catch {
+    return res.status(404).send("Brochure not available.");
+  }
+  res.setHeader("Content-Type", "application/pdf");
+  res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
+  res.setHeader("Content-Length", String(stat.size));
+  const stream = fs.createReadStream(pdfPath);
+  stream.on("error", () => {
+    if (!res.headersSent) res.status(500).send("Error reading brochure.");
+  });
+  stream.pipe(res);
 });
 
 app.use(
