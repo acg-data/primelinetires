@@ -5,7 +5,6 @@ import { serveStatic } from "./static";
 import { createServer } from "http";
 import { dynamicRenderingMiddleware } from "./dynamic-rendering";
 import path from "path";
-import fs from "fs";
 
 const app = express();
 const httpServer = createServer(app);
@@ -18,44 +17,9 @@ declare module "http" {
 
 app.use(compression());
 
-// Direct brochure access — no login or form required
+// Direct brochure access — redirects to Google Drive hosted PDF
 app.get("/quick-brochure", (_req, res) => {
-  // process.cwd() = /home/runner/workspace in both dev and production
-  const root = process.cwd();
-  console.log("[quick-brochure] root:", root);
-
-  const candidates = [
-    path.join(root, "attached_assets", "Prime_Line_Tires_Brochure_1781630143331.pdf"),
-    path.join(root, "dist", "public", "prime-line-tires-brochure-short.pdf"),
-    path.join(root, "dist", "public", "prime-line-tires-quick.pdf"),
-    path.join(root, "client", "public", "prime-line-tires-brochure-short.pdf"),
-  ];
-
-  const results = candidates.map(f => {
-    try { return { f, size: fs.statSync(f).size }; } catch { return { f, size: -1 }; }
-  });
-  console.log("[quick-brochure] scan:", JSON.stringify(results));
-
-  // LFS pointer files are only 134 bytes — require >10KB for a real PDF
-  const chosen = results.find(r => r.size > 10000);
-
-  if (!chosen) {
-    console.error("[quick-brochure] No valid PDF found");
-    return res.status(404).send("Brochure not available.");
-  }
-
-  console.log("[quick-brochure] Serving:", chosen.f, "bytes:", chosen.size);
-
-  res.setHeader("Content-Type", "application/pdf");
-  res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
-  res.setHeader("Content-Length", String(chosen.size));
-
-  const stream = fs.createReadStream(chosen.f);
-  stream.on("error", (err) => {
-    console.error("[quick-brochure] stream error:", err.message);
-    if (!res.headersSent) res.status(500).send("Error reading brochure.");
-  });
-  stream.pipe(res);
+  res.redirect(302, "https://drive.google.com/file/d/1Y6UDOCwRYr4h0XNy0DZPNTi_8fznYGt0/preview");
 });
 
 app.use(
