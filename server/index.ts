@@ -5,6 +5,7 @@ import { serveStatic } from "./static";
 import { createServer } from "http";
 import { dynamicRenderingMiddleware } from "./dynamic-rendering";
 import path from "path";
+import fs from "fs";
 
 const app = express();
 const httpServer = createServer(app);
@@ -19,21 +20,27 @@ app.use(compression());
 
 // Direct brochure access — no login or form required
 app.get("/quick-brochure", (_req, res) => {
-  const isProduction = process.env.NODE_ENV === "production";
-  const baseDir = isProduction
-    ? path.resolve(__dirname, "public")
-    : path.join(process.cwd(), "client/public");
+  // In production __dirname = /home/runner/workspace/dist
+  // In dev __dirname is not reliable, use cwd
+  const workspaceRoot = process.env.NODE_ENV === "production"
+    ? path.resolve(__dirname, "..")
+    : process.cwd();
 
+  // Ordered list: try largest/newest first, fall back to confirmed git-committed 21MB file
   const candidates = [
-    "prime-line-tires-brochure-short.pdf",
-    "prime-line-tires-quick.pdf",
-    "prime-line-tires-brochure.pdf",
+    path.join(workspaceRoot, "dist", "public", "prime-line-tires-brochure-short.pdf"),
+    path.join(workspaceRoot, "dist", "public", "prime-line-tires-quick.pdf"),
+    path.join(workspaceRoot, "client", "public", "prime-line-tires-brochure-short.pdf"),
+    path.join(workspaceRoot, "client", "public", "prime-line-tires-quick.pdf"),
+    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1784009726649.pdf"),
+    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1784009305264.pdf"),
+    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1783972232940.pdf"),
+    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_-_PDF_Final_1783971467699.pdf"),
+    path.join(workspaceRoot, "attached_assets", "Prime_Line_Tires_Brochure_1781630143331.pdf"),
   ];
 
-  const fs = require("fs");
   const chosen = candidates.find(f => {
-    const full = path.join(baseDir, f);
-    try { return fs.statSync(full).size > 1000; } catch { return false; }
+    try { return fs.statSync(f).size > 10000; } catch { return false; }
   });
 
   if (!chosen) {
@@ -42,7 +49,7 @@ app.get("/quick-brochure", (_req, res) => {
 
   res.setHeader("Content-Type", "application/pdf");
   res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
-  res.sendFile(path.join(baseDir, chosen));
+  res.sendFile(chosen);
 });
 
 app.use(
