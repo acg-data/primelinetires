@@ -20,7 +20,7 @@ app.use(compression());
 
 // Direct brochure access — streams PDF inline so browser displays it without downloading
 app.get("/quick-brochure", (_req, res) => {
-  const pdfPath = path.join(process.cwd(), "attached_assets", "Prime_Line_Tires_-_PDF_Final_compressed_(1)_1784013433501.pdf");
+  const pdfPath = path.join(process.cwd(), "attached_assets", "Prime_Line_Tires_-_PDF_Final_1784911096689.pdf");
   let stat: fs.Stats;
   try {
     stat = fs.statSync(pdfPath);
