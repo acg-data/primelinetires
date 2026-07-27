@@ -13,9 +13,9 @@ import { RelatedLinks } from "@/components/related-links";
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "18PR", price: "$272" },
   { position: "Steer", size: "11 R24.5", ply: "16PR", price: "$271" },
-  { position: "Steer", size: "225/70 R19.5", ply: "14PR", price: "$159" },
-  { position: "Steer", size: "245/70 R19.5", ply: "16PR", price: "$171" },
-  { position: "Steer", size: "255/70 R22.5", ply: "16PR", price: "$207" },
+  { position: "Steer", size: "225/70 R19.5", ply: "14PR", price: "$169" },
+  { position: "Steer", size: "245/70 R19.5", ply: "16PR", price: "$189" },
+  { position: "Steer", size: "255/70 R22.5", ply: "16PR", price: "$217" },
   { position: "Steer", size: "295/75 R22.5", ply: "16PR", price: "$259" },
 ];
 
