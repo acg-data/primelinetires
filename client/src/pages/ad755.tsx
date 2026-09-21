@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Drive", size: "445/50 R22.5", ply: "20PR", price: "$489" },
+  { position: "Drive", size: "445/50 R22.5", ply: "20PR", price: "$499" },
 ];
 
 const features = [

@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Closed Shoulder Drive", size: "11R22.5", ply: "16PR", price: "$266" },
+  { position: "Closed Shoulder Drive", size: "11R22.5", ply: "16PR", price: "$276" },
 ];
 
 const applications = [
@@ -32,12 +32,12 @@ export default function MDL05Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Dynamo MDL05 Closed Shoulder Drive Tire | Prime Line Tires"
-        description="Dynamo MDL05 closed shoulder drive tire at wholesale. 16PR in 11R22.5 at $266. Deep tread, aggressive design, solid shoulders."
+        description="Dynamo MDL05 closed shoulder drive tire at wholesale. 16PR in 11R22.5 at $276. Deep tread, aggressive design, solid shoulders."
         canonical="/mdl05"
         jsonLd={[
           buildProductJsonLd({
             name: "MDL05",
-            description: "Dynamo MDL05 closed shoulder drive tire at wholesale. 16PR in 11R22.5 at $266.",
+            description: "Dynamo MDL05 closed shoulder drive tire at wholesale. 16PR in 11R22.5 at $276.",
             image: "",
             brand: "Dynamo",
             sku: "MDL05",

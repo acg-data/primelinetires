@@ -11,8 +11,8 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$535" },
-  { position: "Steer - All Position", size: "11R22.5", ply: "16 PR", price: "$545" },
+  { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$545" },
+  { position: "Steer - All Position", size: "11R22.5", ply: "16 PR", price: "$555" },
 ];
 
 const features = [
@@ -48,12 +48,12 @@ export default function FirestoneFs591Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Firestone FS591 Steer Tire | Prime Line Tires"
-        description="Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $535."
+        description="Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $545."
         canonical="/fs591"
       jsonLd={[
           buildProductJsonLd({
             name: "Firestone FS591",
-            description: "Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $535.",
+            description: "Firestone FS591 SmartWay verified steer tire at wholesale. 16PR in 295/75R22.5 and 11R22.5 from $545.",
             image: "",
             brand: "Firestone",
             sku: "FS591",

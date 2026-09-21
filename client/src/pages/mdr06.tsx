@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Open Shoulder Drive", size: "295/75 R22.5", ply: "16PR", price: "$265" },
+  { position: "Open Shoulder Drive", size: "295/75 R22.5", ply: "16PR", price: "$275" },
 ];
 
 const applications = [
@@ -33,12 +33,12 @@ export default function MDR06Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Dynamo MDR06 Regional Drive Tire | Prime Line Tires"
-        description="Dynamo MDR06 regional drive tire at wholesale. 16PR in 295/75R22.5 at $265. Open shoulder, staggered tread blocks, deep tread."
+        description="Dynamo MDR06 regional drive tire at wholesale. 16PR in 295/75R22.5 at $275. Open shoulder, staggered tread blocks, deep tread."
         canonical="/mdr06"
         jsonLd={[
           buildProductJsonLd({
             name: "MDR06",
-            description: "Dynamo MDR06 regional drive tire at wholesale. 16PR in 295/75R22.5 at $265.",
+            description: "Dynamo MDR06 regional drive tire at wholesale. 16PR in 295/75R22.5 at $275.",
             image: "",
             brand: "Dynamo",
             sku: "MDR06",

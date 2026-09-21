@@ -11,8 +11,8 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$680" },
-  { position: "Steer - All Position", size: "11R22.5", ply: "16 PR", price: "$675" },
+  { position: "Steer - All Position", size: "295/75R22.5", ply: "16 PR", price: "$690" },
+  { position: "Steer - All Position", size: "11R22.5", ply: "16 PR", price: "$685" },
 ];
 
 const features = [
@@ -39,12 +39,12 @@ export default function BridgestoneR213EcopiaPage() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Bridgestone R213 ECOPIA Steer | Prime Line Tires"
-        description="Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $675."
+        description="Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $685."
         canonical="/r213-ecopia"
       jsonLd={[
           buildProductJsonLd({
             name: "Bridgestone R213 ECOPIA",
-            description: "Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $675.",
+            description: "Bridgestone R213 ECOPIA fuel-efficient steer tire wholesale. 16PR in 295/75R22.5 and 11R22.5 from $685.",
             image: "",
             brand: "Bridgestone",
             sku: "R213-ECOPIA",
