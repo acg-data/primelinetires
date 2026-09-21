@@ -19,8 +19,8 @@ declare module "http" {
 app.use(compression());
 
 // Direct brochure access — streams PDF inline so browser displays it without downloading
-app.get("/quick-brochure", (_req, res) => {
-  const pdfPath = path.join(process.cwd(), "attached_assets", "Prime_Line_Tires_-_PDF_Final_compressed_1785164346204.pdf");
+app.get(["/quick-brochure", "/prime-line-tires-brochure.pdf", "/prime-line-tires-brochure-short.pdf", "/prime-line-tires-quick.pdf"], (_req, res) => {
+  const pdfPath = path.join(process.cwd(), "attached_assets", "Prime_Line_Tires_-_Brochure_1790008268930.pdf");
   let stat: fs.Stats;
   try {
     stat = fs.statSync(pdfPath);
@@ -28,6 +28,7 @@ app.get("/quick-brochure", (_req, res) => {
     return res.status(404).send("Brochure not available.");
   }
   res.setHeader("Content-Type", "application/pdf");
+  res.setHeader("Cache-Control", "no-store");
   res.setHeader("Content-Disposition", 'inline; filename="prime-line-tires-brochure.pdf"');
   res.setHeader("Content-Length", String(stat.size));
   const stream = fs.createReadStream(pdfPath);
