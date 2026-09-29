@@ -20,6 +20,7 @@ import AT552Page from "@/pages/at552";
 import AT563Page from "@/pages/at563";
 import AS673Page from "@/pages/as673";
 import AS600Page from "@/pages/as600";
+import ArisunAS600Page from "@/pages/arisun-as600";
 import AD737Page from "@/pages/ad737";
 import AD759Page from "@/pages/ad759";
 import AD755Page from "@/pages/ad755";
@@ -108,6 +109,7 @@ function Router() {
       <Route path="/at563" component={AT563Page} />
       <Route path="/as673" component={AS673Page} />
       <Route path="/as600" component={AS600Page} />
+      <Route path="/arisun-as600" component={ArisunAS600Page} />
       <Route path="/ad737" component={AD737Page} />
       <Route path="/ad759" component={AD759Page} />
       <Route path="/ad755" component={AD755Page} />

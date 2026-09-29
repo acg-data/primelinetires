@@ -13,7 +13,7 @@ export interface BrandLink {
 
 export const brands: BrandLink[] = [
   { name: "Pirelli", slug: "pirelli", productCount: 33 },
-  { name: "ARISUN", slug: "arisun", productCount: 8 },
+  { name: "ARISUN", slug: "arisun", productCount: 9 },
   { name: "APLUS", slug: "aplus", productCount: 3 },
   { name: "Dynamo", slug: "dynamo", productCount: 5 },
   { name: "RBP", slug: "rbp", productCount: 2 },
@@ -39,6 +39,7 @@ export const products: ProductLink[] = [
   { name: "AT563", slug: "at563", brand: "ARISUN", position: "trailer" },
   { name: "AS673", slug: "as673", brand: "ARISUN", position: "steer" },
   { name: "AS600+", slug: "as600", brand: "ARISUN", position: "steer" },
+  { name: "AS 600", slug: "arisun-as600", brand: "ARISUN", position: "steer" },
   { name: "AD737", slug: "ad737", brand: "ARISUN", position: "drive" },
   { name: "AD759", slug: "ad759", brand: "ARISUN", position: "drive" },
   { name: "AD755", slug: "ad755", brand: "ARISUN", position: "drive" },

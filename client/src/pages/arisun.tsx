@@ -11,6 +11,7 @@ import arisunAT552 from "@assets/image_1769200287138.webp";
 import arisunAT563 from "@assets/image_1769200326936.webp";
 import arisunAS673 from "@assets/image_1769200380674.webp";
 import arisunAS600 from "@assets/image_1769200439406.webp";
+const arisunAS600Standard = "/assets/arisun-as600.png";
 import arisunAD737 from "@assets/image_1769200500872.webp";
 import arisunAD759 from "@assets/image_1769200543602.webp";
 import arisunAD755 from "@assets/image_1769200589467.webp";
@@ -47,6 +48,12 @@ const tireModels = [
     slug: "as600",
     image: arisunAS600,
     description: "Wider tread profile provides stability and uniformity, delivering outstanding handling performance and longer tread life. Four straight grooves ensure super fuel efficiency and excellent drainage ability.",
+  },
+  {
+    name: "AS 600",
+    slug: "arisun-as600",
+    image: arisunAS600Standard,
+    description: "Steer / all position tire with computer aided FEA wide footprint design, advanced 5-rib tread for even wear and wet traction, and a durable, retreadable 4-belt casing.",
   },
   {
     name: "AD759",

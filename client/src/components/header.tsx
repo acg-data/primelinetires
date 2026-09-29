@@ -55,6 +55,7 @@ const tireBrands = [
       { name: "AT563", slug: "at563" },
       { name: "AS673", slug: "as673" },
       { name: "AS600+", slug: "as600" },
+      { name: "AS 600", slug: "arisun-as600" },
       { name: "AD737", slug: "ad737" },
       { name: "AD759", slug: "ad759" },
       { name: "AD755", slug: "ad755" },
