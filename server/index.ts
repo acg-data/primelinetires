@@ -6,6 +6,7 @@ import { createServer } from "http";
 import { dynamicRenderingMiddleware } from "./dynamic-rendering";
 import path from "path";
 import fs from "fs";
+import { isValidRoute } from "../shared/valid-routes";
 
 const app = express();
 const httpServer = createServer(app);
@@ -74,9 +75,10 @@ app.use((req, res, next) => {
   next();
 });
 
-// Strip unnecessary URL parameters and redirect to clean URL
+// Canonicalize page URLs only. Asset/module query parameters (such as Vite's
+// ?import, ?url and ?t=) are functional and must reach the asset server intact.
 app.use((req, res, next) => {
-  if (!req.path.startsWith("/api") && req.url.includes("?")) {
+  if (isValidRoute(req.path) && req.url.includes("?")) {
     const qIndex = req.url.indexOf("?");
     const queryString = req.url.slice(qIndex + 1);
     if (queryString) {
@@ -84,13 +86,13 @@ app.use((req, res, next) => {
       const params = new URLSearchParams(queryString);
       const cleanParams = new URLSearchParams();
       let hasDisallowed = false;
-      for (const [key, value] of params) {
+      params.forEach((value, key) => {
         if (allowedParams.has(key)) {
           cleanParams.set(key, value);
         } else {
           hasDisallowed = true;
         }
-      }
+      });
       if (hasDisallowed) {
         const cleanUrl = cleanParams.toString() ? `${req.path}?${cleanParams}` : req.path;
         return res.redirect(301, cleanUrl);
