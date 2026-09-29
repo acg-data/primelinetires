@@ -13,6 +13,7 @@ import { RelatedLinks } from "@/components/related-links";
 const specifications = [
   { position: "Steer", size: "11 R22.5", ply: "16PR", price: "$271" },
   { position: "Steer", size: "295/75 R22.5", ply: "16PR", price: "$275" },
+  { position: "Steer", size: "285/75 R24.5", ply: "14PR", price: "$249" },
 ];
 
 const features = [

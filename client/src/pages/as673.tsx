@@ -16,6 +16,7 @@ const specifications = [
   { position: "Steer", size: "225/70 R19.5", ply: "14PR", price: "$179" },
   { position: "Steer", size: "245/70 R19.5", ply: "16PR", price: "$199" },
   { position: "Steer", size: "255/70 R22.5", ply: "16PR", price: "$227" },
+  { position: "Steer", size: "275/70 R22.5", ply: "16PR", price: "$246" },
   { position: "Steer", size: "295/75 R22.5", ply: "16PR", price: "$269" },
 ];
 

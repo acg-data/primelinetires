@@ -15,6 +15,7 @@ const specifications = [
   { position: "Drive", size: "11 R22.5", ply: "18PR", price: "$289" },
   { position: "Drive", size: "11 R24.5", ply: "16PR", price: "$293" },
   { position: "Drive", size: "295/75 R22.5", ply: "16PR", price: "$272" },
+  { position: "Drive", size: "285/75 R24.5", ply: "14PR", price: "$279" },
 ];
 
 const features = [
