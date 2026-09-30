@@ -61,7 +61,7 @@ export function BrochureModal({ open, onOpenChange }: BrochureModalProps) {
       if (!res.ok) throw new Error("Request failed");
 
       // Open the PDF brochure in a new tab then close modal
-      window.open("/prime-line-tires-brochure.pdf?v=1790008268930", "_blank", "noopener,noreferrer");
+      window.open("/prime-line-tires-brochure.pdf?v=1790787441491", "_blank", "noopener,noreferrer");
       onOpenChange(false);
     } catch {
       setStatus("error");

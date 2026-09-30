@@ -30,7 +30,7 @@ export default function BrochurePage() {
 
       if (!res.ok) throw new Error("Request failed");
 
-      window.open("/prime-line-tires-brochure.pdf?v=1790008268930", "_blank", "noopener,noreferrer");
+      window.open("/prime-line-tires-brochure.pdf?v=1790787441491", "_blank", "noopener,noreferrer");
     } catch {
       setStatus("error");
       setErrorMsg("Something went wrong. Please try again.");
