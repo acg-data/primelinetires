@@ -19,6 +19,11 @@ declare module "http" {
 
 app.use(compression());
 
+// Keep previously shared form links working without collecting visitor details.
+app.get("/brochure", (_req, res) => {
+  res.redirect(302, "/quick-brochure");
+});
+
 // Direct brochure access — streams PDF inline so browser displays it without downloading
 app.get(["/quick-brochure", "/prime-line-tires-brochure.pdf", "/prime-line-tires-brochure-short.pdf", "/prime-line-tires-quick.pdf"], (_req, res) => {
   const pdfPath = path.join(process.cwd(), "attached_assets", "PLT_Brochure_1790787441491.pdf");

@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Phone, Menu, X, MapPin, Clock, ChevronDown, ChevronRight, FileText } from "lucide-react";
-import { BrochureModal } from "@/components/brochure-modal";
 import { SiFacebook, SiInstagram, SiYelp, SiGoogle } from "react-icons/si";
 import { useLocation, Link } from "wouter";
 import logoImage from "@assets/image_1769200928561.webp";
@@ -198,7 +197,6 @@ function MobileTiresMenu({ onNavigate }: { onNavigate: (path: string) => void })
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [brochureOpen, setBrochureOpen] = useState(false);
   const [location, navigate] = useLocation();
 
   const scrollToSection = (id: string) => {
@@ -433,7 +431,7 @@ export function Header() {
                 Contact
               </button>
               <button
-                onClick={() => navigateToPage("/brochure")}
+                onClick={() => window.location.assign("/quick-brochure")}
                 className="text-sm font-medium hover-elevate px-3 py-1.5 rounded-md border border-primary text-primary flex items-center gap-1.5"
                 data-testid="nav-brochure"
               >
@@ -455,7 +453,7 @@ export function Header() {
                 </Button>
               </a>
               <button
-                onClick={() => navigateToPage("/brochure")}
+                onClick={() => window.location.assign("/quick-brochure")}
                 className="lg:hidden flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-primary text-primary text-sm font-medium"
                 data-testid="mobile-brochure-btn"
               >
@@ -535,7 +533,7 @@ export function Header() {
                 Contact
               </button>
               <button
-                onClick={() => { navigateToPage("/brochure"); setMobileMenuOpen(false); }}
+                onClick={() => { setMobileMenuOpen(false); window.location.assign("/quick-brochure"); }}
                 className="text-left py-3 px-4 rounded-md border border-primary text-primary font-medium flex items-center gap-2"
                 data-testid="mobile-nav-brochure"
               >
@@ -557,7 +555,6 @@ export function Header() {
         )}
       </header>
 
-      <BrochureModal open={brochureOpen} onOpenChange={setBrochureOpen} />
     </>
   );
 }
