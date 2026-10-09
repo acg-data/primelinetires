@@ -34,7 +34,7 @@ export default function Home({ landing = false }: { landing?: boolean } = {}) {
         <HowItWorks />
         <TestimonialsSection />
         <FAQSection />
-        <ContactSection />
+        <ContactSection quoteForm={landing ? <LandingQuoteForm /> : undefined} />
         <CTASection />
       </main>
       <Footer />

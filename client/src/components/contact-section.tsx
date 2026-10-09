@@ -39,7 +39,7 @@ const contactFormSchema = z.object({
 
 type ContactFormData = z.infer<typeof contactFormSchema>;
 
-export function ContactSection() {
+export function ContactSection({ quoteForm }: { quoteForm?: React.ReactNode } = {}) {
   const { toast } = useToast();
   const [, setLocation] = useLocation();
   
@@ -188,7 +188,7 @@ export function ContactSection() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="lg:col-span-3"
           >
-            <Card>
+            {quoteForm ?? <Card>
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Mail className="h-5 w-5 text-primary" />
@@ -338,7 +338,7 @@ export function ContactSection() {
                   </form>
                 </Form>
               </CardContent>
-            </Card>
+            </Card>}
           </motion.div>
         </div>
       </div>
