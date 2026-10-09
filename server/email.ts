@@ -15,7 +15,7 @@ export async function sendLandingQuoteEmail(data: LandingQuoteData) {
   ];
   const result = await client.emails.send({
     from: fromEmail,
-    to: RECIPIENT_EMAILS,
+    to: [...RECIPIENT_EMAILS, 'vivian@aryocg.com', 'sdas@aryocg.com'],
     replyTo: data.email,
     subject: "New Landing Page Tire Quote Request",
     html: `<h2>Landing Page Tire Quote Request</h2>${fields.map(([label, value]) => `<p><strong>${label}:</strong> ${escape(value)}</p>`).join("")}`,
