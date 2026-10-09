@@ -67,7 +67,9 @@ export function LandingQuoteForm() {
       if (!response.ok) throw new Error("Submission failed");
       const result = await response.json();
       if (result.success !== true) throw new Error("Submission failed");
-      trackLandingEvent("Lead");
+      if (data.fleetSize === "11–25 trucks" || data.fleetSize === "25+ trucks") {
+        trackLandingEvent("Lead");
+      }
       setLocation("/thanks");
     } catch {
       setErrors({ submit: "There was a problem submitting your request. Your entries have been kept. Please try again." });
