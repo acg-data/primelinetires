@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { landingQuoteSchema } from "../../../shared/landing-quote";
+import { trackLandingEvent } from "@/lib/meta-pixel";
 
 const dropdowns = [
   { key: "buyerType", label: "What type of buyer are you?", options: ["Fleet owner (5+ trucks)", "Owner-Operator", "Trucking Company", "Tire Shop/Reseller", "Other"] },
@@ -64,6 +65,9 @@ export function LandingQuoteForm() {
         body: JSON.stringify(parsed.success ? parsed.data : data),
       });
       if (!response.ok) throw new Error("Submission failed");
+      const result = await response.json();
+      if (result.success !== true) throw new Error("Submission failed");
+      trackLandingEvent("Lead");
       setLocation("/thanks");
     } catch {
       setErrors({ submit: "There was a problem submitting your request. Your entries have been kept. Please try again." });
