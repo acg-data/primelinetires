@@ -7,6 +7,7 @@ import { QuoteForm } from "@/components/quote-form";
 interface HeroSectionProps {
   title?: React.ReactNode;
   subtitle?: string;
+  form?: React.ReactNode;
 }
 
 export function HeroSection({ 
@@ -16,7 +17,8 @@ export function HeroSection({
       <span className="text-primary">Commercial Truck Tires</span>
     </>
   ),
-  subtitle = "Save up to 30% off retail — Pricing includes FET"
+  subtitle = "Save up to 30% off retail — Pricing includes FET",
+  form
 }: HeroSectionProps = {}) {
   return (
     <section className="relative min-h-[85vh] flex items-center overflow-hidden">
@@ -120,7 +122,7 @@ export function HeroSection({
             transition={{ duration: 0.5, delay: 0.3 }}
             className="hidden lg:block"
           >
-            <QuoteForm variant="hero" />
+            {form ?? <QuoteForm variant="hero" />}
           </motion.div>
         </div>
 
@@ -130,7 +132,7 @@ export function HeroSection({
           transition={{ duration: 0.5, delay: 0.6 }}
           className="lg:hidden mt-10"
         >
-          <QuoteForm variant="hero" />
+          {form ?? <QuoteForm variant="hero" />}
         </motion.div>
       </div>
     </section>

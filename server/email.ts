@@ -1,5 +1,29 @@
 // Resend email integration for Prime Line Tires
 import { Resend } from 'resend';
+import type { LandingQuoteData } from "@shared/landing-quote";
+
+export async function sendLandingQuoteEmail(data: LandingQuoteData) {
+  const { client, fromEmail } = await getUncachableResendClient();
+  const escape = (value: string) => value.replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  }[char]!));
+  const fields = [
+    ["Name", data.name], ["Email", data.email], ["Phone", data.phone],
+    ["Buyer type", data.buyerType], ["Fleet size", data.fleetSize],
+    ["Tire type", data.tireType], ["When tires are needed", data.timeframe],
+    ["Tire size", data.tireSize],
+  ];
+  const result = await client.emails.send({
+    from: fromEmail,
+    to: RECIPIENT_EMAILS,
+    replyTo: data.email,
+    subject: "New Landing Page Tire Quote Request",
+    html: `<h2>Landing Page Tire Quote Request</h2>${fields.map(([label, value]) => `<p><strong>${label}:</strong> ${escape(value)}</p>`).join("")}`,
+    text: fields.map(([label, value]) => `${label}: ${value}`).join("\n"),
+  });
+  if (result.error) throw new Error("Quote email delivery failed");
+  return result;
+}
 
 let connectionSettings: any;
 

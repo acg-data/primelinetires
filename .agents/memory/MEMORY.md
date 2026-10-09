@@ -1,0 +1,1 @@
+- [Landing page scope](landing-scope.md) — separate campaign page must keep the homepage content and change only its hero form.

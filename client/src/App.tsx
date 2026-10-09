@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
+import Landing from "@/pages/landing";
 import MTR02Page from "@/pages/mtr02";
 import MAR02Page from "@/pages/mar02";
 import MAM08Page from "@/pages/mam08";
@@ -84,7 +85,8 @@ import BrochurePage from "@/pages/brochure";
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Home} />
+      <Route path="/">{() => <Home />}</Route>
+      <Route path="/landing" component={Landing} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/brochure" component={BrochurePage} />
       <Route path="/careers" component={CareersPage} />

@@ -1,5 +1,5 @@
 export const validStaticRoutes = new Set([
-  "/", "/contact", "/careers", "/locations", "/blog", "/privacy", "/returns", "/thanks",
+  "/", "/landing", "/contact", "/careers", "/locations", "/blog", "/privacy", "/returns", "/thanks",
   "/mtr02", "/mar02", "/mam08", "/mdl05", "/mdr06", "/sl101", "/dl301", "/tl001", "/deliveror-d", "/expressor-t",
   "/at570", "/at552", "/at563", "/as673", "/as600", "/arisun-as600", "/ad737", "/ad759", "/ad755",
   "/arisun", "/rbp", "/dynamo", "/aplus", "/pirelli",

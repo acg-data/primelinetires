@@ -11,21 +11,22 @@ import { ContactSection } from "@/components/contact-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { SEO, buildHomeJsonLd } from "@/components/seo";
+import { LandingQuoteForm } from "@/components/landing-quote-form";
 
 const homeJsonLd = buildHomeJsonLd(faqs);
 
-export default function Home() {
+export default function Home({ landing = false }: { landing?: boolean } = {}) {
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title="Wholesale Commercial Truck Tires | Prime Line Tires"
         description="Save up to 30% off retail on premium commercial truck tires in Southern California. FET included, free delivery within 20 miles, on-site installation."
-        canonical="/"
+        canonical={landing ? "/landing" : "/"}
         jsonLd={homeJsonLd}
       />
       <Header />
       <main>
-        <HeroSection />
+        <HeroSection form={landing ? <LandingQuoteForm /> : undefined} />
         <TrustBadges />
         <AboutSection />
         <BrandsSection />
