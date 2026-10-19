@@ -11,7 +11,7 @@ import { SEO, buildProductJsonLd, buildBreadcrumbJsonLd } from "@/components/seo
 import { RelatedLinks } from "@/components/related-links";
 
 const specifications = [
-  { position: "Trailer", size: "11R22.5", ply: "16PR", price: "$262" },
+  { position: "Trailer", size: "11R22.5", ply: "16PR", price: "$245" },
   { position: "Steer/Trailer (AP)", size: "11R22.5", ply: "16PR", price: "$253" },
   { position: "Steer/Trailer (AP)", size: "295/75 R22.5", ply: "16PR", price: "$253" },
 ];
@@ -35,12 +35,12 @@ export default function MTR02Page() {
     <div className="min-h-screen flex flex-col">
       <SEO
         title="Dynamo MTR02 Trailer Tire | Prime Line Tires"
-        description="Dynamo MTR02 regional trailer tire at wholesale. 16PR, available in 11R22.5 and 295/75R22.5 starting at $253."
+        description="Dynamo MTR02 regional trailer tire at wholesale. 16PR, available in 11R22.5 and 295/75R22.5 starting at $245."
         canonical="/mtr02"
       jsonLd={[
           buildProductJsonLd({
             name: "MTR02",
-            description: "Dynamo MTR02 regional trailer tire at wholesale. 16PR, available in 11R22.5 and 295/75R22.5 starting at $253.",
+            description: "Dynamo MTR02 regional trailer tire at wholesale. 16PR, available in 11R22.5 and 295/75R22.5 starting at $245.",
             image: "",
             brand: "Dynamo",
             sku: "MTR02",
