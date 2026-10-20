@@ -14,10 +14,6 @@ export async function registerRoutes(
     if (!parsed.success) {
       return res.status(400).json({ success: false, error: "Please complete all fields with valid details." });
     }
-    // Accept smaller fleets without sending notification emails.
-    if (!["11–25 trucks", "25+ trucks"].includes(parsed.data.fleetSize)) {
-      return res.status(201).json({ success: true });
-    }
     try {
       await sendLandingQuoteEmail(parsed.data);
       return res.status(201).json({ success: true });

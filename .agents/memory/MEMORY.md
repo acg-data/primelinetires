@@ -1,1 +1,1 @@
-- [Landing page scope](landing-scope.md) — separate campaign page must keep the homepage content and change only its hero form.
+- [Landing page scope](landing-scope.md) — preserve homepage content; campaign forms match at top and bottom; email notification scope.

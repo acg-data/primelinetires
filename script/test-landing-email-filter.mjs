@@ -44,7 +44,6 @@ try {
     for (const fail of [false, true]) {
       globalThis.emailCalls = [];
       globalThis.emailFailure = fail;
-      const qualified = ["11–25 trucks", "25+ trucks"].includes(fleetSize);
       const response = await fetch(url, {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -53,12 +52,20 @@ try {
           timeframe: "ASAP", tireSize: "11R22.5",
         }),
       });
-      assert.equal(response.status, qualified && fail ? 500 : 201);
-      assert.equal((await response.json()).success, !(qualified && fail));
-      assert.equal(globalThis.emailCalls.length, qualified ? 1 : 0);
+      assert.equal(response.status, fail ? 500 : 201);
+      assert.equal((await response.json()).success, !fail);
+      assert.equal(globalThis.emailCalls.length, 1);
       console.log(`PASS ${fleetSize}: email attempts=${globalThis.emailCalls.length}, simulated failure=${fail}`);
     }
   }
+  globalThis.emailCalls = [];
+  const invalid = await fetch(url, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ fleetSize: "1–2 trucks" }),
+  });
+  assert.equal(invalid.status, 400);
+  assert.equal(globalThis.emailCalls.length, 0);
+  console.log("PASS invalid submission: no email");
 } finally {
   if (server) await new Promise(resolve => server.close(resolve));
   await rm(dir, { recursive: true, force: true });
