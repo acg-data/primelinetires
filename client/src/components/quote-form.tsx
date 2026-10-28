@@ -122,6 +122,15 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
             <SelectItem value="rbp">RBP</SelectItem>
             <SelectItem value="aplus">APLUS</SelectItem>
             <SelectItem value="arisun">ARISUN</SelectItem>
+            {isHero && (
+              <>
+                <SelectItem value="pirelli">Pirelli</SelectItem>
+                <SelectItem value="firestone">Firestone</SelectItem>
+                <SelectItem value="bridgestone">Bridgestone</SelectItem>
+                <SelectItem value="yokohama">Yokohama</SelectItem>
+                <SelectItem value="continental">Continental</SelectItem>
+              </>
+            )}
             <SelectItem value="unsure">Unsure</SelectItem>
           </SelectContent>
         </Select>
