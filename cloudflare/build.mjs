@@ -1,4 +1,4 @@
-// Cloudflare Workers Builds: root /cloudflare, node build.mjs, npx wrangler deploy
+// Cloudflare Pages: node cloudflare/build.mjs, output dist/public, SKIP_DEPENDENCY_INSTALL=true
 import { execFileSync } from 'node:child_process';
 import { readFileSync as read, writeFileSync as write, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -43,8 +43,5 @@ for (const file of readdirSync(out,{recursive:true}).filter(f=>/\.(html|js|xml|t
   write(out+file,source.replaceAll('https://primelinetiresinc.com','https://primelinetires.com'));
 }
 write(out+'_headers','/*\n  X-Robots-Tag: noindex, nofollow\n');
-write('cloudflare/wrangler.json', JSON.stringify({
-  name:'primelinetires-preview',main:'worker.js',compatibility_date:'2026-01-01',
-  assets:{directory:'../dist/public',binding:'ASSETS',not_found_handling:'single-page-application',run_worker_first:true},
-  services:[{binding:'FORMS',service:'primelinetires'}]
-},null,2));
+write(out+'_worker.js',read('cloudflare/worker.js'));
+write(out+'_routes.json',JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
