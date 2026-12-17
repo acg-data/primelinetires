@@ -43,5 +43,8 @@ for (const file of readdirSync(out,{recursive:true}).filter(f=>/\.(html|js|xml|t
   write(out+file,source.replaceAll('https://primelinetiresinc.com','https://primelinetires.com'));
 }
 write(out+'_headers','/*\n  X-Robots-Tag: noindex, nofollow\n');
-write(out+'_worker.js',read('cloudflare/worker.js'));
-write(out+'_routes.json',JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
+write('cloudflare/wrangler.json', JSON.stringify({
+  name:'primelinetires',main:'worker.js',compatibility_date:'2026-01-01',
+  preview_urls:true,
+  assets:{directory:'../dist/public',binding:'ASSETS',not_found_handling:'single-page-application',run_worker_first:true}
+},null,2));
