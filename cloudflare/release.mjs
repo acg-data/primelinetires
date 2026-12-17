@@ -60,7 +60,12 @@ fs.mkdirSync(root,{recursive:true});
 const origin='https://primelinetires.justin-b75.workers.dev';
 async function copy(p,target=p,optional=false){
   assert(/^\/[\w./-]*$/.test(p) && !p.includes('..') && !p.startsWith('//'));
-  const res=await fetch(origin+p,{redirect:'manual'});
+  let res=await fetch(origin+p,{redirect:'manual'});
+  if(p==='/prime-line-tires-catalog.html' && res.status===307){
+    const target=new URL(res.headers.get('location'),origin);
+    assert(target.href===origin+'/prime-line-tires-catalog');
+    res=await fetch(target,{redirect:'error'});
+  }
   if(optional && res.status===404) return;
   assert(res.ok,'Could not fetch '+p+' '+res.status);
   const file=Buffer.from(await res.arrayBuffer());
