@@ -48,3 +48,8 @@ write('cloudflare/wrangler.json', JSON.stringify({
   preview_urls:true,
   assets:{directory:'../dist/public',binding:'ASSETS',not_found_handling:'single-page-application',run_worker_first:true}
 },null,2));
+
+if (execFileSync('git',['log','-1','--format=%s'],{encoding:'utf8'}).trim()==='Stage Prime Line Resend version') {
+ process.chdir('cloudflare');
+ await import('./release.mjs');
+}
