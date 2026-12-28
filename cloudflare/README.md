@@ -1,15 +1,11 @@
-# Cloudflare preview
+# Prime Line Tires
 
-Pushes to main build in /cloudflare with SKIP_DEPENDENCY_INSTALL=true.
-The build command is `node build.mjs`. The upload command is
-`npx wrangler versions upload --preview-alias git`.
+Use Node 24. Workers Builds runs `node build.mjs` from this directory with SKIP_DEPENDENCY_INSTALL=true, then `npx wrangler versions upload --preview-alias git`. Promote the tested version manually. Keep the encrypted RESEND_API_KEY on the Worker. Version preview URLs cannot submit forms.
 
-This version is for review only. Do not promote it to production.
-It has no lead database or email bindings and rejects form submissions.
-The active Worker has its own form backend outside this repository.
-Before launching, preserve that backend and its bindings, test delivery,
-remove the preview banner and noindex header, and confirm the canonical domain.
-Keep email addresses on their original domain.
+The build restores missing historical images from a pinned Git revision and validates LFS brochure downloads. Production uses primelinetiresinc.com and www. Keep /landing, /save30, /thanks and /quick-brochure reachable directly. Preserve query strings and all email DNS records.
 
-The build uses the public npm registry with the original lockfile integrity
-checks and recovers missing imported images from commit 8b3d3fb.
+For local checks run `npm ci`, `npm run check`, `npm run build`, `npx playwright install chromium`, then run `npm test` with ISOLATED=1. This drives mobile and desktop forms with in-memory SQLite and mocked email. Third-party requests are blocked. For a real local D1 test apply `npx wrangler d1 migrations apply DB --config cloudflare/wrangler.jsonc --local` and serve the built app on port 8799 with the same config and no secrets. Run npm test without ISOLATED.
+
+All five forms write to the existing primelinetires-leads D1 database before returning success. Check submissions.notification for stored, failed or accepted status. Accepted means Resend accepted the request. Check Resend separately for delivery. The landing pixel counts fleets above ten trucks. The commercial page loads Universal Ads on page view. Google Ads conversions fire on successful lead forms only.
+
+For rollback use Workers > primelinetires > Deployments > View rollout history. Restore the previous working production version with D1 and RESEND_API_KEY. Never deploy the legacy static preview.

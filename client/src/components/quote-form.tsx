@@ -1,3 +1,4 @@
+import { withCampaign, trackConversion } from "@/lib/campaign";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -58,14 +59,14 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
       const response = await fetch('/api/quote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+        body: JSON.stringify(withCampaign({
           tireType: formData.tireType,
           company: formData.company,
           name: formData.name,
           email: formData.email,
           phone: formData.phone,
           additionalInfo: formData.additionalInfo,
-        }),
+        })),
       });
 
       if (!response.ok) {
@@ -82,6 +83,7 @@ export function QuoteForm({ variant = "page" }: QuoteFormProps) {
         termsAccepted: false,
       });
       
+      trackConversion();
       setLocation("/thanks");
     } catch (error) {
       toast({

@@ -1,3 +1,4 @@
+import { withCampaign, trackConversion } from "@/lib/campaign";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -57,10 +58,11 @@ export function ContactSection({ quoteForm }: { quoteForm?: React.ReactNode } = 
 
   const mutation = useMutation({
     mutationFn: async (data: ContactFormData) => {
-      return apiRequest("POST", "/api/contact", data);
+      return apiRequest("POST", "/api/contact", withCampaign(data));
     },
     onSuccess: () => {
       form.reset();
+      trackConversion();
       setLocation("/thanks");
     },
     onError: () => {

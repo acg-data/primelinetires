@@ -8,24 +8,9 @@ import { CheckCircle, Phone, ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
 import { SEO } from "@/components/seo";
 
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
 export default function ThankYouPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    
-    // Fire Google Ads conversion event
-    if (window.gtag) {
-      window.gtag('event', 'conversion', {
-        'send_to': 'AW-17907119918/n-neCMTuyfsbEK7u49pC',
-        'value': 1.0,
-        'currency': 'USD'
-      });
-    }
   }, []);
 
   return (

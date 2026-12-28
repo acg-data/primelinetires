@@ -1,3 +1,4 @@
+import { withCampaign, trackConversion } from "@/lib/campaign";
 import { useId, useRef, useState, type FormEvent } from "react";
 import { useLocation } from "wouter";
 import { Star } from "lucide-react";
@@ -62,7 +63,7 @@ export function LandingQuoteForm() {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(parsed.success ? parsed.data : data),
+        body: JSON.stringify(withCampaign(parsed.success ? parsed.data : data)),
       });
       if (!response.ok) throw new Error("Submission failed");
       const result = await response.json();
@@ -70,6 +71,7 @@ export function LandingQuoteForm() {
       if (data.fleetSize === "11–25 trucks" || data.fleetSize === "25+ trucks") {
         trackLandingEvent("Lead");
       }
+      trackConversion();
       setLocation("/thanks");
     } catch {
       setErrors({ submit: "There was a problem submitting your request. Your entries have been kept. Please try again." });

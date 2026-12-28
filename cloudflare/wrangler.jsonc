@@ -1,0 +1,38 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "primelinetires",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "../dist/cloudflare",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*",
+      "/quick-brochure",
+      "/brochure",
+      "/save30",
+      "/landing"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "primelinetires-leads",
+      "database_id": "5ed09dab-d1af-4376-ab05-2c047b5deb08",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "FORMS",
+      "namespace_id": "58214910",
+      "simple": {
+        "limit": 10,
+        "period": 60
+      }
+    }
+  ],
+  "keep_vars": true
+}

@@ -3,12 +3,12 @@ import { chromium } from "playwright";
 
 // Simulate the API and Meta transport; never send test emails or real events.
 const browser = await chromium.launch({ headless: true });
-const base = process.env.REPLIT_DEV_DOMAIN
-  ? `https://${process.env.REPLIT_DEV_DOMAIN}` : "http://127.0.0.1:5000";
+const base = "http://127.0.0.1:8799";
 try {
   for (const placement of ["hero", "bottom"]) {
     for (const size of ["1–2 trucks", "3–10 trucks", "11–25 trucks", "25+ trucks"]) {
       const page = await browser.newPage();
+      await page.route("**/*", route=>route.request().url().startsWith(base+'/') ? route.continue() : route.abort());
       await page.route("**/connect.facebook.net/**", route => route.fulfill({
         contentType: "application/javascript", body: "",
       }));

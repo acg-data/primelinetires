@@ -1,3 +1,4 @@
+import { withCampaign } from "@/lib/campaign";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Header } from "@/components/header";
@@ -50,7 +51,7 @@ export default function CareersPage() {
       const response = await fetch('/api/career', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify(withCampaign(formData)),
       });
 
       if (!response.ok) {

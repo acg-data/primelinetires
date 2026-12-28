@@ -1,3 +1,4 @@
+import { withCampaign, trackConversion } from "@/lib/campaign";
 import { useRef, useState, type FormEvent } from "react";
 import { useLocation } from "wouter";
 import { adQuoteSchema } from "../../../shared/landing-quote";
@@ -30,9 +31,10 @@ export function AdQuoteForm() {
       const response = await fetch("/api/ad-quote", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(parsed.data),
+        body: JSON.stringify(withCampaign(parsed.data)),
       });
-      if (!response.ok) throw new Error("Submission failed");
+      if (!response.ok || (await response.json()).success !== true) throw new Error("Submission failed");
+      trackConversion();
       setLocation("/thanks");
     } catch {
       setError("Something went wrong. Please try again or call us.");
