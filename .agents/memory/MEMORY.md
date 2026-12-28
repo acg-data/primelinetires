@@ -1,1 +1,2 @@
 - [Landing page scope](landing-scope.md) — preserve homepage content; campaign forms match at top and bottom; email notification scope.
+- [Ad page prices](ad-page-prices.md) — price changes must also update the TV ad page examples; its form stays short.

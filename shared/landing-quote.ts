@@ -12,3 +12,12 @@ export const landingQuoteSchema = z.object({
 });
 
 export type LandingQuoteData = z.infer<typeof landingQuoteSchema>;
+
+// Short form used by the TV ad page (/save30).
+export const adQuoteSchema = z.object({
+  name: z.string().trim().min(1).max(150),
+  phone: z.string().trim().max(30).regex(/^[+\d\s().-]+$/).refine(value => value.replace(/\D/g, "").length >= 10),
+  tireSize: z.string().trim().min(1).max(200),
+});
+
+export type AdQuoteData = z.infer<typeof adQuoteSchema>;

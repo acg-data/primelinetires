@@ -2,8 +2,8 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
-import { sendQuoteEmail, sendContactEmail, sendCareerEmail, sendLandingQuoteEmail } from "./email";
-import { landingQuoteSchema } from "@shared/landing-quote";
+import { sendQuoteEmail, sendContactEmail, sendCareerEmail, sendLandingQuoteEmail, sendAdQuoteEmail } from "./email";
+import { landingQuoteSchema, adQuoteSchema } from "@shared/landing-quote";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -19,6 +19,19 @@ export async function registerRoutes(
       return res.status(201).json({ success: true });
     } catch {
       console.error("Landing quote email could not be sent");
+      return res.status(500).json({ success: false, error: "Unable to send your request. Please try again." });
+    }
+  });
+  app.post("/api/ad-quote", async (req, res) => {
+    const parsed = adQuoteSchema.safeParse(req.body);
+    if (!parsed.success) {
+      return res.status(400).json({ success: false, error: "Please complete all fields with valid details." });
+    }
+    try {
+      await sendAdQuoteEmail(parsed.data);
+      return res.status(201).json({ success: true });
+    } catch {
+      console.error("Ad quote email could not be sent");
       return res.status(500).json({ success: false, error: "Unable to send your request. Please try again." });
     }
   });

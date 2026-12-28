@@ -1,6 +1,9 @@
 import { useEffect } from "react";
 import { Phone, ArrowDown, BadgeDollarSign, Truck, ShieldCheck } from "lucide-react";
-import { LandingQuoteForm } from "@/components/landing-quote-form";
+import { AdQuoteForm } from "@/components/ad-quote-form";
+import pirelliH89 from "@assets/H89EVO_1770219363920.webp";
+import dynamoMtr02 from "@assets/image_1769199546959.webp";
+const arisunAs600 = "/assets/arisun-as600.png";
 import { SEO } from "@/components/seo";
 import { trackUniversalAdsPageView } from "@/lib/universal-ads-pixel";
 
@@ -14,6 +17,13 @@ const reasons = [
 ];
 
 const brands = ["arisun", "dynamo", "aplus", "rbp", "pirelli", "bridgestone", "firestone", "yokohama", "continental"];
+
+// Copied from the product pages: update here when these prices change.
+const examples = [
+  { name: "Pirelli H89EVO", size: "295/75 R22.5", price: "$455", image: pirelliH89 },
+  { name: "Arisun AS 600", size: "11 R22.5", price: "$264", image: arisunAs600 },
+  { name: "Dynamo MTR02", size: "11R22.5 Trailer", price: "$245", image: dynamoMtr02 },
+];
 
 // Road-stripe divider that sets the ad page apart from the main site.
 function Stripe() {
@@ -58,44 +68,78 @@ export default function Save30() {
         >
           <div className="container mx-auto px-4 py-12 lg:py-16 grid gap-10 lg:grid-cols-[1.25fr_1fr] items-start">
             <div className="text-center lg:text-left lg:pt-10">
-              <p className="inline-block rounded-full border border-white/30 px-4 py-1.5 text-sm font-semibold uppercase tracking-widest">
+              <p className="inline-block rounded-full border border-white/30 px-5 py-2 text-lg font-semibold uppercase tracking-widest">
                 Saw our commercial?
               </p>
               <h1 className="mt-6 font-black uppercase leading-none">
-                <span className="block text-3xl sm:text-5xl">Save</span>
+                <span className="block text-5xl sm:text-7xl">Save</span>
                 <span className="block text-primary text-[7rem] sm:text-[12rem] tracking-tighter">30%+</span>
-                <span className="block text-3xl sm:text-5xl">on commercial truck tires</span>
+                <span className="block text-4xl sm:text-6xl">on commercial truck tires</span>
               </h1>
-              <p className="mt-6 text-lg text-white/80 max-w-xl mx-auto lg:mx-0">
-                We help truckers and fleets save 30%+ on steer, drive and trailer tires. Tell us what you run and we'll send you a free quote.
+              <p className="mt-6 text-2xl text-white/90 max-w-xl mx-auto lg:mx-0">
+                We help truckers and fleets save 30%+ on steer, drive and trailer tires. Same tires, lower price.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                <a href={PHONE_HREF} className="flex items-center justify-center gap-2 rounded-md bg-primary px-8 py-4 text-lg font-bold" data-testid="save30-hero-call">
+                <a href={PHONE_HREF} className="flex items-center justify-center gap-2 rounded-md bg-primary px-8 py-4 text-2xl font-bold" data-testid="save30-hero-call">
                   <Phone className="h-5 w-5" aria-hidden="true" />
                   Call {PHONE}
                 </a>
-                <a href="#quote" className="flex lg:hidden items-center justify-center gap-2 rounded-md bg-white px-8 py-4 text-lg font-bold text-[#0b0d12]" data-testid="save30-quote-link">
+                <a href="#quote" className="flex lg:hidden items-center justify-center gap-2 rounded-md bg-white px-8 py-4 text-2xl font-bold text-[#0b0d12]" data-testid="save30-quote-link">
                   Get my free quote
                   <ArrowDown className="h-5 w-5" aria-hidden="true" />
                 </a>
               </div>
             </div>
             <div id="quote" className="scroll-mt-4">
-              <LandingQuoteForm trackMeta={false} />
+              <AdQuoteForm />
             </div>
           </div>
         </section>
         <Stripe />
 
         <section className="bg-white text-[#0b0d12]">
+          <div className="container mx-auto max-w-4xl px-4 pt-14 text-center">
+            <h2 className="text-4xl sm:text-6xl font-black uppercase leading-tight">
+              The exact same tires.<br /><span className="text-primary">A lower price.</span>
+            </h2>
+            <p className="mt-5 text-xl sm:text-2xl">
+              Same brand. Same model. Same size. We're a wholesale distributor, so you don't pay retail.
+            </p>
+            <div className="mt-10 space-y-5 text-left text-xl sm:text-2xl font-bold">
+              <div>
+                <p className="mb-2">Retail price</p>
+                <div className="h-16 w-full rounded-md bg-gray-300" />
+              </div>
+              <div>
+                <p className="mb-2">Prime Line price</p>
+                <div className="flex items-center gap-3">
+                  <div className="h-16 w-[70%] rounded-md bg-primary" />
+                  <span className="text-2xl sm:text-4xl font-black text-primary">30%+ less</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="container mx-auto px-4 pt-16">
+            <h3 className="text-center text-3xl sm:text-4xl font-black uppercase">Our prices, FET included</h3>
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
+              {examples.map((tire) => (
+                <div key={tire.name} className="rounded-xl border-2 border-gray-200 p-6 text-center">
+                  <img src={tire.image} alt={`${tire.name} tire`} className="mx-auto h-48 w-full object-contain" loading="lazy" />
+                  <p className="mt-4 text-2xl font-bold">{tire.name}</p>
+                  <p className="text-xl text-gray-600">{tire.size}</p>
+                  <p className="mt-2 text-6xl font-black text-primary">{tire.price}</p>
+                </div>
+              ))}
+            </div>
+          </div>
           <div className="container mx-auto px-4 py-14">
-            <h2 className="text-center text-3xl font-black uppercase">How we help you save</h2>
+            <h2 className="text-center text-4xl sm:text-5xl font-black uppercase">How we help you save</h2>
             <div className="mt-10 grid gap-8 md:grid-cols-3">
               {reasons.map(({ icon: Icon, title, text }) => (
                 <div key={title} className="text-center">
                   <Icon className="mx-auto h-10 w-10 text-primary" aria-hidden="true" />
-                  <h3 className="mt-4 text-xl font-bold">{title}</h3>
-                  <p className="mt-2 text-gray-600">{text}</p>
+                  <h3 className="mt-4 text-2xl font-bold">{title}</h3>
+                  <p className="mt-2 text-xl text-gray-600">{text}</p>
                 </div>
               ))}
             </div>
@@ -108,15 +152,15 @@ export default function Save30() {
         </section>
 
         <section className="bg-primary px-4 py-12 text-center">
-          <h2 className="text-3xl font-black uppercase">Ready to stop paying retail?</h2>
-          <a href={PHONE_HREF} className="mt-6 inline-flex items-center gap-2 rounded-md bg-white px-8 py-4 text-lg font-bold text-[#0b0d12]" data-testid="save30-bottom-call">
+          <h2 className="text-4xl sm:text-5xl font-black uppercase">Ready to stop paying retail?</h2>
+          <a href={PHONE_HREF} className="mt-6 inline-flex items-center gap-2 rounded-md bg-white px-8 py-4 text-2xl font-bold text-[#0b0d12]" data-testid="save30-bottom-call">
             <Phone className="h-5 w-5" aria-hidden="true" />
             Call {PHONE}
           </a>
         </section>
       </main>
 
-      <footer className="px-4 py-8 text-center text-sm text-white/60">
+      <footer className="px-4 py-8 text-center text-base text-white/70">
         <p>Prime Line Tires, Inc. · 2104 E 57th Street, Vernon, CA 90058</p>
         <p className="mt-2">
           <a href="/privacy" className="underline">Privacy Policy</a>

@@ -19,7 +19,7 @@ const initialData = { name: "", email: "", phone: "", buyerType: "", fleetSize: 
 type Field = keyof typeof initialData;
 type Errors = Partial<Record<Field | "terms" | "submit", string>>;
 
-export function LandingQuoteForm({ trackMeta = true }: { trackMeta?: boolean } = {}) {
+export function LandingQuoteForm() {
   const [, setLocation] = useLocation();
   const id = useId();
   const submitting = useRef(false);
@@ -67,7 +67,7 @@ export function LandingQuoteForm({ trackMeta = true }: { trackMeta?: boolean } =
       if (!response.ok) throw new Error("Submission failed");
       const result = await response.json();
       if (result.success !== true) throw new Error("Submission failed");
-      if (trackMeta && (data.fleetSize === "11–25 trucks" || data.fleetSize === "25+ trucks")) {
+      if (data.fleetSize === "11–25 trucks" || data.fleetSize === "25+ trucks") {
         trackLandingEvent("Lead");
       }
       setLocation("/thanks");
